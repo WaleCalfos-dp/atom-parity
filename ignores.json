@@ -3706,6 +3706,28 @@
       "by": "frontenddev.ai",
       "github": null,
       "at": "2026-11-29T08:52:52.783Z"
+    },
+    {
+      "check": "navigation",
+      "component": "781:17271",
+      "key": "Properties|code-only",
+      "title": "Code has props with no Figma property",
+      "componentName": "Bottom Navigation",
+      "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T08:53:05.952Z"
+    },
+    {
+      "check": "navigation",
+      "component": "1491:5016",
+      "key": "Properties|code-only",
+      "title": "Code has props with no Figma property",
+      "componentName": "Tabs",
+      "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T08:53:05.952Z"
     }
   ]
 }
