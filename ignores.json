@@ -2859,6 +2859,94 @@
       "by": "frontenddev.ai",
       "github": null,
       "at": "2026-11-29T08:46:11.155Z"
+    },
+    {
+      "check": "actions",
+      "component": "1454:7798",
+      "key": "Tokens|token:Background colour",
+      "title": "Background colour uses a different token",
+      "componentName": "Button",
+      "reason": "Same token value, exposed under a different CSS variable name. Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T08:47:31.856Z"
+    },
+    {
+      "check": "actions",
+      "component": "1454:7798",
+      "key": "Tokens|token:Border colour",
+      "title": "Border colour uses a different token",
+      "componentName": "Button",
+      "reason": "Same token value, exposed under a different CSS variable name. Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T08:47:31.856Z"
+    },
+    {
+      "check": "actions",
+      "component": "1454:7798",
+      "key": "Tokens|token:Horizontal padding",
+      "title": "Horizontal padding uses a different token",
+      "componentName": "Button",
+      "reason": "Same token value, exposed under a different CSS variable name. Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T08:47:31.856Z"
+    },
+    {
+      "check": "actions",
+      "component": "1454:7798",
+      "key": "Tokens|token:Label · Font size",
+      "title": "Label · Font size uses a different token",
+      "componentName": "Button",
+      "reason": "Same token value, exposed under a different CSS variable name. Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T08:47:31.856Z"
+    },
+    {
+      "check": "actions",
+      "component": "1454:7798",
+      "key": "Tokens|token:Label · Font weight",
+      "title": "Label · Font weight uses a different token",
+      "componentName": "Button",
+      "reason": "Same token value, exposed under a different CSS variable name. Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T08:47:31.856Z"
+    },
+    {
+      "check": "actions",
+      "component": "1454:7798",
+      "key": "Tokens|token:Label · Line height",
+      "title": "Label · Line height uses a different token",
+      "componentName": "Button",
+      "reason": "Same token value, exposed under a different CSS variable name. Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T08:47:31.856Z"
+    },
+    {
+      "check": "actions",
+      "component": "1454:7798",
+      "key": "Tokens|token:Label · Text colour",
+      "title": "Label · Text colour uses a different token",
+      "componentName": "Button",
+      "reason": "Same token value, exposed under a different CSS variable name. Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T08:47:31.856Z"
+    },
+    {
+      "check": "actions",
+      "component": "1454:7798",
+      "key": "Tokens|token:Vertical padding",
+      "title": "Vertical padding uses a different token",
+      "componentName": "Button",
+      "reason": "Same token value, exposed under a different CSS variable name. Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T08:47:31.856Z"
     }
   ]
 }
