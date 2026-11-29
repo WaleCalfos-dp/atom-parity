@@ -3755,6 +3755,22 @@
           "componentName": "Tooltip"
         }
       ]
+    },
+    {
+      "at": "2026-11-29T08:48:54.779Z",
+      "action": "ignore",
+      "check": "navigation",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Not needed — divider visibility is derived from whether the copyright block renders.",
+      "items": [
+        {
+          "component": "15169:84760",
+          "key": "Properties|prop:Show Divider",
+          "title": "Figma property \"Show Divider\" has no equivalent in code",
+          "componentName": "Footer"
+        }
+      ]
     }
   ]
 }
