@@ -2969,6 +2969,72 @@
       "by": "frontenddev.ai",
       "github": null,
       "at": "2026-11-29T08:47:46.802Z"
+    },
+    {
+      "check": "data-entry",
+      "component": "360:57017",
+      "key": "Properties|code-only",
+      "title": "Code has props with no Figma property",
+      "componentName": "Checkbox",
+      "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T08:47:54.145Z"
+    },
+    {
+      "check": "data-entry",
+      "component": "1617:15924",
+      "key": "Properties|code-only",
+      "title": "Code has props with no Figma property",
+      "componentName": "Date Picker",
+      "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T08:47:54.145Z"
+    },
+    {
+      "check": "data-entry",
+      "component": "13003:7343",
+      "key": "Properties|code-only",
+      "title": "Code has props with no Figma property",
+      "componentName": "Radio Button",
+      "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T08:47:54.145Z"
+    },
+    {
+      "check": "data-entry",
+      "component": "263:5381",
+      "key": "Properties|code-only",
+      "title": "Code has props with no Figma property",
+      "componentName": "Select",
+      "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T08:47:54.145Z"
+    },
+    {
+      "check": "data-entry",
+      "component": "299:228",
+      "key": "Properties|code-only",
+      "title": "Code has props with no Figma property",
+      "componentName": "Switch",
+      "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T08:47:54.145Z"
+    },
+    {
+      "check": "data-entry",
+      "component": "15113:67057",
+      "key": "Properties|code-only",
+      "title": "Code has props with no Figma property",
+      "componentName": "Time Picker",
+      "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T08:47:54.145Z"
     }
   ]
 }
