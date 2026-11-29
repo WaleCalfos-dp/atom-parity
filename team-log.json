@@ -4555,6 +4555,52 @@
           "componentName": "Dialog"
         }
       ]
+    },
+    {
+      "at": "2026-11-29T08:55:37.024Z",
+      "action": "ignore",
+      "check": "system-feedback",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Naming only: the Figma property is exposed under a different name in code. Not a defect.",
+      "items": [
+        {
+          "component": "3581:33620",
+          "key": "Properties|prop:Show Close Icon",
+          "title": "Figma property \"Show Close Icon\" has no equivalent in code",
+          "componentName": "Dialog"
+        },
+        {
+          "component": "3581:33620",
+          "key": "Properties|prop:Show Subtitle",
+          "title": "Figma property \"Show Subtitle\" has no equivalent in code",
+          "componentName": "Dialog"
+        },
+        {
+          "component": "3581:33620",
+          "key": "Properties|prop:Status",
+          "title": "Figma property \"Status\" has no equivalent in code",
+          "componentName": "Dialog"
+        },
+        {
+          "component": "3581:33620",
+          "key": "Properties|prop:Subtitle",
+          "title": "Figma property \"Subtitle\" has no equivalent in code",
+          "componentName": "Dialog"
+        },
+        {
+          "component": "3581:33620",
+          "key": "Properties|prop:Type",
+          "title": "Figma property \"Type\" has no equivalent in code",
+          "componentName": "Dialog"
+        },
+        {
+          "component": "8560:2779",
+          "key": "Properties|prop:Tip Centred",
+          "title": "Figma property \"Tip Centred\" has no equivalent in code",
+          "componentName": "Tooltip"
+        }
+      ]
     }
   ]
 }
