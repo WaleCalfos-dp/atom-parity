@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T09:13:12.993Z",
+  "generatedAt": "2026-11-29T09:14:40.715Z",
   "entries": [
     {
       "id": "actions",
@@ -1690,7 +1690,7 @@
       "name": "Patterns",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=12636-9694",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-11-27T13:47:15.353Z",
+      "ranAt": "2026-11-29T09:14:33.393Z",
       "ok": true,
       "history": [
         {
@@ -1771,6 +1771,10 @@
         },
         {
           "at": "2026-11-27T13:47:15.353Z",
+          "score": 0
+        },
+        {
+          "at": "2026-11-29T09:14:33.393Z",
           "score": 0
         }
       ],
