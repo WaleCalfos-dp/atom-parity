@@ -1,6 +1,179 @@
 {
-  "generatedAt": "2026-11-29T08:48:29.637Z",
+  "generatedAt": "2026-11-29T08:47:57.221Z",
   "log": [
+    {
+      "at": "2026-11-29T08:46:11.155Z",
+      "action": "ignore",
+      "check": "navigation",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Variant states are exposed as code props instead of Figma variant properties. Naming only — not a defect.",
+      "items": [
+        {
+          "component": "14347:1286",
+          "key": "Properties|coverage",
+          "title": "10 of 10 variants can't be shown in code",
+          "componentName": "Breadcrumbs"
+        },
+        {
+          "component": "15169:84760",
+          "key": "Properties|coverage",
+          "title": "18 of 18 variants can't be shown in code",
+          "componentName": "Footer"
+        },
+        {
+          "component": "1491:5016",
+          "key": "Properties|coverage",
+          "title": "4 of 4 variants can't be shown in code",
+          "componentName": "Tabs"
+        }
+      ],
+      "checkName": "Navigation"
+    },
+    {
+      "at": "2026-11-29T08:46:00.066Z",
+      "action": "ignore",
+      "check": "actions",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Value names differ only. Not a defect.",
+      "items": [
+        {
+          "component": "1454:7798",
+          "key": "Properties|values:Size",
+          "title": "Size values differ",
+          "componentName": "Button"
+        }
+      ],
+      "checkName": "Actions"
+    },
+    {
+      "at": "2026-11-29T08:45:48.784Z",
+      "action": "ignore",
+      "check": "navigation",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Item count comes from business data at runtime, not a variant property. Not a defect.",
+      "items": [
+        {
+          "component": "781:17271",
+          "key": "Properties|coverage",
+          "title": "3 of 3 variants can't be shown in code",
+          "componentName": "Bottom Navigation"
+        }
+      ],
+      "checkName": "Navigation"
+    },
+    {
+      "at": "2026-11-29T08:45:42.936Z",
+      "action": "ignore",
+      "check": "system-and-typography",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Value names differ only. Not a defect.",
+      "items": [
+        {
+          "component": "1580:2636",
+          "key": "Properties|values:Size",
+          "title": "Size values missing in code",
+          "componentName": "Body"
+        }
+      ],
+      "checkName": "System and typography"
+    },
+    {
+      "at": "2026-11-29T08:45:35.806Z",
+      "action": "ignore",
+      "check": "system-feedback",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Retired terminology only: Figma uses \"error\", code uses \"danger\". Not a defect.",
+      "items": [
+        {
+          "component": "1151:40938",
+          "key": "Naming|retired-code:type:error",
+          "title": "\"error\" is a retired term in code",
+          "componentName": "Alert"
+        },
+        {
+          "component": "1151:40938",
+          "key": "Naming|retired:Status:Error",
+          "title": "\"Error\" is a retired term",
+          "componentName": "Alert"
+        },
+        {
+          "component": "7839:97889",
+          "key": "Naming|retired-code:type:error",
+          "title": "\"error\" is a retired term in code",
+          "componentName": "Toast"
+        },
+        {
+          "component": "7839:97889",
+          "key": "Naming|retired:Status:Error",
+          "title": "\"Error\" is a retired term",
+          "componentName": "Toast"
+        }
+      ],
+      "checkName": "System feedback"
+    },
+    {
+      "at": "2026-11-29T08:45:30.314Z",
+      "action": "ignore",
+      "check": "system-and-typography",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+      "items": [
+        {
+          "component": "1580:2636",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Body"
+        },
+        {
+          "component": "1580:2709",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Text Link"
+        }
+      ],
+      "checkName": "System and typography"
+    },
+    {
+      "at": "2026-11-29T08:45:25.786Z",
+      "action": "ignore",
+      "check": "system-feedback",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+      "items": [
+        {
+          "component": "1151:40938",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Alert"
+        },
+        {
+          "component": "15577:80832",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Loading Indicator"
+        },
+        {
+          "component": "7839:97889",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Toast"
+        },
+        {
+          "component": "8560:2779",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Tooltip"
+        }
+      ],
+      "checkName": "System feedback"
+    },
     {
       "at": "2026-11-29T08:45:20.177Z",
       "action": "ignore",
