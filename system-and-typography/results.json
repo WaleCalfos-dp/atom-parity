@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-11-29T08:47:30.140Z",
-    "durationMs": 103523,
+    "generatedAt": "2026-11-29T08:48:16.849Z",
+    "durationMs": 95710,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -30,7 +30,7 @@
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
         "lastModified": "2026-11-27T10:59:24Z"
       },
-      "exportedAt": "2026-11-29T08:46:27.149Z",
+      "exportedAt": "2026-11-29T08:47:20.444Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -1371,7 +1371,7 @@
       "key": "1580:2636",
       "name": "Body",
       "status": "Drifted",
-      "score": 56,
+      "score": 63,
       "match": "alias",
       "figma": {
         "id": "1580:2636",
@@ -1752,7 +1752,7 @@
           "category": "Properties",
           "subject": "values:Size",
           "label": "Size values",
-          "status": "fail",
+          "status": "ignored",
           "title": "Size values missing in code",
           "owner": "Both",
           "detail": "Missing in code: Caption (closest: caption-small), Micro (closest: caption-micro) · Only in code: caption-small, caption-micro",
@@ -1776,7 +1776,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Value names differ only. Not a defect.",
+            "at": "2026-11-29T08:45:42.936Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "fail"
         },
         {
           "key": "Properties|prop:weight",
@@ -5399,7 +5406,7 @@
     }
   ],
   "summary": {
-    "score": 49,
+    "score": 52,
     "headline": "0 of 3 Figma components match Storybook. 2 have drifted and 1 isn't built yet.",
     "components": {
       "total": 7,
@@ -5415,7 +5422,7 @@
     "checks": {
       "pass": 12,
       "warn": 3,
-      "fail": 4
+      "fail": 3
     },
     "byCategory": {
       "Naming": {
@@ -5426,7 +5433,7 @@
       "Properties": {
         "pass": 0,
         "warn": 2,
-        "fail": 3
+        "fail": 2
       },
       "Tokens": {
         "pass": 0,
@@ -5470,27 +5477,10 @@
       },
       "Both": {
         "warn": 2,
-        "fail": 1
+        "fail": 0
       }
     },
     "themes": [
-      {
-        "category": "Properties",
-        "title": "Property values missing in code",
-        "status": "fail",
-        "owner": "Both",
-        "components": [
-          "Body"
-        ],
-        "items": [
-          {
-            "component": "1580:2636",
-            "key": "Properties|values:Size",
-            "title": "Size values missing in code",
-            "componentName": "Body"
-          }
-        ]
-      },
       {
         "category": "Properties",
         "title": "Figma property missing in code",
@@ -5598,6 +5588,19 @@
         "owner": "Both",
         "reason": "Same component, different naming: Figma \"Body\" vs Storybook \"Text\". Not a defect.",
         "at": "2026-11-25T07:17:04.782Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Body",
+        "componentKey": "1580:2636",
+        "key": "Properties|values:Size",
+        "category": "Properties",
+        "title": "Size values missing in code",
+        "was": "fail",
+        "owner": "Both",
+        "reason": "Value names differ only. Not a defect.",
+        "at": "2026-11-29T08:45:42.936Z",
         "by": "frontenddev.ai",
         "github": null
       },
@@ -5734,19 +5737,6 @@
     ],
     "brokenComponents": [],
     "issues": [
-      {
-        "component": "Body",
-        "componentKey": "1580:2636",
-        "key": "Properties|values:Size",
-        "category": "Properties",
-        "subject": "values:Size",
-        "status": "fail",
-        "title": "Size values missing in code",
-        "detail": "Missing in code: Caption (closest: caption-small), Micro (closest: caption-micro) · Only in code: caption-small, caption-micro",
-        "owner": "Both",
-        "brands": [],
-        "variants": 0
-      },
       {
         "component": "Body",
         "componentKey": "1580:2636",
@@ -6405,9 +6395,33 @@
     "since": "2026-11-27T13:44:49.586Z",
     "previousScore": 47,
     "newFails": [],
-    "fixed": []
+    "fixed": [
+      {
+        "status": "fail",
+        "component": "Body",
+        "title": "Size values missing in code",
+        "category": "Properties",
+        "now": "ignored"
+      }
+    ]
   },
   "activity": [
+    {
+      "at": "2026-11-29T08:45:42.936Z",
+      "action": "ignore",
+      "check": "system-and-typography",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Value names differ only. Not a defect.",
+      "items": [
+        {
+          "component": "1580:2636",
+          "key": "Properties|values:Size",
+          "title": "Size values missing in code",
+          "componentName": "Body"
+        }
+      ]
+    },
     {
       "at": "2026-11-29T08:45:30.314Z",
       "action": "ignore",
