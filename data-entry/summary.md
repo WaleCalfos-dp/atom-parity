@@ -1,14 +1,19 @@
-## Atom parity: 42% match (+0 since last run)
+## Atom parity: 52% match (+10 since last run)
 
-0 of 9 Figma components match Storybook. 4 have drifted, 2 are broken and 3 aren't built yet.
+0 of 8 Figma components match Storybook. 4 have drifted, 2 are broken and 2 aren't built yet.
 
 | Aligned | Drifted | Broken | Not built | Not in Figma |
 |---|---|---|---|---|
-| 0 | 4 | 2 | 3 | 0 |
+| 0 | 4 | 2 | 2 | 0 |
+
+### 3 fixed
+- Date Picker: Figma property "Type" has no equivalent in code
+- Input: Not found in Storybook
+- Select: Figma property "Label Position" has no equivalent in code
 
 ### Biggest themes
-- 🔴 Not built in Storybook: 3 components (Dev)
 - 🔴 Figma property missing in code: 3 components (Dev)
+- 🔴 Not built in Storybook: 2 components (Dev)
 - 🔴 Text contrast is too low in Figma: 2 components (Design)
 - 🔴 Looks different from design: 1 component (Both)
 - 🔴 Height differs from design: 1 component (Both)

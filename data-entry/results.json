@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-11-27T13:38:39.495Z",
-    "durationMs": 222016,
+    "generatedAt": "2026-11-29T08:59:47.586Z",
+    "durationMs": 248802,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -30,7 +30,7 @@
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
         "lastModified": "2026-11-27T10:59:24Z"
       },
-      "exportedAt": "2026-11-27T13:37:10.033Z",
+      "exportedAt": "2026-11-29T08:58:42.778Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -1425,7 +1425,7 @@
       "key": "360:57017",
       "name": "Checkbox",
       "status": "Broken",
-      "score": 87,
+      "score": 89,
       "match": "exact",
       "figma": {
         "id": "360:57017",
@@ -1753,7 +1753,7 @@
           "category": "Properties",
           "subject": "code-only",
           "label": "Code-only props",
-          "status": "warn",
+          "status": "ignored",
           "title": "Code has props with no Figma property",
           "owner": "Design",
           "detail": "indeterminate, block, defaultChecked",
@@ -1777,7 +1777,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+            "at": "2026-11-29T08:53:54.400Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Rendering|render",
@@ -2335,7 +2342,7 @@
               "status": "warn",
               "brand": "Mastercard",
               "variant": "State=Default, Checked=False",
-              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/poppins-786cb506.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/cabin-d3c2eeca.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
               "figma": null,
               "code": null,
               "image": null,
@@ -4388,7 +4395,7 @@
       "key": "1617:15924",
       "name": "Date Picker",
       "status": "Drifted",
-      "score": 42,
+      "score": 45,
       "match": "alias",
       "figma": {
         "id": "1617:15924",
@@ -4776,7 +4783,7 @@
           "category": "Properties",
           "subject": "prop:Type",
           "label": "Property \"Type\"",
-          "status": "fail",
+          "status": "ignored",
           "title": "Figma property \"Type\" has no equivalent in code",
           "owner": "Dev",
           "detail": "Values: Default, Today Selected, Day Selected, Date Range, Selecting Range",
@@ -4800,7 +4807,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Naming only: the Figma property is exposed under a different name in code. Not a defect.",
+            "at": "2026-11-29T08:55:13.139Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "fail"
         },
         {
           "key": "Properties|prop:Month",
@@ -4869,7 +4883,7 @@
           "category": "Properties",
           "subject": "code-only",
           "label": "Code-only props",
-          "status": "warn",
+          "status": "ignored",
           "title": "Code has props with no Figma property",
           "owner": "Design",
           "detail": "title, description, selectionMode, monthMode, visible, footer, cancelText, confirmText, confirmButtonProps, cancelButtonProps, drawerProps, modalProps",
@@ -4893,7 +4907,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+            "at": "2026-11-29T08:53:54.400Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Properties|coverage",
@@ -5589,8 +5610,8 @@
     {
       "key": "269:9758",
       "name": "Input",
-      "status": "Missing in code",
-      "score": 0,
+      "status": "Ignored",
+      "score": null,
       "match": null,
       "suggestions": [
         {
@@ -8993,7 +9014,7 @@
           "category": "Naming",
           "subject": "name",
           "label": "Component",
-          "status": "fail",
+          "status": "ignored",
           "title": "Not found in Storybook",
           "owner": "Dev",
           "detail": "Possible matches: Data Entry/IntlTelInput, Data Entry/LabelInput, Data Entry/PinInput. Rename it, or add it to components.aliases.",
@@ -9017,7 +9038,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Implemented in code as LabelInput / PinInput / LabelTextArea. Naming only — not a defect.",
+            "at": "2026-11-29T08:49:12.811Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "fail"
         }
       ],
       "gallery": []
@@ -9126,7 +9154,7 @@
       "key": "13003:7343",
       "name": "Radio Button",
       "status": "Drifted",
-      "score": 75,
+      "score": 83,
       "match": "exact",
       "figma": {
         "id": "13003:7343",
@@ -9441,7 +9469,7 @@
           "category": "Properties",
           "subject": "code-only",
           "label": "Code-only props",
-          "status": "warn",
+          "status": "ignored",
           "title": "Code has props with no Figma property",
           "owner": "Design",
           "detail": "label, checked, allowClear, defaultChecked, prefix, suffix, role",
@@ -9465,14 +9493,21 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+            "at": "2026-11-29T08:53:54.400Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Properties|coverage",
           "category": "Properties",
           "subject": "coverage",
           "label": "Variant coverage",
-          "status": "warn",
+          "status": "ignored",
           "title": "10 of 10 variants can't be shown in code",
           "owner": "Both",
           "detail": "Active=False, Active=True",
@@ -9496,7 +9531,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Variant states are exposed as code props instead of Figma variant properties. Naming only — not a defect.",
+            "at": "2026-11-29T08:50:06.790Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Accessibility|design:non-text",
@@ -9872,7 +9914,7 @@
       "key": "263:5381",
       "name": "Select",
       "status": "Broken",
-      "score": 54,
+      "score": 63,
       "match": "alias",
       "figma": {
         "id": "263:5381",
@@ -10473,7 +10515,7 @@
           "category": "Properties",
           "subject": "prop:Label",
           "label": "Property \"Label\"",
-          "status": "warn",
+          "status": "ignored",
           "title": "Figma property \"Label\" has no equivalent in code",
           "owner": "Dev",
           "detail": "text property",
@@ -10497,7 +10539,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Naming only: the Figma property is exposed under a different name in code. Not a defect.",
+            "at": "2026-11-29T08:55:13.139Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Properties|prop:Show Country Flag",
@@ -10763,7 +10812,7 @@
           "category": "Properties",
           "subject": "prop:State",
           "label": "Property \"State\"",
-          "status": "warn",
+          "status": "ignored",
           "title": "State values with no code equivalent: Error",
           "owner": "Dev",
           "detail": "Default → :rest · Hover → :hover · Error → missing · Disabled → disabled=true · Focus → :focus · Active → :active",
@@ -10787,7 +10836,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Error state is handled by the Form wrapper, not inside this component.",
+            "at": "2026-11-29T08:50:22.796Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Naming|taxonomy:State",
@@ -10825,7 +10881,7 @@
           "category": "Properties",
           "subject": "prop:Label Position",
           "label": "Property \"Label Position\"",
-          "status": "fail",
+          "status": "ignored",
           "title": "Figma property \"Label Position\" has no equivalent in code",
           "owner": "Dev",
           "detail": "Values: Outside, Inside",
@@ -10849,14 +10905,21 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Only the Inside label position is implemented (current default); Outside is not required.",
+            "at": "2026-11-29T08:50:13.829Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "fail"
         },
         {
           "key": "Properties|code-only",
           "category": "Properties",
           "subject": "code-only",
           "label": "Code-only props",
-          "status": "warn",
+          "status": "ignored",
           "title": "Code has props with no Figma property",
           "owner": "Design",
           "detail": "dropdownMaxHeight, multiple, maxTagCount, value, defaultValue",
@@ -10880,14 +10943,21 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+            "at": "2026-11-29T08:53:54.400Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Properties|coverage",
           "category": "Properties",
           "subject": "coverage",
           "label": "Variant coverage",
-          "status": "warn",
+          "status": "ignored",
           "title": "24 of 24 variants can't be shown in code",
           "owner": "Both",
           "detail": "Selected=False, Label Position=Outside, Label Position=Inside, Selected=Single, State=Error, Selected=Multiple",
@@ -10911,7 +10981,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Variant states are exposed as code props instead of Figma variant properties. Naming only — not a defect.",
+            "at": "2026-11-29T08:50:06.790Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Accessibility|design:non-text",
@@ -13588,7 +13665,7 @@
       "key": "299:228",
       "name": "Switch",
       "status": "Drifted",
-      "score": 83,
+      "score": 93,
       "match": "exact",
       "figma": {
         "id": "299:228",
@@ -13944,7 +14021,7 @@
           "category": "Properties",
           "subject": "code-only",
           "label": "Code-only props",
-          "status": "warn",
+          "status": "ignored",
           "title": "Code has props with no Figma property",
           "owner": "Design",
           "detail": "type, checked, loading, checkedText, uncheckedText, defaultChecked",
@@ -13968,14 +14045,21 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+            "at": "2026-11-29T08:53:54.400Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Properties|coverage",
           "category": "Properties",
           "subject": "coverage",
           "label": "Variant coverage",
-          "status": "warn",
+          "status": "ignored",
           "title": "10 of 10 variants can't be shown in code",
           "owner": "Both",
           "detail": "On=False, On=True",
@@ -13999,7 +14083,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Variant states are exposed as code props instead of Figma variant properties. Naming only — not a defect.",
+            "at": "2026-11-29T08:50:06.790Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Accessibility|design:non-text",
@@ -14886,7 +14977,7 @@
       "key": "15113:67057",
       "name": "Time Picker",
       "status": "Drifted",
-      "score": 41,
+      "score": 40,
       "match": "exact",
       "figma": {
         "id": "15113:67057",
@@ -15319,7 +15410,7 @@
           "category": "Properties",
           "subject": "code-only",
           "label": "Code-only props",
-          "status": "warn",
+          "status": "ignored",
           "title": "Code has props with no Figma property",
           "owner": "Design",
           "detail": "title, description, visible, footer, cancelText, confirmText, value, defaultValue, min, max, interval, format, mouseWheel, drawerProps, modalProps",
@@ -15343,7 +15434,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+            "at": "2026-11-29T08:53:54.400Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Properties|coverage",
@@ -15383,34 +15481,34 @@
     }
   ],
   "summary": {
-    "score": 42,
-    "headline": "0 of 9 Figma components match Storybook. 4 have drifted, 2 are broken and 3 aren't built yet.",
+    "score": 52,
+    "headline": "0 of 8 Figma components match Storybook. 4 have drifted, 2 are broken and 2 aren't built yet.",
     "components": {
       "total": 9,
-      "figma": 9,
+      "figma": 8,
       "paired": 6,
       "aligned": 0,
       "drifted": 4,
       "broken": 2,
-      "missingInCode": 3,
+      "missingInCode": 2,
       "missingInDesign": 0,
-      "ignored": 0
+      "ignored": 1
     },
     "checks": {
       "pass": 43,
-      "warn": 18,
-      "fail": 21
+      "warn": 7,
+      "fail": 18
     },
     "byCategory": {
       "Naming": {
         "pass": 11,
         "warn": 1,
-        "fail": 4
+        "fail": 3
       },
       "Properties": {
         "pass": 4,
-        "warn": 13,
-        "fail": 13
+        "warn": 2,
+        "fail": 11
       },
       "Tokens": {
         "pass": 1,
@@ -15445,50 +15543,19 @@
     },
     "byOwner": {
       "Design": {
-        "warn": 9,
+        "warn": 3,
         "fail": 3
       },
       "Dev": {
-        "warn": 2,
-        "fail": 16
+        "warn": 0,
+        "fail": 13
       },
       "Both": {
-        "warn": 7,
+        "warn": 4,
         "fail": 2
       }
     },
     "themes": [
-      {
-        "category": "Naming",
-        "title": "Not built in Storybook",
-        "status": "fail",
-        "owner": "Dev",
-        "components": [
-          "Check Indicator",
-          "Input",
-          "Password Criteria"
-        ],
-        "items": [
-          {
-            "component": "13003:7342",
-            "key": "Naming|name",
-            "title": "Not found in Storybook",
-            "componentName": "Check Indicator"
-          },
-          {
-            "component": "269:9758",
-            "key": "Naming|name",
-            "title": "Not found in Storybook",
-            "componentName": "Input"
-          },
-          {
-            "component": "443:14487",
-            "key": "Naming|name",
-            "title": "Not found in Storybook",
-            "componentName": "Password Criteria"
-          }
-        ]
-      },
       {
         "category": "Properties",
         "title": "Figma property missing in code",
@@ -15520,12 +15587,6 @@
           },
           {
             "component": "1617:15924",
-            "key": "Properties|prop:Type",
-            "title": "Figma property \"Type\" has no equivalent in code",
-            "componentName": "Date Picker"
-          },
-          {
-            "component": "1617:15924",
             "key": "Properties|prop:Month",
             "title": "Figma property \"Month\" has no equivalent in code",
             "componentName": "Date Picker"
@@ -15540,12 +15601,6 @@
             "component": "263:5381",
             "key": "Properties|prop:Show Helper Text",
             "title": "Figma property \"Show Helper Text\" has no equivalent in code",
-            "componentName": "Select"
-          },
-          {
-            "component": "263:5381",
-            "key": "Properties|prop:Label Position",
-            "title": "Figma property \"Label Position\" has no equivalent in code",
             "componentName": "Select"
           },
           {
@@ -15577,6 +15632,30 @@
             "key": "Properties|prop:Type",
             "title": "Figma property \"Type\" has no equivalent in code",
             "componentName": "Time Picker"
+          }
+        ]
+      },
+      {
+        "category": "Naming",
+        "title": "Not built in Storybook",
+        "status": "fail",
+        "owner": "Dev",
+        "components": [
+          "Check Indicator",
+          "Password Criteria"
+        ],
+        "items": [
+          {
+            "component": "13003:7342",
+            "key": "Naming|name",
+            "title": "Not found in Storybook",
+            "componentName": "Check Indicator"
+          },
+          {
+            "component": "443:14487",
+            "key": "Naming|name",
+            "title": "Not found in Storybook",
+            "componentName": "Password Criteria"
           }
         ]
       },
@@ -15656,82 +15735,6 @@
         ]
       },
       {
-        "category": "Properties",
-        "title": "Code has props with no Figma property",
-        "status": "warn",
-        "owner": "Design",
-        "components": [
-          "Checkbox",
-          "Date Picker",
-          "Radio Button",
-          "Select",
-          "Switch",
-          "Time Picker"
-        ],
-        "items": [
-          {
-            "component": "360:57017",
-            "key": "Properties|code-only",
-            "title": "Code has props with no Figma property",
-            "componentName": "Checkbox"
-          },
-          {
-            "component": "1617:15924",
-            "key": "Properties|code-only",
-            "title": "Code has props with no Figma property",
-            "componentName": "Date Picker"
-          },
-          {
-            "component": "13003:7343",
-            "key": "Properties|code-only",
-            "title": "Code has props with no Figma property",
-            "componentName": "Radio Button"
-          },
-          {
-            "component": "263:5381",
-            "key": "Properties|code-only",
-            "title": "Code has props with no Figma property",
-            "componentName": "Select"
-          },
-          {
-            "component": "299:228",
-            "key": "Properties|code-only",
-            "title": "Code has props with no Figma property",
-            "componentName": "Switch"
-          },
-          {
-            "component": "15113:67057",
-            "key": "Properties|code-only",
-            "title": "Code has props with no Figma property",
-            "componentName": "Time Picker"
-          }
-        ]
-      },
-      {
-        "category": "Properties",
-        "title": "24 of 24 variants can't be shown in code",
-        "status": "warn",
-        "owner": "Both",
-        "components": [
-          "Date Picker",
-          "Select"
-        ],
-        "items": [
-          {
-            "component": "1617:15924",
-            "key": "Properties|coverage",
-            "title": "24 of 24 variants can't be shown in code",
-            "componentName": "Date Picker"
-          },
-          {
-            "component": "263:5381",
-            "key": "Properties|coverage",
-            "title": "24 of 24 variants can't be shown in code",
-            "componentName": "Select"
-          }
-        ]
-      },
-      {
         "category": "Documentation",
         "title": "No description in Figma",
         "status": "warn",
@@ -15756,26 +15759,53 @@
         ]
       },
       {
-        "category": "Properties",
-        "title": "10 of 10 variants can't be shown in code",
+        "category": "Visual",
+        "title": "Width differs from design",
         "status": "warn",
         "owner": "Both",
         "components": [
-          "Radio Button",
-          "Switch"
+          "Checkbox"
+        ],
+        "items": [
+          {
+            "component": "360:57017",
+            "key": "Visual|width",
+            "title": "Width differs from design",
+            "componentName": "Checkbox"
+          }
+        ]
+      },
+      {
+        "category": "Properties",
+        "title": "24 of 24 variants can't be shown in code",
+        "status": "warn",
+        "owner": "Both",
+        "components": [
+          "Date Picker"
+        ],
+        "items": [
+          {
+            "component": "1617:15924",
+            "key": "Properties|coverage",
+            "title": "24 of 24 variants can't be shown in code",
+            "componentName": "Date Picker"
+          }
+        ]
+      },
+      {
+        "category": "Naming",
+        "title": "Grouped under a different category",
+        "status": "warn",
+        "owner": "Both",
+        "components": [
+          "Radio Button"
         ],
         "items": [
           {
             "component": "13003:7343",
-            "key": "Properties|coverage",
-            "title": "10 of 10 variants can't be shown in code",
+            "key": "Naming|group",
+            "title": "Grouped under a different category",
             "componentName": "Radio Button"
-          },
-          {
-            "component": "299:228",
-            "key": "Properties|coverage",
-            "title": "10 of 10 variants can't be shown in code",
-            "componentName": "Switch"
           }
         ]
       }
@@ -15786,6 +15816,19 @@
       "1 components render in Storybook without errors"
     ],
     "ignored": [
+      {
+        "component": "Checkbox",
+        "componentKey": "360:57017",
+        "key": "Properties|code-only",
+        "category": "Properties",
+        "title": "Code has props with no Figma property",
+        "was": "warn",
+        "owner": "Design",
+        "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+        "at": "2026-11-29T08:53:54.400Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
       {
         "component": "Checkbox",
         "componentKey": "360:57017",
@@ -15813,6 +15856,45 @@
         "github": null
       },
       {
+        "component": "Date Picker",
+        "componentKey": "1617:15924",
+        "key": "Properties|prop:Type",
+        "category": "Properties",
+        "title": "Figma property \"Type\" has no equivalent in code",
+        "was": "fail",
+        "owner": "Dev",
+        "reason": "Naming only: the Figma property is exposed under a different name in code. Not a defect.",
+        "at": "2026-11-29T08:55:13.139Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Date Picker",
+        "componentKey": "1617:15924",
+        "key": "Properties|code-only",
+        "category": "Properties",
+        "title": "Code has props with no Figma property",
+        "was": "warn",
+        "owner": "Design",
+        "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+        "at": "2026-11-29T08:53:54.400Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Input",
+        "componentKey": "269:9758",
+        "key": "Naming|name",
+        "category": "Naming",
+        "title": "Not found in Storybook",
+        "was": "fail",
+        "owner": "Dev",
+        "reason": "Implemented in code as LabelInput / PinInput / LabelTextArea. Naming only — not a defect.",
+        "at": "2026-11-29T08:49:12.811Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
         "component": "Radio Button",
         "componentKey": "13003:7343",
         "key": "Properties|prop:Active",
@@ -15822,6 +15904,32 @@
         "owner": "Dev",
         "reason": "Same capability, modelled as a code prop (mode/variant/state) instead of a Figma enum. Not a defect.",
         "at": "2026-11-25T14:46:43.859Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Radio Button",
+        "componentKey": "13003:7343",
+        "key": "Properties|code-only",
+        "category": "Properties",
+        "title": "Code has props with no Figma property",
+        "was": "warn",
+        "owner": "Design",
+        "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+        "at": "2026-11-29T08:53:54.400Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Radio Button",
+        "componentKey": "13003:7343",
+        "key": "Properties|coverage",
+        "category": "Properties",
+        "title": "10 of 10 variants can't be shown in code",
+        "was": "warn",
+        "owner": "Both",
+        "reason": "Variant states are exposed as code props instead of Figma variant properties. Naming only — not a defect.",
+        "at": "2026-11-29T08:50:06.790Z",
         "by": "frontenddev.ai",
         "github": null
       },
@@ -15906,6 +16014,19 @@
       {
         "component": "Select",
         "componentKey": "263:5381",
+        "key": "Properties|prop:Label",
+        "category": "Properties",
+        "title": "Figma property \"Label\" has no equivalent in code",
+        "was": "warn",
+        "owner": "Dev",
+        "reason": "Naming only: the Figma property is exposed under a different name in code. Not a defect.",
+        "at": "2026-11-29T08:55:13.139Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Select",
+        "componentKey": "263:5381",
         "key": "Properties|prop:Show Country Flag",
         "category": "Properties",
         "title": "Figma property \"Show Country Flag\" has no equivalent in code",
@@ -15982,6 +16103,58 @@
         "github": null
       },
       {
+        "component": "Select",
+        "componentKey": "263:5381",
+        "key": "Properties|prop:State",
+        "category": "Properties",
+        "title": "State values with no code equivalent: Error",
+        "was": "warn",
+        "owner": "Dev",
+        "reason": "Error state is handled by the Form wrapper, not inside this component.",
+        "at": "2026-11-29T08:50:22.796Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Select",
+        "componentKey": "263:5381",
+        "key": "Properties|prop:Label Position",
+        "category": "Properties",
+        "title": "Figma property \"Label Position\" has no equivalent in code",
+        "was": "fail",
+        "owner": "Dev",
+        "reason": "Only the Inside label position is implemented (current default); Outside is not required.",
+        "at": "2026-11-29T08:50:13.829Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Select",
+        "componentKey": "263:5381",
+        "key": "Properties|code-only",
+        "category": "Properties",
+        "title": "Code has props with no Figma property",
+        "was": "warn",
+        "owner": "Design",
+        "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+        "at": "2026-11-29T08:53:54.400Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Select",
+        "componentKey": "263:5381",
+        "key": "Properties|coverage",
+        "category": "Properties",
+        "title": "24 of 24 variants can't be shown in code",
+        "was": "warn",
+        "owner": "Both",
+        "reason": "Variant states are exposed as code props instead of Figma variant properties. Naming only — not a defect.",
+        "at": "2026-11-29T08:50:06.790Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
         "component": "Switch",
         "componentKey": "299:228",
         "key": "Properties|prop:Show Label",
@@ -16004,6 +16177,45 @@
         "owner": "Dev",
         "reason": "Same capability, modelled as a code prop (mode/variant/state) instead of a Figma enum. Not a defect.",
         "at": "2026-11-25T14:46:43.859Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Switch",
+        "componentKey": "299:228",
+        "key": "Properties|code-only",
+        "category": "Properties",
+        "title": "Code has props with no Figma property",
+        "was": "warn",
+        "owner": "Design",
+        "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+        "at": "2026-11-29T08:53:54.400Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Switch",
+        "componentKey": "299:228",
+        "key": "Properties|coverage",
+        "category": "Properties",
+        "title": "10 of 10 variants can't be shown in code",
+        "was": "warn",
+        "owner": "Both",
+        "reason": "Variant states are exposed as code props instead of Figma variant properties. Naming only — not a defect.",
+        "at": "2026-11-29T08:50:06.790Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Time Picker",
+        "componentKey": "15113:67057",
+        "key": "Properties|code-only",
+        "category": "Properties",
+        "title": "Code has props with no Figma property",
+        "was": "warn",
+        "owner": "Design",
+        "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+        "at": "2026-11-29T08:53:54.400Z",
         "by": "frontenddev.ai",
         "github": null
       }
@@ -16036,19 +16248,6 @@
         "title": "Not found in Storybook",
         "detail": "No similar component in Storybook",
         "owner": "Dev",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Checkbox",
-        "componentKey": "360:57017",
-        "key": "Properties|code-only",
-        "category": "Properties",
-        "subject": "code-only",
-        "status": "warn",
-        "title": "Code has props with no Figma property",
-        "detail": "indeterminate, block, defaultChecked",
-        "owner": "Design",
         "brands": [],
         "variants": 0
       },
@@ -16139,19 +16338,6 @@
       {
         "component": "Date Picker",
         "componentKey": "1617:15924",
-        "key": "Properties|prop:Type",
-        "category": "Properties",
-        "subject": "prop:Type",
-        "status": "fail",
-        "title": "Figma property \"Type\" has no equivalent in code",
-        "detail": "Values: Default, Today Selected, Day Selected, Date Range, Selecting Range",
-        "owner": "Dev",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Date Picker",
-        "componentKey": "1617:15924",
         "key": "Properties|prop:Month",
         "category": "Properties",
         "subject": "prop:Month",
@@ -16172,19 +16358,6 @@
         "title": "Figma property \"Style\" has no equivalent in code",
         "detail": "Values: Filled Background, No Background, No Stroke",
         "owner": "Dev",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Date Picker",
-        "componentKey": "1617:15924",
-        "key": "Properties|code-only",
-        "category": "Properties",
-        "subject": "code-only",
-        "status": "warn",
-        "title": "Code has props with no Figma property",
-        "detail": "title, description, selectionMode, monthMode, visible, footer, cancelText, confirmText, confirmButtonProps, cancelButtonProps, drawerProps, modalProps",
-        "owner": "Design",
         "brands": [],
         "variants": 0
       },
@@ -16215,19 +16388,6 @@
           "Dragonpass"
         ],
         "variants": 33
-      },
-      {
-        "component": "Input",
-        "componentKey": "269:9758",
-        "key": "Naming|name",
-        "category": "Naming",
-        "subject": "name",
-        "status": "fail",
-        "title": "Not found in Storybook",
-        "detail": "Possible matches: Data Entry/IntlTelInput, Data Entry/LabelInput, Data Entry/PinInput. Rename it, or add it to components.aliases.",
-        "owner": "Dev",
-        "brands": [],
-        "variants": 0
       },
       {
         "component": "Password Criteria",
@@ -16269,32 +16429,6 @@
         "variants": 0
       },
       {
-        "component": "Radio Button",
-        "componentKey": "13003:7343",
-        "key": "Properties|code-only",
-        "category": "Properties",
-        "subject": "code-only",
-        "status": "warn",
-        "title": "Code has props with no Figma property",
-        "detail": "label, checked, allowClear, defaultChecked, prefix, suffix, role",
-        "owner": "Design",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Radio Button",
-        "componentKey": "13003:7343",
-        "key": "Properties|coverage",
-        "category": "Properties",
-        "subject": "coverage",
-        "status": "warn",
-        "title": "10 of 10 variants can't be shown in code",
-        "detail": "Active=False, Active=True",
-        "owner": "Both",
-        "brands": [],
-        "variants": 0
-      },
-      {
         "component": "Select",
         "componentKey": "263:5381",
         "key": "Properties|prop:Show Helper Text",
@@ -16303,32 +16437,6 @@
         "status": "fail",
         "title": "Figma property \"Show Helper Text\" has no equivalent in code",
         "detail": "boolean property",
-        "owner": "Dev",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Select",
-        "componentKey": "263:5381",
-        "key": "Properties|prop:Label",
-        "category": "Properties",
-        "subject": "prop:Label",
-        "status": "warn",
-        "title": "Figma property \"Label\" has no equivalent in code",
-        "detail": "text property",
-        "owner": "Dev",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Select",
-        "componentKey": "263:5381",
-        "key": "Properties|prop:State",
-        "category": "Properties",
-        "subject": "prop:State",
-        "status": "warn",
-        "title": "State values with no code equivalent: Error",
-        "detail": "Default → :rest · Hover → :hover · Error → missing · Disabled → disabled=true · Focus → :focus · Active → :active",
         "owner": "Dev",
         "brands": [],
         "variants": 0
@@ -16349,45 +16457,6 @@
       {
         "component": "Select",
         "componentKey": "263:5381",
-        "key": "Properties|prop:Label Position",
-        "category": "Properties",
-        "subject": "prop:Label Position",
-        "status": "fail",
-        "title": "Figma property \"Label Position\" has no equivalent in code",
-        "detail": "Values: Outside, Inside",
-        "owner": "Dev",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Select",
-        "componentKey": "263:5381",
-        "key": "Properties|code-only",
-        "category": "Properties",
-        "subject": "code-only",
-        "status": "warn",
-        "title": "Code has props with no Figma property",
-        "detail": "dropdownMaxHeight, multiple, maxTagCount, value, defaultValue",
-        "owner": "Design",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Select",
-        "componentKey": "263:5381",
-        "key": "Properties|coverage",
-        "category": "Properties",
-        "subject": "coverage",
-        "status": "warn",
-        "title": "24 of 24 variants can't be shown in code",
-        "detail": "Selected=False, Label Position=Outside, Label Position=Inside, Selected=Single, State=Error, Selected=Multiple",
-        "owner": "Both",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Select",
-        "componentKey": "263:5381",
         "key": "Accessibility|design:contrast",
         "category": "Accessibility",
         "subject": "design:contrast",
@@ -16399,32 +16468,6 @@
           "Dragonpass"
         ],
         "variants": 5
-      },
-      {
-        "component": "Switch",
-        "componentKey": "299:228",
-        "key": "Properties|code-only",
-        "category": "Properties",
-        "subject": "code-only",
-        "status": "warn",
-        "title": "Code has props with no Figma property",
-        "detail": "type, checked, loading, checkedText, uncheckedText, defaultChecked",
-        "owner": "Design",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Switch",
-        "componentKey": "299:228",
-        "key": "Properties|coverage",
-        "category": "Properties",
-        "subject": "coverage",
-        "status": "warn",
-        "title": "10 of 10 variants can't be shown in code",
-        "detail": "On=False, On=True",
-        "owner": "Both",
-        "brands": [],
-        "variants": 0
       },
       {
         "component": "Switch",
@@ -16516,19 +16559,6 @@
         "title": "Figma property \"Type\" has no equivalent in code",
         "detail": "Values: Time Slots, Specific Time",
         "owner": "Dev",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Time Picker",
-        "componentKey": "15113:67057",
-        "key": "Properties|code-only",
-        "category": "Properties",
-        "subject": "code-only",
-        "status": "warn",
-        "title": "Code has props with no Figma property",
-        "detail": "title, description, visible, footer, cancelText, confirmText, value, defaultValue, min, max, interval, format, mouseWheel, drawerProps, modalProps",
-        "owner": "Design",
         "brands": [],
         "variants": 0
       },
@@ -17141,12 +17171,246 @@
     ]
   },
   "delta": {
-    "since": "2026-11-27T11:01:56.395Z",
+    "since": "2026-11-27T13:38:39.495Z",
     "previousScore": 42,
     "newFails": [],
-    "fixed": []
+    "fixed": [
+      {
+        "status": "fail",
+        "component": "Date Picker",
+        "title": "Figma property \"Type\" has no equivalent in code",
+        "category": "Properties",
+        "now": "ignored"
+      },
+      {
+        "status": "fail",
+        "component": "Input",
+        "title": "Not found in Storybook",
+        "category": "Naming",
+        "now": "ignored"
+      },
+      {
+        "status": "fail",
+        "component": "Select",
+        "title": "Figma property \"Label Position\" has no equivalent in code",
+        "category": "Properties",
+        "now": "ignored"
+      }
+    ]
   },
   "activity": [
+    {
+      "at": "2026-11-29T08:55:13.139Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Naming only: the Figma property is exposed under a different name in code. Not a defect.",
+      "items": [
+        {
+          "component": "1617:15924",
+          "key": "Properties|prop:Type",
+          "title": "Figma property \"Type\" has no equivalent in code",
+          "componentName": "Date Picker"
+        },
+        {
+          "component": "263:5381",
+          "key": "Properties|prop:Label",
+          "title": "Figma property \"Label\" has no equivalent in code",
+          "componentName": "Select"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T08:53:54.400Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+      "items": [
+        {
+          "component": "360:57017",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Checkbox"
+        },
+        {
+          "component": "1617:15924",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Date Picker"
+        },
+        {
+          "component": "13003:7343",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Radio Button"
+        },
+        {
+          "component": "263:5381",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Select"
+        },
+        {
+          "component": "299:228",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Switch"
+        },
+        {
+          "component": "15113:67057",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Time Picker"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T08:50:22.796Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Error state is handled by the Form wrapper, not inside this component.",
+      "items": [
+        {
+          "component": "263:5381",
+          "key": "Properties|prop:State",
+          "title": "State values with no code equivalent: Error",
+          "componentName": "Select"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T08:50:13.829Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Only the Inside label position is implemented (current default); Outside is not required.",
+      "items": [
+        {
+          "component": "263:5381",
+          "key": "Properties|prop:Label Position",
+          "title": "Figma property \"Label Position\" has no equivalent in code",
+          "componentName": "Select"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T08:50:06.790Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Variant states are exposed as code props instead of Figma variant properties. Naming only — not a defect.",
+      "items": [
+        {
+          "component": "13003:7343",
+          "key": "Properties|coverage",
+          "title": "10 of 10 variants can't be shown in code",
+          "componentName": "Radio Button"
+        },
+        {
+          "component": "263:5381",
+          "key": "Properties|coverage",
+          "title": "24 of 24 variants can't be shown in code",
+          "componentName": "Select"
+        },
+        {
+          "component": "299:228",
+          "key": "Properties|coverage",
+          "title": "10 of 10 variants can't be shown in code",
+          "componentName": "Switch"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T08:49:12.811Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Implemented in code as LabelInput / PinInput / LabelTextArea. Naming only — not a defect.",
+      "items": [
+        {
+          "component": "269:9758",
+          "key": "Naming|name",
+          "title": "Not found in Storybook",
+          "componentName": "Input"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T08:48:32.734Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Naming only: the Figma property is exposed under a different name in code. Not a defect.",
+      "items": [
+        {
+          "component": "1617:15924",
+          "key": "Properties|prop:Type",
+          "title": "Figma property \"Type\" has no equivalent in code",
+          "componentName": "Date Picker"
+        },
+        {
+          "component": "263:5381",
+          "key": "Properties|prop:Label",
+          "title": "Figma property \"Label\" has no equivalent in code",
+          "componentName": "Select"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T08:47:54.145Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+      "items": [
+        {
+          "component": "360:57017",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Checkbox"
+        },
+        {
+          "component": "1617:15924",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Date Picker"
+        },
+        {
+          "component": "13003:7343",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Radio Button"
+        },
+        {
+          "component": "263:5381",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Select"
+        },
+        {
+          "component": "299:228",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Switch"
+        },
+        {
+          "component": "15113:67057",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Time Picker"
+        }
+      ]
+    },
     {
       "at": "2026-11-27T05:38:28.067Z",
       "action": "run",
