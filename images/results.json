@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-11-27T13:43:18.155Z",
-    "durationMs": 83825,
+    "generatedAt": "2026-11-29T08:52:38.433Z",
+    "durationMs": 104802,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -30,7 +30,7 @@
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
         "lastModified": "2026-11-27T10:59:24Z"
       },
-      "exportedAt": "2026-11-27T13:42:06.466Z",
+      "exportedAt": "2026-11-29T08:51:47.765Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -1370,8 +1370,8 @@
     {
       "key": "8469:708",
       "name": "Lightbox Image Viewer",
-      "status": "Drifted",
-      "score": 83,
+      "status": "Aligned",
+      "score": 100,
       "match": "alias",
       "figma": {
         "id": "8469:708",
@@ -1812,7 +1812,7 @@
           "category": "Properties",
           "subject": "coverage",
           "label": "Variant coverage",
-          "status": "warn",
+          "status": "ignored",
           "title": "3 of 3 variants can't be shown in code",
           "owner": "Both",
           "detail": "Breakpoint=Desktop, Breakpoint=Tablet, Breakpoint=Mobile",
@@ -1836,7 +1836,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Breakpoints are detected automatically in code; per-breakpoint variants are obsolete.",
+            "at": "2026-11-29T08:49:38.423Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         }
       ],
       "gallery": [],
@@ -1905,14 +1912,14 @@
     }
   ],
   "summary": {
-    "score": 42,
-    "headline": "0 of 2 Figma components match Storybook. 1 has drifted and 1 isn't built yet.",
+    "score": 50,
+    "headline": "1 of 2 Figma components match Storybook. 1 isn't built yet.",
     "components": {
       "total": 2,
       "figma": 2,
       "paired": 1,
-      "aligned": 0,
-      "drifted": 1,
+      "aligned": 1,
+      "drifted": 0,
       "broken": 0,
       "missingInCode": 1,
       "missingInDesign": 0,
@@ -1920,7 +1927,7 @@
     },
     "checks": {
       "pass": 2,
-      "warn": 1,
+      "warn": 0,
       "fail": 1
     },
     "byCategory": {
@@ -1931,7 +1938,7 @@
       },
       "Properties": {
         "pass": 0,
-        "warn": 1,
+        "warn": 0,
         "fail": 0
       },
       "Tokens": {
@@ -1975,7 +1982,7 @@
         "fail": 1
       },
       "Both": {
-        "warn": 1,
+        "warn": 0,
         "fail": 0
       }
     },
@@ -1996,28 +2003,12 @@
             "componentName": "Product Images"
           }
         ]
-      },
-      {
-        "category": "Properties",
-        "title": "3 of 3 variants can't be shown in code",
-        "status": "warn",
-        "owner": "Both",
-        "components": [
-          "Lightbox Image Viewer"
-        ],
-        "items": [
-          {
-            "component": "8469:708",
-            "key": "Properties|coverage",
-            "title": "3 of 3 variants can't be shown in code",
-            "componentName": "Lightbox Image Viewer"
-          }
-        ]
       }
     ],
     "works": [
+      "1 component fully aligned: Lightbox Image Viewer",
       "37 of 45 design tokens have the same value in code across every brand",
-      "No failures in: Properties, Documentation"
+      "No failures in: Documentation"
     ],
     "ignored": [
       {
@@ -2110,23 +2101,23 @@
         "at": "2026-11-25T15:28:27.067Z",
         "by": "frontenddev.ai",
         "github": null
-      }
-    ],
-    "brokenComponents": [],
-    "issues": [
+      },
       {
         "component": "Lightbox Image Viewer",
         "componentKey": "8469:708",
         "key": "Properties|coverage",
         "category": "Properties",
-        "subject": "coverage",
-        "status": "warn",
         "title": "3 of 3 variants can't be shown in code",
-        "detail": "Breakpoint=Desktop, Breakpoint=Tablet, Breakpoint=Mobile",
+        "was": "warn",
         "owner": "Both",
-        "brands": [],
-        "variants": 0
-      },
+        "reason": "Breakpoints are detected automatically in code; per-breakpoint variants are obsolete.",
+        "at": "2026-11-29T08:49:38.423Z",
+        "by": "frontenddev.ai",
+        "github": null
+      }
+    ],
+    "brokenComponents": [],
+    "issues": [
       {
         "component": "Product Images",
         "componentKey": "8468:8021",
@@ -2496,12 +2487,28 @@
     "issues": []
   },
   "delta": {
-    "since": "2026-11-27T11:07:06.967Z",
+    "since": "2026-11-27T13:43:18.155Z",
     "previousScore": 42,
     "newFails": [],
     "fixed": []
   },
   "activity": [
+    {
+      "at": "2026-11-29T08:49:38.423Z",
+      "action": "ignore",
+      "check": "images",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Breakpoints are detected automatically in code; per-breakpoint variants are obsolete.",
+      "items": [
+        {
+          "component": "8469:708",
+          "key": "Properties|coverage",
+          "title": "3 of 3 variants can't be shown in code",
+          "componentName": "Lightbox Image Viewer"
+        }
+      ]
+    },
     {
       "at": "2026-11-25T15:28:27.067Z",
       "action": "ignore",
