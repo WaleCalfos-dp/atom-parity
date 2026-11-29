@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-11-29T08:59:53.873Z",
-    "durationMs": 193000,
+    "generatedAt": "2026-11-29T11:31:52.477Z",
+    "durationMs": 160003,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -30,7 +30,7 @@
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
         "lastModified": "2026-11-27T10:59:24Z"
       },
-      "exportedAt": "2026-11-29T08:58:51.777Z",
+      "exportedAt": "2026-11-29T11:30:35.362Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -9154,7 +9154,7 @@
       "key": "13003:7343",
       "name": "Radio Button",
       "status": "Drifted",
-      "score": 83,
+      "score": 90,
       "match": "exact",
       "figma": {
         "id": "13003:7343",
@@ -9307,7 +9307,7 @@
           "category": "Naming",
           "subject": "group",
           "label": "Category",
-          "status": "warn",
+          "status": "ignored",
           "title": "Grouped under a different category",
           "owner": "Both",
           "detail": "Figma \"DATA ENTRY\" · Storybook \"Actions\"",
@@ -9331,7 +9331,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Same component, different naming: Figma \"Tag\" vs Storybook \"Radio Button\". Not a defect.",
+            "at": "2026-11-29T11:27:03.983Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Documentation|docs-code",
@@ -15488,7 +15495,7 @@
     }
   ],
   "summary": {
-    "score": 53,
+    "score": 54,
     "headline": "0 of 8 Figma components match Storybook. 4 have drifted, 2 are broken and 2 aren't built yet.",
     "components": {
       "total": 9,
@@ -15503,13 +15510,13 @@
     },
     "checks": {
       "pass": 43,
-      "warn": 7,
+      "warn": 6,
       "fail": 17
     },
     "byCategory": {
       "Naming": {
         "pass": 11,
-        "warn": 1,
+        "warn": 0,
         "fail": 3
       },
       "Properties": {
@@ -15558,7 +15565,7 @@
         "fail": 12
       },
       "Both": {
-        "warn": 4,
+        "warn": 3,
         "fail": 2
       }
     },
@@ -15793,19 +15800,19 @@
         ]
       },
       {
-        "category": "Naming",
-        "title": "Grouped under a different category",
+        "category": "Accessibility",
+        "title": "Field edge is hard to see in Figma",
         "status": "warn",
-        "owner": "Both",
+        "owner": "Design",
         "components": [
-          "Radio Button"
+          "Switch"
         ],
         "items": [
           {
-            "component": "13003:7343",
-            "key": "Naming|group",
-            "title": "Grouped under a different category",
-            "componentName": "Radio Button"
+            "component": "299:228",
+            "key": "Accessibility|design:non-text",
+            "title": "Field edge is hard to see in Figma",
+            "componentName": "Switch"
           }
         ]
       }
@@ -15891,6 +15898,19 @@
         "owner": "Dev",
         "reason": "Implemented in code as LabelInput / PinInput / LabelTextArea. Naming only — not a defect.",
         "at": "2026-11-29T08:49:12.811Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Radio Button",
+        "componentKey": "13003:7343",
+        "key": "Naming|group",
+        "category": "Naming",
+        "title": "Grouped under a different category",
+        "was": "warn",
+        "owner": "Both",
+        "reason": "Same component, different naming: Figma \"Tag\" vs Storybook \"Radio Button\". Not a defect.",
+        "at": "2026-11-29T11:27:03.983Z",
         "by": "frontenddev.ai",
         "github": null
       },
@@ -16412,19 +16432,6 @@
         "title": "Not found in Storybook",
         "detail": "No similar component in Storybook",
         "owner": "Dev",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Radio Button",
-        "componentKey": "13003:7343",
-        "key": "Naming|group",
-        "category": "Naming",
-        "subject": "group",
-        "status": "warn",
-        "title": "Grouped under a different category",
-        "detail": "Figma \"DATA ENTRY\" · Storybook \"Actions\"",
-        "owner": "Both",
         "brands": [],
         "variants": 0
       },
@@ -17171,41 +17178,28 @@
     ]
   },
   "delta": {
-    "since": "2026-11-27T13:38:39.495Z",
-    "previousScore": 42,
+    "since": "2026-11-29T08:59:53.873Z",
+    "previousScore": 53,
     "newFails": [],
-    "fixed": [
-      {
-        "status": "fail",
-        "component": "Date Picker",
-        "title": "Figma property \"Type\" has no equivalent in code",
-        "category": "Properties",
-        "now": "ignored"
-      },
-      {
-        "status": "fail",
-        "component": "Input",
-        "title": "Not found in Storybook",
-        "category": "Naming",
-        "now": "ignored"
-      },
-      {
-        "status": "fail",
-        "component": "Select",
-        "title": "Figma property \"Show Helper Text\" has no equivalent in code",
-        "category": "Properties",
-        "now": "ignored"
-      },
-      {
-        "status": "fail",
-        "component": "Select",
-        "title": "Figma property \"Label Position\" has no equivalent in code",
-        "category": "Properties",
-        "now": "ignored"
-      }
-    ]
+    "fixed": []
   },
   "activity": [
+    {
+      "at": "2026-11-29T11:27:03.983Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Same component, different naming: Figma \"Tag\" vs Storybook \"Radio Button\". Not a defect.",
+      "items": [
+        {
+          "component": "13003:7343",
+          "key": "Naming|group",
+          "title": "Grouped under a different category",
+          "componentName": "Radio Button"
+        }
+      ]
+    },
     {
       "at": "2026-11-29T08:56:20.481Z",
       "action": "ignore",
