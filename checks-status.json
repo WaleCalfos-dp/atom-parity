@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T11:29:49.110Z",
+  "generatedAt": "2026-11-29T11:30:34.358Z",
   "entries": [
     {
       "id": "actions",
@@ -464,7 +464,7 @@
       "name": "Data display",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=12636-15608",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-11-29T09:12:14.441Z",
+      "ranAt": "2026-11-29T11:30:27.288Z",
       "ok": true,
       "history": [
         {
@@ -574,6 +574,10 @@
         {
           "at": "2026-11-29T09:12:14.441Z",
           "score": 62
+        },
+        {
+          "at": "2026-11-29T11:30:27.288Z",
+          "score": 80
         }
       ],
       "preview": null,
@@ -610,8 +614,8 @@
         },
         {
           "name": "Image Card",
-          "status": "Missing in code",
-          "score": 0
+          "status": "Ignored",
+          "score": null
         },
         {
           "name": "List",
@@ -640,26 +644,26 @@
         },
         {
           "name": "Text Card",
-          "status": "Missing in code",
-          "score": 0
+          "status": "Ignored",
+          "score": null
         }
       ],
-      "score": 62,
-      "headline": "3 of 9 Figma components match Storybook. 3 have drifted and 3 aren't built yet.",
+      "score": 80,
+      "headline": "3 of 7 Figma components match Storybook. 3 have drifted and 1 isn't built yet.",
       "counts": {
         "total": 13,
-        "figma": 9,
+        "figma": 7,
         "paired": 6,
         "aligned": 3,
         "drifted": 3,
         "broken": 0,
-        "missingInCode": 3,
+        "missingInCode": 1,
         "missingInDesign": 0,
-        "ignored": 4
+        "ignored": 6
       },
-      "previousScore": 44,
+      "previousScore": 62,
       "newFails": 0,
-      "fixed": 5,
+      "fixed": 2,
       "tokenSource": {
         "exportedAt": "2026-11-16T12:49:41.258Z",
         "stale": true
@@ -669,7 +673,7 @@
         "No description in Figma",
         "Grouped under a different category"
       ],
-      "ignored": 85,
+      "ignored": 87,
       "place": {
         "group": "CORE COMPONENTS",
         "section": "DATA DISPLAY",
@@ -688,10 +692,6 @@
         "scans": 0,
         "designChecks": 205,
         "top": []
-      },
-      "stale": {
-        "at": "2026-11-29T11:29:42.868Z",
-        "error": "Figma API 429: {\"status\":429,\"err\":\"Rate limit exceeded\"}"
       }
     },
     {

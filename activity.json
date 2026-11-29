@@ -1,6 +1,40 @@
 {
-  "generatedAt": "2026-11-29T11:29:42.870Z",
+  "generatedAt": "2026-11-29T11:30:27.329Z",
   "log": [
+    {
+      "at": "2026-11-29T11:26:45.482Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Same component, different naming: Figma \"Text Card\" vs Storybook \"Card\". Not a defect.",
+      "items": [
+        {
+          "component": "15169:82432",
+          "key": "Naming|name",
+          "title": "Not found in Storybook",
+          "componentName": "Text Card"
+        }
+      ],
+      "checkName": "Data display"
+    },
+    {
+      "at": "2026-11-29T11:26:39.767Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Same component, different naming: Figma \"Image Card\" vs Storybook \"Card\". Not a defect.",
+      "items": [
+        {
+          "component": "15169:82295",
+          "key": "Naming|name",
+          "title": "Not found in Storybook",
+          "componentName": "Image Card"
+        }
+      ],
+      "checkName": "Data display"
+    },
     {
       "at": "2026-11-29T11:26:27.304Z",
       "action": "ignore",

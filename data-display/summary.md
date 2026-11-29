@@ -1,20 +1,17 @@
-## Atom parity: 62% match (+18 since last run)
+## Atom parity: 80% match (+18 since last run)
 
-3 of 9 Figma components match Storybook. 3 have drifted and 3 aren't built yet.
+3 of 7 Figma components match Storybook. 3 have drifted and 1 isn't built yet.
 
 | Aligned | Drifted | Broken | Not built | Not in Figma |
 |---|---|---|---|---|
-| 3 | 3 | 0 | 3 | 0 |
+| 3 | 3 | 0 | 1 | 0 |
 
-### 5 fixed
-- Badge: Not found in Storybook
-- Data Row: Type values missing in code
-- Data Row: Figma property "Position" has no equivalent in code
-- List: Figma property "Style" has no equivalent in code
-- Steps: Type values missing in code
+### 2 fixed
+- Image Card: Not found in Storybook
+- Text Card: Not found in Storybook
 
 ### Biggest themes
-- 🔴 Not built in Storybook: 3 components (Dev)
+- 🔴 Not built in Storybook: 1 component (Dev)
 - 🟠 No description in Figma: 3 components (Design)
 - 🟠 Grouped under a different category: 1 component (Both)
 
