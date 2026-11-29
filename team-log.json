@@ -3187,6 +3187,52 @@
           "componentName": "Accordion"
         }
       ]
+    },
+    {
+      "at": "2026-11-29T08:45:05.307Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Variant states are exposed as code props instead of Figma variant properties. Naming only — not a defect.",
+      "items": [
+        {
+          "component": "218:1707",
+          "key": "Properties|coverage",
+          "title": "24 of 24 variants can't be shown in code",
+          "componentName": "Accordion"
+        },
+        {
+          "component": "14347:6046",
+          "key": "Properties|coverage",
+          "title": "20 of 20 variants can't be shown in code",
+          "componentName": "Content Block"
+        },
+        {
+          "component": "2991:63143",
+          "key": "Properties|coverage",
+          "title": "8 of 8 variants can't be shown in code",
+          "componentName": "Data Row"
+        },
+        {
+          "component": "14969:20257",
+          "key": "Properties|coverage",
+          "title": "3 of 3 variants can't be shown in code",
+          "componentName": "List"
+        },
+        {
+          "component": "15027:1802",
+          "key": "Properties|coverage",
+          "title": "21 of 21 variants can't be shown in code",
+          "componentName": "QR Code"
+        },
+        {
+          "component": "1658:46512",
+          "key": "Properties|coverage",
+          "title": "24 of 24 variants can't be shown in code",
+          "componentName": "Steps"
+        }
+      ]
     }
   ]
 }
