@@ -3817,6 +3817,22 @@
           "componentName": "Footer"
         }
       ]
+    },
+    {
+      "at": "2026-11-29T08:49:12.811Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Implemented in code as LabelInput / PinInput / LabelTextArea. Naming only — not a defect.",
+      "items": [
+        {
+          "component": "269:9758",
+          "key": "Naming|name",
+          "title": "Not found in Storybook",
+          "componentName": "Input"
+        }
+      ]
     }
   ]
 }
