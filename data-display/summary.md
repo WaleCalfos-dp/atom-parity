@@ -1,17 +1,21 @@
-## Atom parity: 44% match (+0 since last run)
+## Atom parity: 62% match (+18 since last run)
 
-0 of 10 Figma components match Storybook. 6 have drifted and 4 aren't built yet.
+3 of 9 Figma components match Storybook. 3 have drifted and 3 aren't built yet.
 
 | Aligned | Drifted | Broken | Not built | Not in Figma |
 |---|---|---|---|---|
-| 0 | 6 | 0 | 4 | 0 |
+| 3 | 3 | 0 | 3 | 0 |
+
+### 5 fixed
+- Badge: Not found in Storybook
+- Data Row: Type values missing in code
+- Data Row: Figma property "Position" has no equivalent in code
+- List: Figma property "Style" has no equivalent in code
+- Steps: Type values missing in code
 
 ### Biggest themes
-- 🔴 Not built in Storybook: 4 components (Dev)
-- 🔴 Property values missing in code: 2 components (Both)
-- 🔴 Figma property missing in code: 2 components (Dev)
-- 🟠 Code has props with no Figma property: 6 components (Design)
-- 🟠 Default values differ: 4 components (Both)
+- 🔴 Not built in Storybook: 3 components (Dev)
 - 🟠 No description in Figma: 3 components (Design)
+- 🟠 Grouped under a different category: 1 component (Both)
 
 [Open the full report](https://walecalfos-dp.github.io/atom-parity/data-display/)

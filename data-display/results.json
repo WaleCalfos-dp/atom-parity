@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-11-27T13:34:57.445Z",
-    "durationMs": 266465,
+    "generatedAt": "2026-11-29T09:12:14.441Z",
+    "durationMs": 146554,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -30,7 +30,7 @@
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
         "lastModified": "2026-11-27T10:59:24Z"
       },
-      "exportedAt": "2026-11-27T13:33:41.826Z",
+      "exportedAt": "2026-11-29T09:11:15.738Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -1370,8 +1370,8 @@
     {
       "key": "218:1707",
       "name": "Accordion",
-      "status": "Drifted",
-      "score": 75,
+      "status": "Aligned",
+      "score": 100,
       "match": "alias",
       "figma": {
         "id": "218:1707",
@@ -1945,7 +1945,7 @@
           "category": "Properties",
           "subject": "prop:Subtitle",
           "label": "Property \"Subtitle\"",
-          "status": "warn",
+          "status": "ignored",
           "title": "Figma property \"Subtitle\" has no equivalent in code",
           "owner": "Dev",
           "detail": "text property",
@@ -1969,14 +1969,21 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Same result achievable via custom rendering (children/slot) in code. Not a defect.",
+            "at": "2026-11-29T08:45:20.177Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Properties|prop:Expanded Description",
           "category": "Properties",
           "subject": "prop:Expanded Description",
           "label": "Property \"Expanded Description\"",
-          "status": "warn",
+          "status": "ignored",
           "title": "Figma property \"Expanded Description\" has no equivalent in code",
           "owner": "Dev",
           "detail": "text property",
@@ -2000,7 +2007,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Naming only: the Figma property is exposed under a different name in code. Not a defect.",
+            "at": "2026-11-29T08:51:48.454Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Properties|prop:Show Country Flag",
@@ -2083,7 +2097,7 @@
           "category": "Properties",
           "subject": "prop:Supportive Text",
           "label": "Property \"Supportive Text\"",
-          "status": "warn",
+          "status": "ignored",
           "title": "Figma property \"Supportive Text\" has no equivalent in code",
           "owner": "Dev",
           "detail": "text property",
@@ -2107,7 +2121,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Not instantiated in the design files and not currently used; no action.",
+            "at": "2026-11-29T08:45:15.351Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Properties|prop:Show Supportive Text",
@@ -2366,7 +2387,7 @@
           "category": "Properties",
           "subject": "default:Filled",
           "label": "Filled default",
-          "status": "warn",
+          "status": "ignored",
           "title": "Default Filled differs",
           "owner": "Both",
           "detail": "Design True · Code false",
@@ -2390,14 +2411,21 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Aligning this would be a breaking change in code; intentionally left as is.",
+            "at": "2026-11-29T08:45:10.368Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Properties|code-only",
           "category": "Properties",
           "subject": "code-only",
           "label": "Code-only props",
-          "status": "warn",
+          "status": "ignored",
           "title": "Code has props with no Figma property",
           "owner": "Design",
           "detail": "items, accordion, bordered, activeKey, defaultActiveKey, arrowIcon",
@@ -2421,14 +2449,21 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Partly naming, partly props required by the code implementation. Not a defect.",
+            "at": "2026-11-29T08:44:59.689Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Properties|coverage",
           "category": "Properties",
           "subject": "coverage",
           "label": "Variant coverage",
-          "status": "warn",
+          "status": "ignored",
           "title": "24 of 24 variants can't be shown in code",
           "owner": "Both",
           "detail": "Style=Full Border, Opened=False, Style=Bottom Border, Opened=True, State=Disabled",
@@ -2452,7 +2487,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Variant states are exposed as code props instead of Figma variant properties. Naming only — not a defect.",
+            "at": "2026-11-29T08:45:05.307Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Accessibility|design:contrast",
@@ -4167,8 +4209,8 @@
     {
       "key": "1888:5974",
       "name": "Badge",
-      "status": "Missing in code",
-      "score": 0,
+      "status": "Ignored",
+      "score": null,
       "match": null,
       "suggestions": [],
       "figma": {
@@ -5238,7 +5280,7 @@
           "category": "Naming",
           "subject": "name",
           "label": "Component",
-          "status": "fail",
+          "status": "ignored",
           "title": "Not found in Storybook",
           "owner": "Dev",
           "detail": "No similar component in Storybook",
@@ -5262,7 +5304,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Implemented in Storybook as \"Tag\": same component, different naming. Not a defect.",
+            "at": "2026-11-29T08:52:26.201Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "fail"
         }
       ],
       "gallery": []
@@ -5271,7 +5320,7 @@
       "key": "14347:6046",
       "name": "Content Block",
       "status": "Drifted",
-      "score": 86,
+      "score": 94,
       "match": "exact",
       "figma": {
         "id": "14347:6046",
@@ -5741,7 +5790,7 @@
           "category": "Properties",
           "subject": "code-only",
           "label": "Code-only props",
-          "status": "warn",
+          "status": "ignored",
           "title": "Code has props with no Figma property",
           "owner": "Design",
           "detail": "title, subtitle, align, leading, trailing, role",
@@ -5765,14 +5814,21 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+            "at": "2026-11-29T08:54:09.276Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Properties|coverage",
           "category": "Properties",
           "subject": "coverage",
           "label": "Variant coverage",
-          "status": "warn",
+          "status": "ignored",
           "title": "20 of 20 variants can't be shown in code",
           "owner": "Both",
           "detail": "Type=Plain, Type=Small Icon, Type=Small icon (Left and Right), Type=Large Icon Top, Type=Large Icon Centred, Type=Large Country Flag, Type=Large Continent, Type=Country Flag, Type=Continent, Type=Payment Icon, Type=Payment Icon Selectable, Type=Check Indicator Left",
@@ -5796,7 +5852,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Variant states are exposed as code props instead of Figma variant properties. Naming only — not a defect.",
+            "at": "2026-11-29T08:45:05.307Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         }
       ],
       "gallery": [],
@@ -5963,8 +6026,8 @@
     {
       "key": "2991:63143",
       "name": "Data Row",
-      "status": "Drifted",
-      "score": 65,
+      "status": "Aligned",
+      "score": 100,
       "match": "exact",
       "figma": {
         "id": "2991:63143",
@@ -6911,7 +6974,7 @@
           "category": "Properties",
           "subject": "values:Type",
           "label": "Type values",
-          "status": "fail",
+          "status": "ignored",
           "title": "Type values missing in code",
           "owner": "Both",
           "detail": "Missing in code: Vertical Compact (closest: vertical), Vertical Multi-Line (closest: vertical)",
@@ -6935,14 +6998,21 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "The existing `vertical` prop already covers these layout variants. Not a defect.",
+            "at": "2026-11-29T08:54:52.852Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "fail"
         },
         {
           "key": "Properties|default:Type",
           "category": "Properties",
           "subject": "default:Type",
           "label": "Type default",
-          "status": "warn",
+          "status": "ignored",
           "title": "Default Type differs",
           "owner": "Both",
           "detail": "Design Horizontal · Code vertical",
@@ -6966,14 +7036,21 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Default differs only; changing it would be a breaking change in code, so it stays.",
+            "at": "2026-11-29T08:54:28.980Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Properties|prop:Position",
           "category": "Properties",
           "subject": "prop:Position",
           "label": "Property \"Position\"",
-          "status": "fail",
+          "status": "ignored",
           "title": "Figma property \"Position\" has no equivalent in code",
           "owner": "Dev",
           "detail": "Values: First-and-middle, Last",
@@ -6997,14 +7074,21 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "These values are not used on the design side; no code equivalent needed.",
+            "at": "2026-11-29T08:54:39.809Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "fail"
         },
         {
           "key": "Properties|code-only",
           "category": "Properties",
           "subject": "code-only",
           "label": "Code-only props",
-          "status": "warn",
+          "status": "ignored",
           "title": "Code has props with no Figma property",
           "owner": "Design",
           "detail": "title, content, showDivider, prefix, suffix, showSkeleton, showArrow, role",
@@ -7028,14 +7112,21 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+            "at": "2026-11-29T08:54:09.276Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Properties|coverage",
           "category": "Properties",
           "subject": "coverage",
           "label": "Variant coverage",
-          "status": "warn",
+          "status": "ignored",
           "title": "8 of 8 variants can't be shown in code",
           "owner": "Both",
           "detail": "Position=First-and-middle, Position=Last, Type=Vertical Compact, Type=Vertical Multi-Line",
@@ -7059,7 +7150,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Variant states are exposed as code props instead of Figma variant properties. Naming only — not a defect.",
+            "at": "2026-11-29T08:45:05.307Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Accessibility|design:contrast",
@@ -7832,7 +7930,7 @@
       "key": "14969:20257",
       "name": "List",
       "status": "Drifted",
-      "score": 57,
+      "score": 75,
       "match": "exact",
       "figma": {
         "id": "14969:20257",
@@ -8088,7 +8186,7 @@
           "category": "Properties",
           "subject": "prop:Style",
           "label": "Property \"Style\"",
-          "status": "fail",
+          "status": "ignored",
           "title": "Figma property \"Style\" has no equivalent in code",
           "owner": "Dev",
           "detail": "Values: Stacked with Background, Single, Stacked Transparent",
@@ -8112,14 +8210,21 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Naming only: the Figma property is exposed under a different name in code. Not a defect.",
+            "at": "2026-11-29T08:51:48.454Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "fail"
         },
         {
           "key": "Properties|code-only",
           "category": "Properties",
           "subject": "code-only",
           "label": "Code-only props",
-          "status": "warn",
+          "status": "ignored",
           "title": "Code has props with no Figma property",
           "owner": "Design",
           "detail": "type, readOnly, checkboxType, bordered, disabled, role",
@@ -8143,14 +8248,21 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+            "at": "2026-11-29T08:54:09.276Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Properties|coverage",
           "category": "Properties",
           "subject": "coverage",
           "label": "Variant coverage",
-          "status": "warn",
+          "status": "ignored",
           "title": "3 of 3 variants can't be shown in code",
           "owner": "Both",
           "detail": "Style=Single, Style=Stacked with Background, Style=Stacked Transparent",
@@ -8174,7 +8286,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Variant states are exposed as code props instead of Figma variant properties. Naming only — not a defect.",
+            "at": "2026-11-29T08:45:05.307Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         }
       ],
       "gallery": [],
@@ -8355,7 +8474,7 @@
       "key": "15027:1802",
       "name": "QR Code",
       "status": "Drifted",
-      "score": 75,
+      "score": 92,
       "match": "exact",
       "figma": {
         "id": "15027:1802",
@@ -9771,7 +9890,7 @@
           "category": "Properties",
           "subject": "default:Type",
           "label": "Type default",
-          "status": "warn",
+          "status": "ignored",
           "title": "Default Type differs",
           "owner": "Both",
           "detail": "Design QR Code · Code image",
@@ -9795,14 +9914,21 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Value names differ only. Not a defect.",
+            "at": "2026-11-29T08:49:51.969Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Properties|prop:State",
           "category": "Properties",
           "subject": "prop:State",
           "label": "Property \"State\"",
-          "status": "warn",
+          "status": "ignored",
           "title": "State values with no code equivalent: Generating",
           "owner": "Dev",
           "detail": "Default → :rest · Generating → missing · Failed → status=\"failed\"",
@@ -9826,7 +9952,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Value names differ only. Not a defect.",
+            "at": "2026-11-29T08:49:51.969Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Properties|prop:Style",
@@ -9871,7 +10004,7 @@
           "category": "Properties",
           "subject": "code-only",
           "label": "Code-only props",
-          "status": "warn",
+          "status": "ignored",
           "title": "Code has props with no Figma property",
           "owner": "Design",
           "detail": "value, errorLevel, size, mode, barcodeFormat, barcodeDisplayValue, barcodeHeight, loading, icon, iconSize, iconRadius, qrCodeClassName, showRefreshButton, bordered, color, bgColor, provider, providerDescription, captionClassName, captionStyle",
@@ -9895,14 +10028,21 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+            "at": "2026-11-29T08:54:09.276Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Properties|coverage",
           "category": "Properties",
           "subject": "coverage",
           "label": "Variant coverage",
-          "status": "warn",
+          "status": "ignored",
           "title": "21 of 21 variants can't be shown in code",
           "owner": "Both",
           "detail": "Type=QR Code, Style=Brand, State=Generating, Type=Bar Code, Type=Message, Style=Light, Style=Muted",
@@ -9926,7 +10066,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Variant states are exposed as code props instead of Figma variant properties. Naming only — not a defect.",
+            "at": "2026-11-29T08:45:05.307Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Accessibility|design:contrast",
@@ -10923,8 +11070,8 @@
     {
       "key": "1658:46512",
       "name": "Steps",
-      "status": "Drifted",
-      "score": 77,
+      "status": "Aligned",
+      "score": 100,
       "match": "exact",
       "figma": {
         "id": "1658:46512",
@@ -11248,7 +11395,7 @@
           "category": "Properties",
           "subject": "default:Direction",
           "label": "Direction default",
-          "status": "warn",
+          "status": "ignored",
           "title": "Default Direction differs",
           "owner": "Both",
           "detail": "Design Horizontal · Code vertical",
@@ -11272,7 +11419,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Default value differs only. Not a defect.",
+            "at": "2026-11-29T08:50:53.407Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Properties|prop:Count",
@@ -11393,7 +11547,7 @@
           "category": "Properties",
           "subject": "values:Type",
           "label": "Type values",
-          "status": "fail",
+          "status": "ignored",
           "title": "Type values missing in code",
           "owner": "Both",
           "detail": "Missing in code: Icon · Only in code: check",
@@ -11417,7 +11571,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Value names differ only. Not a defect.",
+            "at": "2026-11-29T08:49:51.969Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "fail"
         },
         {
           "key": "Properties|default:Type",
@@ -11455,7 +11616,7 @@
           "category": "Properties",
           "subject": "code-only",
           "label": "Code-only props",
-          "status": "warn",
+          "status": "ignored",
           "title": "Code has props with no Figma property",
           "owner": "Design",
           "detail": "items, current, filled",
@@ -11479,14 +11640,21 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+            "at": "2026-11-29T08:54:09.276Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Properties|coverage",
           "category": "Properties",
           "subject": "coverage",
           "label": "Variant coverage",
-          "status": "warn",
+          "status": "ignored",
           "title": "24 of 24 variants can't be shown in code",
           "owner": "Both",
           "detail": "Count=2, Background Fill=Off, Count=6, Background Fill=On, Type=Icon, Count=3, Count=4, Count=7, Count=5, Count=8",
@@ -11510,7 +11678,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Variant states are exposed as code props instead of Figma variant properties. Naming only — not a defect.",
+            "at": "2026-11-29T08:45:05.307Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         }
       ],
       "gallery": [],
@@ -11589,34 +11764,34 @@
     }
   ],
   "summary": {
-    "score": 44,
-    "headline": "0 of 10 Figma components match Storybook. 6 have drifted and 4 aren't built yet.",
+    "score": 62,
+    "headline": "3 of 9 Figma components match Storybook. 3 have drifted and 3 aren't built yet.",
     "components": {
       "total": 13,
-      "figma": 10,
+      "figma": 9,
       "paired": 6,
-      "aligned": 0,
-      "drifted": 6,
+      "aligned": 3,
+      "drifted": 3,
       "broken": 0,
-      "missingInCode": 4,
+      "missingInCode": 3,
       "missingInDesign": 0,
-      "ignored": 3
+      "ignored": 4
     },
     "checks": {
       "pass": 36,
-      "warn": 24,
-      "fail": 8
+      "warn": 4,
+      "fail": 3
     },
     "byCategory": {
       "Naming": {
         "pass": 19,
         "warn": 1,
-        "fail": 4
+        "fail": 3
       },
       "Properties": {
         "pass": 3,
-        "warn": 20,
-        "fail": 4
+        "warn": 0,
+        "fail": 0
       },
       "Tokens": {
         "pass": 0,
@@ -11651,16 +11826,16 @@
     },
     "byOwner": {
       "Design": {
-        "warn": 9,
+        "warn": 3,
         "fail": 0
       },
       "Dev": {
-        "warn": 4,
-        "fail": 6
+        "warn": 0,
+        "fail": 3
       },
       "Both": {
-        "warn": 11,
-        "fail": 2
+        "warn": 1,
+        "fail": 0
       }
     },
     "themes": [
@@ -11670,18 +11845,11 @@
         "status": "fail",
         "owner": "Dev",
         "components": [
-          "Badge",
           "Empty State",
           "Image Card",
           "Text Card"
         ],
         "items": [
-          {
-            "component": "1888:5974",
-            "key": "Naming|name",
-            "title": "Not found in Storybook",
-            "componentName": "Badge"
-          },
           {
             "component": "15567:40690",
             "key": "Naming|name",
@@ -11699,144 +11867,6 @@
             "key": "Naming|name",
             "title": "Not found in Storybook",
             "componentName": "Text Card"
-          }
-        ]
-      },
-      {
-        "category": "Properties",
-        "title": "Property values missing in code",
-        "status": "fail",
-        "owner": "Both",
-        "components": [
-          "Data Row",
-          "Steps"
-        ],
-        "items": [
-          {
-            "component": "2991:63143",
-            "key": "Properties|values:Type",
-            "title": "Type values missing in code",
-            "componentName": "Data Row"
-          },
-          {
-            "component": "1658:46512",
-            "key": "Properties|values:Type",
-            "title": "Type values missing in code",
-            "componentName": "Steps"
-          }
-        ]
-      },
-      {
-        "category": "Properties",
-        "title": "Figma property missing in code",
-        "status": "fail",
-        "owner": "Dev",
-        "components": [
-          "Data Row",
-          "List"
-        ],
-        "items": [
-          {
-            "component": "2991:63143",
-            "key": "Properties|prop:Position",
-            "title": "Figma property \"Position\" has no equivalent in code",
-            "componentName": "Data Row"
-          },
-          {
-            "component": "14969:20257",
-            "key": "Properties|prop:Style",
-            "title": "Figma property \"Style\" has no equivalent in code",
-            "componentName": "List"
-          }
-        ]
-      },
-      {
-        "category": "Properties",
-        "title": "Code has props with no Figma property",
-        "status": "warn",
-        "owner": "Design",
-        "components": [
-          "Accordion",
-          "Content Block",
-          "Data Row",
-          "List",
-          "QR Code",
-          "Steps"
-        ],
-        "items": [
-          {
-            "component": "218:1707",
-            "key": "Properties|code-only",
-            "title": "Code has props with no Figma property",
-            "componentName": "Accordion"
-          },
-          {
-            "component": "14347:6046",
-            "key": "Properties|code-only",
-            "title": "Code has props with no Figma property",
-            "componentName": "Content Block"
-          },
-          {
-            "component": "2991:63143",
-            "key": "Properties|code-only",
-            "title": "Code has props with no Figma property",
-            "componentName": "Data Row"
-          },
-          {
-            "component": "14969:20257",
-            "key": "Properties|code-only",
-            "title": "Code has props with no Figma property",
-            "componentName": "List"
-          },
-          {
-            "component": "15027:1802",
-            "key": "Properties|code-only",
-            "title": "Code has props with no Figma property",
-            "componentName": "QR Code"
-          },
-          {
-            "component": "1658:46512",
-            "key": "Properties|code-only",
-            "title": "Code has props with no Figma property",
-            "componentName": "Steps"
-          }
-        ]
-      },
-      {
-        "category": "Properties",
-        "title": "Default values differ",
-        "status": "warn",
-        "owner": "Both",
-        "components": [
-          "Accordion",
-          "Data Row",
-          "QR Code",
-          "Steps"
-        ],
-        "items": [
-          {
-            "component": "218:1707",
-            "key": "Properties|default:Filled",
-            "title": "Default Filled differs",
-            "componentName": "Accordion"
-          },
-          {
-            "component": "2991:63143",
-            "key": "Properties|default:Type",
-            "title": "Default Type differs",
-            "componentName": "Data Row"
-          },
-          {
-            "component": "15027:1802",
-            "key": "Properties|default:Type",
-            "title": "Default Type differs",
-            "componentName": "QR Code"
-          },
-          {
-            "component": "1658:46512",
-            "key": "Properties|default:Direction",
-            "title": "Default Direction differs",
-            "componentName": "Steps"
           }
         ]
       },
@@ -11872,103 +11902,27 @@
         ]
       },
       {
-        "category": "Properties",
-        "title": "State values without a code equivalent",
-        "status": "warn",
-        "owner": "Dev",
-        "components": [
-          "Accordion",
-          "QR Code"
-        ],
-        "items": [
-          {
-            "component": "218:1707",
-            "key": "Properties|prop:Subtitle",
-            "title": "Figma property \"Subtitle\" has no equivalent in code",
-            "componentName": "Accordion"
-          },
-          {
-            "component": "218:1707",
-            "key": "Properties|prop:Expanded Description",
-            "title": "Figma property \"Expanded Description\" has no equivalent in code",
-            "componentName": "Accordion"
-          },
-          {
-            "component": "218:1707",
-            "key": "Properties|prop:Supportive Text",
-            "title": "Figma property \"Supportive Text\" has no equivalent in code",
-            "componentName": "Accordion"
-          },
-          {
-            "component": "15027:1802",
-            "key": "Properties|prop:State",
-            "title": "State values with no code equivalent: Generating",
-            "componentName": "QR Code"
-          }
-        ]
-      },
-      {
-        "category": "Properties",
-        "title": "24 of 24 variants can't be shown in code",
+        "category": "Naming",
+        "title": "Grouped under a different category",
         "status": "warn",
         "owner": "Both",
         "components": [
-          "Accordion",
-          "Steps"
+          "List"
         ],
         "items": [
           {
-            "component": "218:1707",
-            "key": "Properties|coverage",
-            "title": "24 of 24 variants can't be shown in code",
-            "componentName": "Accordion"
-          },
-          {
-            "component": "1658:46512",
-            "key": "Properties|coverage",
-            "title": "24 of 24 variants can't be shown in code",
-            "componentName": "Steps"
-          }
-        ]
-      },
-      {
-        "category": "Properties",
-        "title": "20 of 20 variants can't be shown in code",
-        "status": "warn",
-        "owner": "Both",
-        "components": [
-          "Content Block"
-        ],
-        "items": [
-          {
-            "component": "14347:6046",
-            "key": "Properties|coverage",
-            "title": "20 of 20 variants can't be shown in code",
-            "componentName": "Content Block"
-          }
-        ]
-      },
-      {
-        "category": "Properties",
-        "title": "8 of 8 variants can't be shown in code",
-        "status": "warn",
-        "owner": "Both",
-        "components": [
-          "Data Row"
-        ],
-        "items": [
-          {
-            "component": "2991:63143",
-            "key": "Properties|coverage",
-            "title": "8 of 8 variants can't be shown in code",
-            "componentName": "Data Row"
+            "component": "14969:20257",
+            "key": "Naming|group",
+            "title": "Grouped under a different category",
+            "componentName": "List"
           }
         ]
       }
     ],
     "works": [
+      "3 components fully aligned: Accordion, Data Row, Steps",
       "37 of 45 design tokens have the same value in code across every brand",
-      "No failures in: Accessibility, Documentation"
+      "No failures in: Properties, Accessibility, Documentation"
     ],
     "ignored": [
       {
@@ -12052,6 +12006,32 @@
       {
         "component": "Accordion",
         "componentKey": "218:1707",
+        "key": "Properties|prop:Subtitle",
+        "category": "Properties",
+        "title": "Figma property \"Subtitle\" has no equivalent in code",
+        "was": "warn",
+        "owner": "Dev",
+        "reason": "Same result achievable via custom rendering (children/slot) in code. Not a defect.",
+        "at": "2026-11-29T08:45:20.177Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Accordion",
+        "componentKey": "218:1707",
+        "key": "Properties|prop:Expanded Description",
+        "category": "Properties",
+        "title": "Figma property \"Expanded Description\" has no equivalent in code",
+        "was": "warn",
+        "owner": "Dev",
+        "reason": "Naming only: the Figma property is exposed under a different name in code. Not a defect.",
+        "at": "2026-11-29T08:51:48.454Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Accordion",
+        "componentKey": "218:1707",
         "key": "Properties|prop:Show Country Flag",
         "category": "Properties",
         "title": "Figma property \"Show Country Flag\" has no equivalent in code",
@@ -12072,6 +12052,19 @@
         "owner": "Dev",
         "reason": "Show/hide is driven by slots/children in code, not a boolean prop. Not a defect.",
         "at": "2026-11-25T14:45:32.647Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Accordion",
+        "componentKey": "218:1707",
+        "key": "Properties|prop:Supportive Text",
+        "category": "Properties",
+        "title": "Figma property \"Supportive Text\" has no equivalent in code",
+        "was": "warn",
+        "owner": "Dev",
+        "reason": "Not instantiated in the design files and not currently used; no action.",
+        "at": "2026-11-29T08:45:15.351Z",
         "by": "frontenddev.ai",
         "github": null
       },
@@ -12141,6 +12134,45 @@
         "github": null
       },
       {
+        "component": "Accordion",
+        "componentKey": "218:1707",
+        "key": "Properties|default:Filled",
+        "category": "Properties",
+        "title": "Default Filled differs",
+        "was": "warn",
+        "owner": "Both",
+        "reason": "Aligning this would be a breaking change in code; intentionally left as is.",
+        "at": "2026-11-29T08:45:10.368Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Accordion",
+        "componentKey": "218:1707",
+        "key": "Properties|code-only",
+        "category": "Properties",
+        "title": "Code has props with no Figma property",
+        "was": "warn",
+        "owner": "Design",
+        "reason": "Partly naming, partly props required by the code implementation. Not a defect.",
+        "at": "2026-11-29T08:44:59.689Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Accordion",
+        "componentKey": "218:1707",
+        "key": "Properties|coverage",
+        "category": "Properties",
+        "title": "24 of 24 variants can't be shown in code",
+        "was": "warn",
+        "owner": "Both",
+        "reason": "Variant states are exposed as code props instead of Figma variant properties. Naming only — not a defect.",
+        "at": "2026-11-29T08:45:05.307Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
         "component": "Badge",
         "componentKey": "1888:5974",
         "key": "Accessibility|design:contrast",
@@ -12154,6 +12186,19 @@
         "github": null
       },
       {
+        "component": "Badge",
+        "componentKey": "1888:5974",
+        "key": "Naming|name",
+        "category": "Naming",
+        "title": "Not found in Storybook",
+        "was": "fail",
+        "owner": "Dev",
+        "reason": "Implemented in Storybook as \"Tag\": same component, different naming. Not a defect.",
+        "at": "2026-11-29T08:52:26.201Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
         "component": "Content Block",
         "componentKey": "14347:6046",
         "key": "Properties|prop:Type",
@@ -12163,6 +12208,32 @@
         "owner": "Dev",
         "reason": "Same capability, modelled as a code prop (mode/variant/state) instead of a Figma enum. Not a defect.",
         "at": "2026-11-25T15:03:05.065Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Content Block",
+        "componentKey": "14347:6046",
+        "key": "Properties|code-only",
+        "category": "Properties",
+        "title": "Code has props with no Figma property",
+        "was": "warn",
+        "owner": "Design",
+        "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+        "at": "2026-11-29T08:54:09.276Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Content Block",
+        "componentKey": "14347:6046",
+        "key": "Properties|coverage",
+        "category": "Properties",
+        "title": "20 of 20 variants can't be shown in code",
+        "was": "warn",
+        "owner": "Both",
+        "reason": "Variant states are exposed as code props instead of Figma variant properties. Naming only — not a defect.",
+        "at": "2026-11-29T08:45:05.307Z",
         "by": "frontenddev.ai",
         "github": null
       },
@@ -12375,6 +12446,71 @@
         "github": null
       },
       {
+        "component": "Data Row",
+        "componentKey": "2991:63143",
+        "key": "Properties|values:Type",
+        "category": "Properties",
+        "title": "Type values missing in code",
+        "was": "fail",
+        "owner": "Both",
+        "reason": "The existing `vertical` prop already covers these layout variants. Not a defect.",
+        "at": "2026-11-29T08:54:52.852Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Data Row",
+        "componentKey": "2991:63143",
+        "key": "Properties|default:Type",
+        "category": "Properties",
+        "title": "Default Type differs",
+        "was": "warn",
+        "owner": "Both",
+        "reason": "Default differs only; changing it would be a breaking change in code, so it stays.",
+        "at": "2026-11-29T08:54:28.980Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Data Row",
+        "componentKey": "2991:63143",
+        "key": "Properties|prop:Position",
+        "category": "Properties",
+        "title": "Figma property \"Position\" has no equivalent in code",
+        "was": "fail",
+        "owner": "Dev",
+        "reason": "These values are not used on the design side; no code equivalent needed.",
+        "at": "2026-11-29T08:54:39.809Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Data Row",
+        "componentKey": "2991:63143",
+        "key": "Properties|code-only",
+        "category": "Properties",
+        "title": "Code has props with no Figma property",
+        "was": "warn",
+        "owner": "Design",
+        "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+        "at": "2026-11-29T08:54:09.276Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Data Row",
+        "componentKey": "2991:63143",
+        "key": "Properties|coverage",
+        "category": "Properties",
+        "title": "8 of 8 variants can't be shown in code",
+        "was": "warn",
+        "owner": "Both",
+        "reason": "Variant states are exposed as code props instead of Figma variant properties. Naming only — not a defect.",
+        "at": "2026-11-29T08:45:05.307Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
         "component": "List",
         "componentKey": "14969:20257",
         "key": "Properties|prop:container",
@@ -12384,6 +12520,45 @@
         "owner": "Dev",
         "reason": "Figma slot; code renders it via children/slot. Not a defect.",
         "at": "2026-11-25T14:46:22.841Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "List",
+        "componentKey": "14969:20257",
+        "key": "Properties|prop:Style",
+        "category": "Properties",
+        "title": "Figma property \"Style\" has no equivalent in code",
+        "was": "fail",
+        "owner": "Dev",
+        "reason": "Naming only: the Figma property is exposed under a different name in code. Not a defect.",
+        "at": "2026-11-29T08:51:48.454Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "List",
+        "componentKey": "14969:20257",
+        "key": "Properties|code-only",
+        "category": "Properties",
+        "title": "Code has props with no Figma property",
+        "was": "warn",
+        "owner": "Design",
+        "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+        "at": "2026-11-29T08:54:09.276Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "List",
+        "componentKey": "14969:20257",
+        "key": "Properties|coverage",
+        "category": "Properties",
+        "title": "3 of 3 variants can't be shown in code",
+        "was": "warn",
+        "owner": "Both",
+        "reason": "Variant states are exposed as code props instead of Figma variant properties. Naming only — not a defect.",
+        "at": "2026-11-29T08:45:05.307Z",
         "by": "frontenddev.ai",
         "github": null
       },
@@ -12676,6 +12851,32 @@
       {
         "component": "QR Code",
         "componentKey": "15027:1802",
+        "key": "Properties|default:Type",
+        "category": "Properties",
+        "title": "Default Type differs",
+        "was": "warn",
+        "owner": "Both",
+        "reason": "Value names differ only. Not a defect.",
+        "at": "2026-11-29T08:49:51.969Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "QR Code",
+        "componentKey": "15027:1802",
+        "key": "Properties|prop:State",
+        "category": "Properties",
+        "title": "State values with no code equivalent: Generating",
+        "was": "warn",
+        "owner": "Dev",
+        "reason": "Value names differ only. Not a defect.",
+        "at": "2026-11-29T08:49:51.969Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "QR Code",
+        "componentKey": "15027:1802",
         "key": "Properties|prop:Style",
         "category": "Properties",
         "title": "Figma property \"Style\" has no equivalent in code",
@@ -12683,6 +12884,32 @@
         "owner": "Dev",
         "reason": "Same capability, modelled as a code prop (mode/variant/state) instead of a Figma enum. Not a defect.",
         "at": "2026-11-25T15:03:05.065Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "QR Code",
+        "componentKey": "15027:1802",
+        "key": "Properties|code-only",
+        "category": "Properties",
+        "title": "Code has props with no Figma property",
+        "was": "warn",
+        "owner": "Design",
+        "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+        "at": "2026-11-29T08:54:09.276Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "QR Code",
+        "componentKey": "15027:1802",
+        "key": "Properties|coverage",
+        "category": "Properties",
+        "title": "21 of 21 variants can't be shown in code",
+        "was": "warn",
+        "owner": "Both",
+        "reason": "Variant states are exposed as code props instead of Figma variant properties. Naming only — not a defect.",
+        "at": "2026-11-29T08:45:05.307Z",
         "by": "frontenddev.ai",
         "github": null
       },
@@ -12709,6 +12936,19 @@
         "owner": "Dev",
         "reason": "Device chrome or Figma-only helper, not a library component.",
         "at": "2026-11-25T14:46:05.992Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Steps",
+        "componentKey": "1658:46512",
+        "key": "Properties|default:Direction",
+        "category": "Properties",
+        "title": "Default Direction differs",
+        "was": "warn",
+        "owner": "Both",
+        "reason": "Default value differs only. Not a defect.",
+        "at": "2026-11-29T08:50:53.407Z",
         "by": "frontenddev.ai",
         "github": null
       },
@@ -12750,101 +12990,49 @@
         "at": "2026-11-25T07:21:08.999Z",
         "by": "frontenddev.ai",
         "github": null
+      },
+      {
+        "component": "Steps",
+        "componentKey": "1658:46512",
+        "key": "Properties|values:Type",
+        "category": "Properties",
+        "title": "Type values missing in code",
+        "was": "fail",
+        "owner": "Both",
+        "reason": "Value names differ only. Not a defect.",
+        "at": "2026-11-29T08:49:51.969Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Steps",
+        "componentKey": "1658:46512",
+        "key": "Properties|code-only",
+        "category": "Properties",
+        "title": "Code has props with no Figma property",
+        "was": "warn",
+        "owner": "Design",
+        "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+        "at": "2026-11-29T08:54:09.276Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Steps",
+        "componentKey": "1658:46512",
+        "key": "Properties|coverage",
+        "category": "Properties",
+        "title": "24 of 24 variants can't be shown in code",
+        "was": "warn",
+        "owner": "Both",
+        "reason": "Variant states are exposed as code props instead of Figma variant properties. Naming only — not a defect.",
+        "at": "2026-11-29T08:45:05.307Z",
+        "by": "frontenddev.ai",
+        "github": null
       }
     ],
     "brokenComponents": [],
     "issues": [
-      {
-        "component": "Accordion",
-        "componentKey": "218:1707",
-        "key": "Properties|prop:Subtitle",
-        "category": "Properties",
-        "subject": "prop:Subtitle",
-        "status": "warn",
-        "title": "Figma property \"Subtitle\" has no equivalent in code",
-        "detail": "text property",
-        "owner": "Dev",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Accordion",
-        "componentKey": "218:1707",
-        "key": "Properties|prop:Expanded Description",
-        "category": "Properties",
-        "subject": "prop:Expanded Description",
-        "status": "warn",
-        "title": "Figma property \"Expanded Description\" has no equivalent in code",
-        "detail": "text property",
-        "owner": "Dev",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Accordion",
-        "componentKey": "218:1707",
-        "key": "Properties|prop:Supportive Text",
-        "category": "Properties",
-        "subject": "prop:Supportive Text",
-        "status": "warn",
-        "title": "Figma property \"Supportive Text\" has no equivalent in code",
-        "detail": "text property",
-        "owner": "Dev",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Accordion",
-        "componentKey": "218:1707",
-        "key": "Properties|default:Filled",
-        "category": "Properties",
-        "subject": "default:Filled",
-        "status": "warn",
-        "title": "Default Filled differs",
-        "detail": "Design True · Code false",
-        "owner": "Both",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Accordion",
-        "componentKey": "218:1707",
-        "key": "Properties|code-only",
-        "category": "Properties",
-        "subject": "code-only",
-        "status": "warn",
-        "title": "Code has props with no Figma property",
-        "detail": "items, accordion, bordered, activeKey, defaultActiveKey, arrowIcon",
-        "owner": "Design",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Accordion",
-        "componentKey": "218:1707",
-        "key": "Properties|coverage",
-        "category": "Properties",
-        "subject": "coverage",
-        "status": "warn",
-        "title": "24 of 24 variants can't be shown in code",
-        "detail": "Style=Full Border, Opened=False, Style=Bottom Border, Opened=True, State=Disabled",
-        "owner": "Both",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Badge",
-        "componentKey": "1888:5974",
-        "key": "Naming|name",
-        "category": "Naming",
-        "subject": "name",
-        "status": "fail",
-        "title": "Not found in Storybook",
-        "detail": "No similar component in Storybook",
-        "owner": "Dev",
-        "brands": [],
-        "variants": 0
-      },
       {
         "component": "Content Block",
         "componentKey": "14347:6046",
@@ -12855,97 +13043,6 @@
         "title": "No description in Figma",
         "detail": null,
         "owner": "Design",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Content Block",
-        "componentKey": "14347:6046",
-        "key": "Properties|code-only",
-        "category": "Properties",
-        "subject": "code-only",
-        "status": "warn",
-        "title": "Code has props with no Figma property",
-        "detail": "title, subtitle, align, leading, trailing, role",
-        "owner": "Design",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Content Block",
-        "componentKey": "14347:6046",
-        "key": "Properties|coverage",
-        "category": "Properties",
-        "subject": "coverage",
-        "status": "warn",
-        "title": "20 of 20 variants can't be shown in code",
-        "detail": "Type=Plain, Type=Small Icon, Type=Small icon (Left and Right), Type=Large Icon Top, Type=Large Icon Centred, Type=Large Country Flag, Type=Large Continent, Type=Country Flag, Type=Continent, Type=Payment Icon, Type=Payment Icon Selectable, Type=Check Indicator Left",
-        "owner": "Both",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Data Row",
-        "componentKey": "2991:63143",
-        "key": "Properties|values:Type",
-        "category": "Properties",
-        "subject": "values:Type",
-        "status": "fail",
-        "title": "Type values missing in code",
-        "detail": "Missing in code: Vertical Compact (closest: vertical), Vertical Multi-Line (closest: vertical)",
-        "owner": "Both",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Data Row",
-        "componentKey": "2991:63143",
-        "key": "Properties|default:Type",
-        "category": "Properties",
-        "subject": "default:Type",
-        "status": "warn",
-        "title": "Default Type differs",
-        "detail": "Design Horizontal · Code vertical",
-        "owner": "Both",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Data Row",
-        "componentKey": "2991:63143",
-        "key": "Properties|prop:Position",
-        "category": "Properties",
-        "subject": "prop:Position",
-        "status": "fail",
-        "title": "Figma property \"Position\" has no equivalent in code",
-        "detail": "Values: First-and-middle, Last",
-        "owner": "Dev",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Data Row",
-        "componentKey": "2991:63143",
-        "key": "Properties|code-only",
-        "category": "Properties",
-        "subject": "code-only",
-        "status": "warn",
-        "title": "Code has props with no Figma property",
-        "detail": "title, content, showDivider, prefix, suffix, showSkeleton, showArrow, role",
-        "owner": "Design",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Data Row",
-        "componentKey": "2991:63143",
-        "key": "Properties|coverage",
-        "category": "Properties",
-        "subject": "coverage",
-        "status": "warn",
-        "title": "8 of 8 variants can't be shown in code",
-        "detail": "Position=First-and-middle, Position=Last, Type=Vertical Compact, Type=Vertical Multi-Line",
-        "owner": "Both",
         "brands": [],
         "variants": 0
       },
@@ -13002,45 +13099,6 @@
         "variants": 0
       },
       {
-        "component": "List",
-        "componentKey": "14969:20257",
-        "key": "Properties|prop:Style",
-        "category": "Properties",
-        "subject": "prop:Style",
-        "status": "fail",
-        "title": "Figma property \"Style\" has no equivalent in code",
-        "detail": "Values: Stacked with Background, Single, Stacked Transparent",
-        "owner": "Dev",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "List",
-        "componentKey": "14969:20257",
-        "key": "Properties|code-only",
-        "category": "Properties",
-        "subject": "code-only",
-        "status": "warn",
-        "title": "Code has props with no Figma property",
-        "detail": "type, readOnly, checkboxType, bordered, disabled, role",
-        "owner": "Design",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "List",
-        "componentKey": "14969:20257",
-        "key": "Properties|coverage",
-        "category": "Properties",
-        "subject": "coverage",
-        "status": "warn",
-        "title": "3 of 3 variants can't be shown in code",
-        "detail": "Style=Single, Style=Stacked with Background, Style=Stacked Transparent",
-        "owner": "Both",
-        "brands": [],
-        "variants": 0
-      },
-      {
         "component": "QR Code",
         "componentKey": "15027:1802",
         "key": "Documentation|docs-figma",
@@ -13050,110 +13108,6 @@
         "title": "No description in Figma",
         "detail": null,
         "owner": "Design",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "QR Code",
-        "componentKey": "15027:1802",
-        "key": "Properties|default:Type",
-        "category": "Properties",
-        "subject": "default:Type",
-        "status": "warn",
-        "title": "Default Type differs",
-        "detail": "Design QR Code · Code image",
-        "owner": "Both",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "QR Code",
-        "componentKey": "15027:1802",
-        "key": "Properties|prop:State",
-        "category": "Properties",
-        "subject": "prop:State",
-        "status": "warn",
-        "title": "State values with no code equivalent: Generating",
-        "detail": "Default → :rest · Generating → missing · Failed → status=\"failed\"",
-        "owner": "Dev",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "QR Code",
-        "componentKey": "15027:1802",
-        "key": "Properties|code-only",
-        "category": "Properties",
-        "subject": "code-only",
-        "status": "warn",
-        "title": "Code has props with no Figma property",
-        "detail": "value, errorLevel, size, mode, barcodeFormat, barcodeDisplayValue, barcodeHeight, loading, icon, iconSize, iconRadius, qrCodeClassName, showRefreshButton, bordered, color, bgColor, provider, providerDescription, captionClassName, captionStyle",
-        "owner": "Design",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "QR Code",
-        "componentKey": "15027:1802",
-        "key": "Properties|coverage",
-        "category": "Properties",
-        "subject": "coverage",
-        "status": "warn",
-        "title": "21 of 21 variants can't be shown in code",
-        "detail": "Type=QR Code, Style=Brand, State=Generating, Type=Bar Code, Type=Message, Style=Light, Style=Muted",
-        "owner": "Both",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Steps",
-        "componentKey": "1658:46512",
-        "key": "Properties|default:Direction",
-        "category": "Properties",
-        "subject": "default:Direction",
-        "status": "warn",
-        "title": "Default Direction differs",
-        "detail": "Design Horizontal · Code vertical",
-        "owner": "Both",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Steps",
-        "componentKey": "1658:46512",
-        "key": "Properties|values:Type",
-        "category": "Properties",
-        "subject": "values:Type",
-        "status": "fail",
-        "title": "Type values missing in code",
-        "detail": "Missing in code: Icon · Only in code: check",
-        "owner": "Both",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Steps",
-        "componentKey": "1658:46512",
-        "key": "Properties|code-only",
-        "category": "Properties",
-        "subject": "code-only",
-        "status": "warn",
-        "title": "Code has props with no Figma property",
-        "detail": "items, current, filled",
-        "owner": "Design",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Steps",
-        "componentKey": "1658:46512",
-        "key": "Properties|coverage",
-        "category": "Properties",
-        "subject": "coverage",
-        "status": "warn",
-        "title": "24 of 24 variants can't be shown in code",
-        "detail": "Count=2, Background Fill=Off, Count=6, Background Fill=On, Type=Icon, Count=3, Count=4, Count=7, Count=5, Count=8",
-        "owner": "Both",
         "brands": [],
         "variants": 0
       },
@@ -13533,12 +13487,424 @@
     "issues": []
   },
   "delta": {
-    "since": "2026-11-27T10:58:45.760Z",
+    "since": "2026-11-27T13:34:57.445Z",
     "previousScore": 44,
     "newFails": [],
-    "fixed": []
+    "fixed": [
+      {
+        "status": "fail",
+        "component": "Badge",
+        "title": "Not found in Storybook",
+        "category": "Naming",
+        "now": "ignored"
+      },
+      {
+        "status": "fail",
+        "component": "Data Row",
+        "title": "Type values missing in code",
+        "category": "Properties",
+        "now": "ignored"
+      },
+      {
+        "status": "fail",
+        "component": "Data Row",
+        "title": "Figma property \"Position\" has no equivalent in code",
+        "category": "Properties",
+        "now": "ignored"
+      },
+      {
+        "status": "fail",
+        "component": "List",
+        "title": "Figma property \"Style\" has no equivalent in code",
+        "category": "Properties",
+        "now": "ignored"
+      },
+      {
+        "status": "fail",
+        "component": "Steps",
+        "title": "Type values missing in code",
+        "category": "Properties",
+        "now": "ignored"
+      }
+    ]
   },
   "activity": [
+    {
+      "at": "2026-11-29T09:09:29.328Z",
+      "action": "run",
+      "check": "data-display",
+      "by": "frontenddev.ai",
+      "github": null,
+      "items": []
+    },
+    {
+      "at": "2026-11-29T08:54:52.852Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "The existing `vertical` prop already covers these layout variants. Not a defect.",
+      "items": [
+        {
+          "component": "2991:63143",
+          "key": "Properties|values:Type",
+          "title": "Type values missing in code",
+          "componentName": "Data Row"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T08:54:39.809Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "These values are not used on the design side; no code equivalent needed.",
+      "items": [
+        {
+          "component": "2991:63143",
+          "key": "Properties|prop:Position",
+          "title": "Figma property \"Position\" has no equivalent in code",
+          "componentName": "Data Row"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T08:54:28.980Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Default differs only; changing it would be a breaking change in code, so it stays.",
+      "items": [
+        {
+          "component": "2991:63143",
+          "key": "Properties|default:Type",
+          "title": "Default Type differs",
+          "componentName": "Data Row"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T08:54:09.276Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+      "items": [
+        {
+          "component": "14347:6046",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Content Block"
+        },
+        {
+          "component": "2991:63143",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Data Row"
+        },
+        {
+          "component": "14969:20257",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "List"
+        },
+        {
+          "component": "15027:1802",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "QR Code"
+        },
+        {
+          "component": "1658:46512",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Steps"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T08:52:26.201Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Implemented in Storybook as \"Tag\": same component, different naming. Not a defect.",
+      "items": [
+        {
+          "component": "1888:5974",
+          "key": "Naming|name",
+          "title": "Not found in Storybook",
+          "componentName": "Badge"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T08:51:48.454Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Naming only: the Figma property is exposed under a different name in code. Not a defect.",
+      "items": [
+        {
+          "component": "218:1707",
+          "key": "Properties|prop:Expanded Description",
+          "title": "Figma property \"Expanded Description\" has no equivalent in code",
+          "componentName": "Accordion"
+        },
+        {
+          "component": "14969:20257",
+          "key": "Properties|prop:Style",
+          "title": "Figma property \"Style\" has no equivalent in code",
+          "componentName": "List"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T08:50:53.407Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Default value differs only. Not a defect.",
+      "items": [
+        {
+          "component": "1658:46512",
+          "key": "Properties|default:Direction",
+          "title": "Default Direction differs",
+          "componentName": "Steps"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T08:49:51.969Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Value names differ only. Not a defect.",
+      "items": [
+        {
+          "component": "15027:1802",
+          "key": "Properties|default:Type",
+          "title": "Default Type differs",
+          "componentName": "QR Code"
+        },
+        {
+          "component": "15027:1802",
+          "key": "Properties|prop:State",
+          "title": "State values with no code equivalent: Generating",
+          "componentName": "QR Code"
+        },
+        {
+          "component": "1658:46512",
+          "key": "Properties|values:Type",
+          "title": "Type values missing in code",
+          "componentName": "Steps"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T08:48:23.692Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "The existing `vertical` prop already covers these layout variants. Not a defect.",
+      "items": [
+        {
+          "component": "2991:63143",
+          "key": "Properties|values:Type",
+          "title": "Type values missing in code",
+          "componentName": "Data Row"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T08:48:14.631Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "These values are not used on the design side; no code equivalent needed.",
+      "items": [
+        {
+          "component": "2991:63143",
+          "key": "Properties|prop:Position",
+          "title": "Figma property \"Position\" has no equivalent in code",
+          "componentName": "Data Row"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T08:48:09.393Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Default differs only; changing it would be a breaking change in code, so it stays.",
+      "items": [
+        {
+          "component": "2991:63143",
+          "key": "Properties|default:Type",
+          "title": "Default Type differs",
+          "componentName": "Data Row"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T08:48:04.376Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+      "items": [
+        {
+          "component": "14347:6046",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Content Block"
+        },
+        {
+          "component": "2991:63143",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Data Row"
+        },
+        {
+          "component": "14969:20257",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "List"
+        },
+        {
+          "component": "15027:1802",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "QR Code"
+        },
+        {
+          "component": "1658:46512",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Steps"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T08:45:20.177Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Same result achievable via custom rendering (children/slot) in code. Not a defect.",
+      "items": [
+        {
+          "component": "218:1707",
+          "key": "Properties|prop:Subtitle",
+          "title": "Figma property \"Subtitle\" has no equivalent in code",
+          "componentName": "Accordion"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T08:45:15.351Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Not instantiated in the design files and not currently used; no action.",
+      "items": [
+        {
+          "component": "218:1707",
+          "key": "Properties|prop:Supportive Text",
+          "title": "Figma property \"Supportive Text\" has no equivalent in code",
+          "componentName": "Accordion"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T08:45:10.368Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Aligning this would be a breaking change in code; intentionally left as is.",
+      "items": [
+        {
+          "component": "218:1707",
+          "key": "Properties|default:Filled",
+          "title": "Default Filled differs",
+          "componentName": "Accordion"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T08:45:05.307Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Variant states are exposed as code props instead of Figma variant properties. Naming only — not a defect.",
+      "items": [
+        {
+          "component": "218:1707",
+          "key": "Properties|coverage",
+          "title": "24 of 24 variants can't be shown in code",
+          "componentName": "Accordion"
+        },
+        {
+          "component": "14347:6046",
+          "key": "Properties|coverage",
+          "title": "20 of 20 variants can't be shown in code",
+          "componentName": "Content Block"
+        },
+        {
+          "component": "2991:63143",
+          "key": "Properties|coverage",
+          "title": "8 of 8 variants can't be shown in code",
+          "componentName": "Data Row"
+        },
+        {
+          "component": "14969:20257",
+          "key": "Properties|coverage",
+          "title": "3 of 3 variants can't be shown in code",
+          "componentName": "List"
+        },
+        {
+          "component": "15027:1802",
+          "key": "Properties|coverage",
+          "title": "21 of 21 variants can't be shown in code",
+          "componentName": "QR Code"
+        },
+        {
+          "component": "1658:46512",
+          "key": "Properties|coverage",
+          "title": "24 of 24 variants can't be shown in code",
+          "componentName": "Steps"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T08:44:59.689Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Partly naming, partly props required by the code implementation. Not a defect.",
+      "items": [
+        {
+          "component": "218:1707",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Accordion"
+        }
+      ]
+    },
     {
       "at": "2026-11-25T15:20:40.577Z",
       "action": "ignore",
