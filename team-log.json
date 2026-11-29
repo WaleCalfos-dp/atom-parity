@@ -3849,6 +3849,34 @@
           "componentName": "Lightbox Image Viewer"
         }
       ]
+    },
+    {
+      "at": "2026-11-29T08:49:46.858Z",
+      "action": "ignore",
+      "check": "system-feedback",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Not required on the code side. Not a defect.",
+      "items": [
+        {
+          "component": "15577:80832",
+          "key": "Properties|coverage",
+          "title": "2 of 2 variants can't be shown in code",
+          "componentName": "Loading Indicator"
+        },
+        {
+          "component": "15577:80832",
+          "key": "Properties|prop:Type",
+          "title": "Figma property \"Type\" has no equivalent in code",
+          "componentName": "Loading Indicator"
+        },
+        {
+          "component": "7839:97889",
+          "key": "Properties|prop:Lines of Text",
+          "title": "Figma property \"Lines of Text\" has no equivalent in code",
+          "componentName": "Toast"
+        }
+      ]
     }
   ]
 }
