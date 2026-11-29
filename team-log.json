@@ -4469,6 +4469,22 @@
           "componentName": "Steps"
         }
       ]
+    },
+    {
+      "at": "2026-11-29T08:54:28.980Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Default differs only; changing it would be a breaking change in code, so it stays.",
+      "items": [
+        {
+          "component": "2991:63143",
+          "key": "Properties|default:Type",
+          "title": "Default Type differs",
+          "componentName": "Data Row"
+        }
+      ]
     }
   ]
 }
