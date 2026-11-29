@@ -3233,6 +3233,72 @@
       "by": "frontenddev.ai",
       "github": null,
       "at": "2026-11-29T08:48:54.779Z"
+    },
+    {
+      "check": "navigation",
+      "component": "15169:84760",
+      "key": "Properties|prop:Company Information 1",
+      "title": "Figma property \"Company Information 1\" has no equivalent in code",
+      "componentName": "Footer",
+      "reason": "Naming only: the Figma property is exposed under a different name in code. Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T08:49:07.374Z"
+    },
+    {
+      "check": "navigation",
+      "component": "15169:84760",
+      "key": "Properties|prop:Company Information 2",
+      "title": "Figma property \"Company Information 2\" has no equivalent in code",
+      "componentName": "Footer",
+      "reason": "Naming only: the Figma property is exposed under a different name in code. Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T08:49:07.374Z"
+    },
+    {
+      "check": "navigation",
+      "component": "15169:84760",
+      "key": "Properties|prop:Show Company Information",
+      "title": "Figma property \"Show Company Information\" has no equivalent in code",
+      "componentName": "Footer",
+      "reason": "Naming only: the Figma property is exposed under a different name in code. Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T08:49:07.374Z"
+    },
+    {
+      "check": "navigation",
+      "component": "15169:84760",
+      "key": "Properties|prop:Show Company Information 1",
+      "title": "Figma property \"Show Company Information 1\" has no equivalent in code",
+      "componentName": "Footer",
+      "reason": "Naming only: the Figma property is exposed under a different name in code. Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T08:49:07.374Z"
+    },
+    {
+      "check": "navigation",
+      "component": "15169:84760",
+      "key": "Properties|prop:Show Company Information 2",
+      "title": "Figma property \"Show Company Information 2\" has no equivalent in code",
+      "componentName": "Footer",
+      "reason": "Naming only: the Figma property is exposed under a different name in code. Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T08:49:07.374Z"
+    },
+    {
+      "check": "navigation",
+      "component": "15169:84760",
+      "key": "Properties|prop:Style",
+      "title": "Figma property \"Style\" has no equivalent in code",
+      "componentName": "Footer",
+      "reason": "Naming only: the Figma property is exposed under a different name in code. Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T08:49:07.374Z"
     }
   ]
 }
