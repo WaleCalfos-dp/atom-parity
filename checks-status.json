@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T08:56:00.545Z",
+  "generatedAt": "2026-11-29T08:56:05.948Z",
   "entries": [
     {
       "id": "actions",
@@ -1489,7 +1489,7 @@
       "name": "System and typography",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=12636-16720",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-11-29T08:54:43.010Z",
+      "ranAt": "2026-11-29T08:55:59.628Z",
       "ok": true,
       "history": [
         {
@@ -1593,8 +1593,8 @@
           "score": 47
         },
         {
-          "at": "2026-11-29T08:54:43.010Z",
-          "score": 61
+          "at": "2026-11-29T08:55:59.628Z",
+          "score": 56
         }
       ],
       "preview": null,
@@ -1602,7 +1602,7 @@
         {
           "name": "Body",
           "status": "Drifted",
-          "score": 90
+          "score": 75
         },
         {
           "name": "Home Indicator",
@@ -1635,7 +1635,7 @@
           "score": 0
         }
       ],
-      "score": 61,
+      "score": 56,
       "headline": "0 of 3 Figma components match Storybook. 2 have drifted and 1 isn't built yet.",
       "counts": {
         "total": 7,
@@ -1650,17 +1650,17 @@
       },
       "previousScore": 47,
       "newFails": 0,
-      "fixed": 3,
+      "fixed": 2,
       "tokenSource": {
         "exportedAt": "2026-11-16T12:49:41.258Z",
         "stale": true
       },
       "themes": [
+        "Figma property missing in code",
         "Not built in Storybook",
-        "Text contrast is too low in Figma",
-        "12 of 12 variants can't be shown in code"
+        "Text contrast is too low in Figma"
       ],
-      "ignored": 15,
+      "ignored": 14,
       "place": {
         "group": "OTHER",
         "section": null,
