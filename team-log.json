@@ -3987,6 +3987,52 @@
           "componentName": "Tag"
         }
       ]
+    },
+    {
+      "at": "2026-11-29T08:50:43.605Z",
+      "action": "ignore",
+      "check": "actions",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Reported difference does not reproduce in the current code. False positive.",
+      "items": [
+        {
+          "component": "1702:72060",
+          "key": "Tokens|value:Border colour",
+          "title": "Border colour differs from design",
+          "componentName": "Stepper"
+        },
+        {
+          "component": "1702:72060",
+          "key": "Tokens|value:Border width",
+          "title": "Border width differs from design",
+          "componentName": "Stepper"
+        },
+        {
+          "component": "1702:72060",
+          "key": "Tokens|value:Corner radius",
+          "title": "Corner radius differs from design",
+          "componentName": "Stepper"
+        },
+        {
+          "component": "1702:72060",
+          "key": "Tokens|value:Horizontal padding",
+          "title": "Horizontal padding differs from design",
+          "componentName": "Stepper"
+        },
+        {
+          "component": "1702:72060",
+          "key": "Tokens|value:Vertical padding",
+          "title": "Vertical padding differs from design",
+          "componentName": "Stepper"
+        },
+        {
+          "component": "1702:72060",
+          "key": "Visual|height",
+          "title": "Height differs from design",
+          "componentName": "Stepper"
+        }
+      ]
     }
   ]
 }
