@@ -2727,6 +2727,28 @@
       "by": "frontenddev.ai",
       "github": null,
       "at": "2026-11-29T08:45:25.786Z"
+    },
+    {
+      "check": "system-and-typography",
+      "component": "1580:2636",
+      "key": "Properties|code-only",
+      "title": "Code has props with no Figma property",
+      "componentName": "Body",
+      "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T08:45:30.314Z"
+    },
+    {
+      "check": "system-and-typography",
+      "component": "1580:2709",
+      "key": "Properties|code-only",
+      "title": "Code has props with no Figma property",
+      "componentName": "Text Link",
+      "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T08:45:30.314Z"
     }
   ]
 }
