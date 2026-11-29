@@ -3442,6 +3442,28 @@
       "by": "frontenddev.ai",
       "github": null,
       "at": "2026-11-29T08:50:22.796Z"
+    },
+    {
+      "check": "actions",
+      "component": "1702:72060",
+      "key": "Properties|coverage",
+      "title": "1 of 3 variants can't be shown in code",
+      "componentName": "Stepper",
+      "reason": "Variant states are exposed as code props instead of Figma variant properties. Naming only — not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T08:50:33.786Z"
+    },
+    {
+      "check": "actions",
+      "component": "1885:4061",
+      "key": "Properties|coverage",
+      "title": "12 of 12 variants can't be shown in code",
+      "componentName": "Tag",
+      "reason": "Variant states are exposed as code props instead of Figma variant properties. Naming only — not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T08:50:33.786Z"
     }
   ]
 }
