@@ -3552,6 +3552,17 @@
       "by": "frontenddev.ai",
       "github": null,
       "at": "2026-11-29T08:51:00.521Z"
+    },
+    {
+      "check": "actions",
+      "component": "1885:4061",
+      "key": "Naming|group",
+      "title": "Grouped under a different category",
+      "componentName": "Tag",
+      "reason": "Already fixed — category has been aligned.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T08:51:10.760Z"
     }
   ]
 }

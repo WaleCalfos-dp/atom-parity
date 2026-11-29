@@ -4065,6 +4065,22 @@
           "componentName": "Tag"
         }
       ]
+    },
+    {
+      "at": "2026-11-29T08:51:10.760Z",
+      "action": "ignore",
+      "check": "actions",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Already fixed — category has been aligned.",
+      "items": [
+        {
+          "component": "1885:4061",
+          "key": "Naming|group",
+          "title": "Grouped under a different category",
+          "componentName": "Tag"
+        }
+      ]
     }
   ]
 }
