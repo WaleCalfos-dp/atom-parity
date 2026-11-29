@@ -4033,6 +4033,22 @@
           "componentName": "Stepper"
         }
       ]
+    },
+    {
+      "at": "2026-11-29T08:50:53.407Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Default value differs only. Not a defect.",
+      "items": [
+        {
+          "component": "1658:46512",
+          "key": "Properties|default:Direction",
+          "title": "Default Direction differs",
+          "componentName": "Steps"
+        }
+      ]
     }
   ]
 }
