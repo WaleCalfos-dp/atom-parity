@@ -1,6 +1,63 @@
 {
-  "generatedAt": "2026-11-29T08:52:05.166Z",
+  "generatedAt": "2026-11-29T08:52:09.168Z",
   "log": [
+    {
+      "at": "2026-11-29T08:50:33.786Z",
+      "action": "ignore",
+      "check": "actions",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Variant states are exposed as code props instead of Figma variant properties. Naming only — not a defect.",
+      "items": [
+        {
+          "component": "1702:72060",
+          "key": "Properties|coverage",
+          "title": "1 of 3 variants can't be shown in code",
+          "componentName": "Stepper"
+        },
+        {
+          "component": "1885:4061",
+          "key": "Properties|coverage",
+          "title": "12 of 12 variants can't be shown in code",
+          "componentName": "Tag"
+        }
+      ],
+      "checkName": "Actions"
+    },
+    {
+      "at": "2026-11-29T08:50:22.796Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Error state is handled by the Form wrapper, not inside this component.",
+      "items": [
+        {
+          "component": "263:5381",
+          "key": "Properties|prop:State",
+          "title": "State values with no code equivalent: Error",
+          "componentName": "Select"
+        }
+      ],
+      "checkName": "Data entry"
+    },
+    {
+      "at": "2026-11-29T08:50:13.829Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Only the Inside label position is implemented (current default); Outside is not required.",
+      "items": [
+        {
+          "component": "263:5381",
+          "key": "Properties|prop:Label Position",
+          "title": "Figma property \"Label Position\" has no equivalent in code",
+          "componentName": "Select"
+        }
+      ],
+      "checkName": "Data entry"
+    },
     {
       "at": "2026-11-29T08:50:06.790Z",
       "action": "ignore",
