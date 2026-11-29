@@ -4081,6 +4081,22 @@
           "componentName": "Tag"
         }
       ]
+    },
+    {
+      "at": "2026-11-29T08:51:15.704Z",
+      "action": "ignore",
+      "check": "product-modules",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Variant states are exposed as code props instead of Figma variant properties. Naming only — not a defect.",
+      "items": [
+        {
+          "component": "13192:28371",
+          "key": "Properties|coverage",
+          "title": "4 of 4 variants can't be shown in code",
+          "componentName": "Transport / Promotion Panel"
+        }
+      ]
     }
   ]
 }
