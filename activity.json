@@ -1,6 +1,23 @@
 {
-  "generatedAt": "2026-11-29T11:28:45.724Z",
+  "generatedAt": "2026-11-29T11:29:08.340Z",
   "log": [
+    {
+      "at": "2026-11-29T11:26:55.279Z",
+      "action": "ignore",
+      "check": "patterns",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Same component, different naming: Figma \"Web Payment\" vs Storybook \"PayCard\". Not a defect.",
+      "items": [
+        {
+          "component": "7811:32360",
+          "key": "Naming|name",
+          "title": "Not found in Storybook",
+          "componentName": "Web Payment"
+        }
+      ],
+      "checkName": "Patterns"
+    },
     {
       "at": "2026-11-29T11:26:50.238Z",
       "action": "ignore",
