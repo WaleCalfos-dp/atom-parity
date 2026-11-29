@@ -3431,6 +3431,17 @@
       "by": "frontenddev.ai",
       "github": null,
       "at": "2026-11-29T08:50:13.829Z"
+    },
+    {
+      "check": "data-entry",
+      "component": "263:5381",
+      "key": "Properties|prop:State",
+      "title": "State values with no code equivalent: Error",
+      "componentName": "Select",
+      "reason": "Error state is handled by the Form wrapper, not inside this component.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T08:50:22.796Z"
     }
   ]
 }
