@@ -3541,6 +3541,17 @@
       "by": "frontenddev.ai",
       "github": null,
       "at": "2026-11-29T08:50:53.407Z"
+    },
+    {
+      "check": "actions",
+      "component": "1885:4061",
+      "key": "Properties|prop:State",
+      "title": "State values with no code equivalent: Selected, Disabled",
+      "componentName": "Tag",
+      "reason": "Selected/Disabled are supported as code props, not Figma variant values. Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T08:51:00.521Z"
     }
   ]
 }

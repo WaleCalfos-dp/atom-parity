@@ -4049,6 +4049,22 @@
           "componentName": "Steps"
         }
       ]
+    },
+    {
+      "at": "2026-11-29T08:51:00.521Z",
+      "action": "ignore",
+      "check": "actions",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Selected/Disabled are supported as code props, not Figma variant values. Not a defect.",
+      "items": [
+        {
+          "component": "1885:4061",
+          "key": "Properties|prop:State",
+          "title": "State values with no code equivalent: Selected, Disabled",
+          "componentName": "Tag"
+        }
+      ]
     }
   ]
 }
