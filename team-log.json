@@ -3693,6 +3693,22 @@
           "componentName": "Select"
         }
       ]
+    },
+    {
+      "at": "2026-11-29T08:48:40.284Z",
+      "action": "ignore",
+      "check": "layout",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+      "items": [
+        {
+          "component": "3058:1805",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Divider"
+        }
+      ]
     }
   ]
 }
