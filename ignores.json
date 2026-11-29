@@ -3728,6 +3728,17 @@
       "by": "frontenddev.ai",
       "github": null,
       "at": "2026-11-29T08:53:22.078Z"
+    },
+    {
+      "check": "actions",
+      "component": "1454:7798",
+      "key": "Visual|pixels",
+      "title": "Visual differences",
+      "componentName": "Button",
+      "reason": "Icons are off by default in code, which explains the pixel diff. Expected.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T08:53:34.956Z"
     }
   ]
 }

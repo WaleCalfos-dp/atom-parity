@@ -4367,6 +4367,22 @@
           "componentName": "Button"
         }
       ]
+    },
+    {
+      "at": "2026-11-29T08:53:34.956Z",
+      "action": "ignore",
+      "check": "actions",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Icons are off by default in code, which explains the pixel diff. Expected.",
+      "items": [
+        {
+          "component": "1454:7798",
+          "key": "Visual|pixels",
+          "title": "Visual differences",
+          "componentName": "Button"
+        }
+      ]
     }
   ]
 }
