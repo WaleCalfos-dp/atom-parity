@@ -3838,6 +3838,17 @@
       "by": "frontenddev.ai",
       "github": null,
       "at": "2026-11-29T11:27:03.983Z"
+    },
+    {
+      "check": "system-and-typography",
+      "component": "1580:2709",
+      "key": "Properties|coverage",
+      "title": "12 of 12 variants can't be shown in code",
+      "componentName": "Text Link",
+      "reason": "Same properties, different naming: Figma variant properties \"weight\" and \"Size\" are exposed as code props under different names. Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T11:27:12.411Z"
     }
   ]
 }

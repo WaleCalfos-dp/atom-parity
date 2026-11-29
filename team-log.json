@@ -4801,6 +4801,22 @@
           "componentName": "Radio Button"
         }
       ]
+    },
+    {
+      "at": "2026-11-29T11:27:12.411Z",
+      "action": "ignore",
+      "check": "system-and-typography",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Same properties, different naming: Figma variant properties \"weight\" and \"Size\" are exposed as code props under different names. Not a defect.",
+      "items": [
+        {
+          "component": "1580:2709",
+          "key": "Properties|coverage",
+          "title": "12 of 12 variants can't be shown in code",
+          "componentName": "Text Link"
+        }
+      ]
     }
   ]
 }
