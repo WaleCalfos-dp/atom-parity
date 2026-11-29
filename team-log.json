@@ -3249,6 +3249,22 @@
           "componentName": "Accordion"
         }
       ]
+    },
+    {
+      "at": "2026-11-29T08:45:15.351Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Not instantiated in the design files and not currently used; no action.",
+      "items": [
+        {
+          "component": "218:1707",
+          "key": "Properties|prop:Supportive Text",
+          "title": "Figma property \"Supportive Text\" has no equivalent in code",
+          "componentName": "Accordion"
+        }
+      ]
     }
   ]
 }
