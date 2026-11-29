@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-11-29T11:28:45.666Z",
-    "durationMs": 95560,
+    "generatedAt": "2026-11-29T11:29:37.546Z",
+    "durationMs": 76702,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -30,7 +30,7 @@
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
         "lastModified": "2026-11-27T10:59:24Z"
       },
-      "exportedAt": "2026-11-29T11:27:28.314Z",
+      "exportedAt": "2026-11-29T11:28:46.658Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -4090,8 +4090,8 @@
     {
       "key": "1580:2709",
       "name": "Text Link",
-      "status": "Drifted",
-      "score": 92,
+      "status": "Aligned",
+      "score": 100,
       "match": "alias",
       "figma": {
         "id": "1580:2709",
@@ -4509,7 +4509,7 @@
           "category": "Properties",
           "subject": "coverage",
           "label": "Variant coverage",
-          "status": "warn",
+          "status": "ignored",
           "title": "12 of 12 variants can't be shown in code",
           "owner": "Both",
           "detail": "weight=Regular, weight=Semi-Bold, weight=Bold, Size=Regular",
@@ -4533,7 +4533,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Same properties, different naming: Figma variant properties \"weight\" and \"Size\" are exposed as code props under different names. Not a defect.",
+            "at": "2026-11-29T11:27:12.411Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Accessibility|design:contrast",
@@ -5434,14 +5441,14 @@
     }
   ],
   "summary": {
-    "score": 91,
-    "headline": "0 of 2 Figma components match Storybook. 2 have drifted.",
+    "score": 95,
+    "headline": "1 of 2 Figma components match Storybook. 1 has drifted.",
     "components": {
       "total": 7,
       "figma": 2,
       "paired": 2,
-      "aligned": 0,
-      "drifted": 2,
+      "aligned": 1,
+      "drifted": 1,
       "broken": 0,
       "missingInCode": 0,
       "missingInDesign": 0,
@@ -5449,7 +5456,7 @@
     },
     "checks": {
       "pass": 12,
-      "warn": 2,
+      "warn": 1,
       "fail": 0
     },
     "byCategory": {
@@ -5460,7 +5467,7 @@
       },
       "Properties": {
         "pass": 0,
-        "warn": 1,
+        "warn": 0,
         "fail": 0
       },
       "Tokens": {
@@ -5504,7 +5511,7 @@
         "fail": 0
       },
       "Both": {
-        "warn": 1,
+        "warn": 0,
         "fail": 0
       }
     },
@@ -5525,28 +5532,12 @@
             "componentName": "Body"
           }
         ]
-      },
-      {
-        "category": "Properties",
-        "title": "12 of 12 variants can't be shown in code",
-        "status": "warn",
-        "owner": "Both",
-        "components": [
-          "Text Link"
-        ],
-        "items": [
-          {
-            "component": "1580:2709",
-            "key": "Properties|coverage",
-            "title": "12 of 12 variants can't be shown in code",
-            "componentName": "Text Link"
-          }
-        ]
       }
     ],
     "works": [
+      "1 component fully aligned: Text Link",
       "37 of 45 design tokens have the same value in code across every brand",
-      "No failures in: Naming, Properties, Accessibility, Documentation"
+      "No failures in: Naming, Accessibility, Documentation"
     ],
     "ignored": [
       {
@@ -5732,6 +5723,19 @@
         "github": null
       },
       {
+        "component": "Text Link",
+        "componentKey": "1580:2709",
+        "key": "Properties|coverage",
+        "category": "Properties",
+        "title": "12 of 12 variants can't be shown in code",
+        "was": "warn",
+        "owner": "Both",
+        "reason": "Same properties, different naming: Figma variant properties \"weight\" and \"Size\" are exposed as code props under different names. Not a defect.",
+        "at": "2026-11-29T11:27:12.411Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
         "component": "Title",
         "componentKey": "706:50315",
         "key": "Accessibility|design:contrast",
@@ -5777,19 +5781,6 @@
           "Assurant"
         ],
         "variants": 18
-      },
-      {
-        "component": "Text Link",
-        "componentKey": "1580:2709",
-        "key": "Properties|coverage",
-        "category": "Properties",
-        "subject": "coverage",
-        "status": "warn",
-        "title": "12 of 12 variants can't be shown in code",
-        "detail": "weight=Regular, weight=Semi-Bold, weight=Bold, Size=Regular",
-        "owner": "Both",
-        "brands": [],
-        "variants": 0
       }
     ]
   },
@@ -6377,6 +6368,22 @@
     ]
   },
   "activity": [
+    {
+      "at": "2026-11-29T11:27:12.411Z",
+      "action": "ignore",
+      "check": "system-and-typography",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Same properties, different naming: Figma variant properties \"weight\" and \"Size\" are exposed as code props under different names. Not a defect.",
+      "items": [
+        {
+          "component": "1580:2709",
+          "key": "Properties|coverage",
+          "title": "12 of 12 variants can't be shown in code",
+          "componentName": "Text Link"
+        }
+      ]
+    },
     {
       "at": "2026-11-29T11:26:50.238Z",
       "action": "ignore",
