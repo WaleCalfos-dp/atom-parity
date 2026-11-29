@@ -4239,6 +4239,22 @@
           "componentName": "Body"
         }
       ]
+    },
+    {
+      "at": "2026-11-29T08:52:46.018Z",
+      "action": "ignore",
+      "check": "system-and-typography",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Not useful in practice; no code equivalent needed.",
+      "items": [
+        {
+          "component": "1580:2636",
+          "key": "Properties|prop:Shade",
+          "title": "Figma property \"Shade\" has no equivalent in code",
+          "componentName": "Body"
+        }
+      ]
     }
   ]
 }
