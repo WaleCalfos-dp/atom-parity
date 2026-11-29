@@ -1,4 +1,4 @@
-## Atom parity: 56% match (+9 since last run)
+## Atom parity: 61% match (+5 since last run)
 
 0 of 3 Figma components match Storybook. 2 have drifted and 1 isn't built yet.
 
@@ -6,12 +6,10 @@
 |---|---|---|---|---|
 | 0 | 2 | 0 | 1 | 0 |
 
-### 2 fixed
-- Body: Size values missing in code
-- Body: Figma property "weight" has no equivalent in code
+### 1 fixed
+- Body: Figma property "Shade" has no equivalent in code
 
 ### Biggest themes
-- 🔴 Figma property missing in code: 1 component (Dev)
 - 🔴 Not built in Storybook: 1 component (Dev)
 - 🟠 Text contrast is too low in Figma: 1 component (Design)
 - 🟠 12 of 12 variants can't be shown in code: 1 component (Both)

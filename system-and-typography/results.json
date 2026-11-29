@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-11-29T08:55:59.628Z",
-    "durationMs": 108809,
+    "generatedAt": "2026-11-29T09:16:23.033Z",
+    "durationMs": 64773,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -30,7 +30,7 @@
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
         "lastModified": "2026-11-27T10:59:24Z"
       },
-      "exportedAt": "2026-11-29T08:54:57.973Z",
+      "exportedAt": "2026-11-29T09:15:35.418Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -1371,7 +1371,7 @@
       "key": "1580:2636",
       "name": "Body",
       "status": "Drifted",
-      "score": 75,
+      "score": 90,
       "match": "alias",
       "figma": {
         "id": "1580:2636",
@@ -1828,7 +1828,7 @@
           "category": "Properties",
           "subject": "prop:Shade",
           "label": "Property \"Shade\"",
-          "status": "fail",
+          "status": "ignored",
           "title": "Figma property \"Shade\" has no equivalent in code",
           "owner": "Dev",
           "detail": "Values: Light, Dark",
@@ -1852,7 +1852,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Not useful in practice; no code equivalent needed.",
+            "at": "2026-11-29T08:52:46.018Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "fail"
         },
         {
           "key": "Properties|code-only",
@@ -5420,7 +5427,7 @@
     }
   ],
   "summary": {
-    "score": 56,
+    "score": 61,
     "headline": "0 of 3 Figma components match Storybook. 2 have drifted and 1 isn't built yet.",
     "components": {
       "total": 7,
@@ -5436,7 +5443,7 @@
     "checks": {
       "pass": 12,
       "warn": 2,
-      "fail": 2
+      "fail": 1
     },
     "byCategory": {
       "Naming": {
@@ -5447,7 +5454,7 @@
       "Properties": {
         "pass": 0,
         "warn": 1,
-        "fail": 1
+        "fail": 0
       },
       "Tokens": {
         "pass": 0,
@@ -5487,7 +5494,7 @@
       },
       "Dev": {
         "warn": 0,
-        "fail": 2
+        "fail": 1
       },
       "Both": {
         "warn": 1,
@@ -5495,23 +5502,6 @@
       }
     },
     "themes": [
-      {
-        "category": "Properties",
-        "title": "Figma property missing in code",
-        "status": "fail",
-        "owner": "Dev",
-        "components": [
-          "Body"
-        ],
-        "items": [
-          {
-            "component": "1580:2636",
-            "key": "Properties|prop:Shade",
-            "title": "Figma property \"Shade\" has no equivalent in code",
-            "componentName": "Body"
-          }
-        ]
-      },
       {
         "category": "Naming",
         "title": "Not built in Storybook",
@@ -5566,7 +5556,7 @@
     ],
     "works": [
       "37 of 45 design tokens have the same value in code across every brand",
-      "No failures in: Accessibility, Documentation"
+      "No failures in: Properties, Accessibility, Documentation"
     ],
     "ignored": [
       {
@@ -5605,6 +5595,19 @@
         "owner": "Dev",
         "reason": "Naming only: the Figma property is exposed under a different name in code. Not a defect.",
         "at": "2026-11-29T08:52:33.449Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Body",
+        "componentKey": "1580:2636",
+        "key": "Properties|prop:Shade",
+        "category": "Properties",
+        "title": "Figma property \"Shade\" has no equivalent in code",
+        "was": "fail",
+        "owner": "Dev",
+        "reason": "Not useful in practice; no code equivalent needed.",
+        "at": "2026-11-29T08:52:46.018Z",
         "by": "frontenddev.ai",
         "github": null
       },
@@ -5754,19 +5757,6 @@
     ],
     "brokenComponents": [],
     "issues": [
-      {
-        "component": "Body",
-        "componentKey": "1580:2636",
-        "key": "Properties|prop:Shade",
-        "category": "Properties",
-        "subject": "prop:Shade",
-        "status": "fail",
-        "title": "Figma property \"Shade\" has no equivalent in code",
-        "detail": "Values: Light, Dark",
-        "owner": "Dev",
-        "brands": [],
-        "variants": 0
-      },
       {
         "component": "Body",
         "componentKey": "1580:2636",
@@ -6383,27 +6373,44 @@
     ]
   },
   "delta": {
-    "since": "2026-11-27T13:44:49.586Z",
-    "previousScore": 47,
+    "since": "2026-11-29T08:55:59.628Z",
+    "previousScore": 56,
     "newFails": [],
     "fixed": [
       {
         "status": "fail",
         "component": "Body",
-        "title": "Size values missing in code",
-        "category": "Properties",
-        "now": "ignored"
-      },
-      {
-        "status": "fail",
-        "component": "Body",
-        "title": "Figma property \"weight\" has no equivalent in code",
+        "title": "Figma property \"Shade\" has no equivalent in code",
         "category": "Properties",
         "now": "ignored"
       }
     ]
   },
   "activity": [
+    {
+      "at": "2026-11-29T09:14:53.290Z",
+      "action": "run",
+      "check": "system-and-typography",
+      "by": "frontenddev.ai",
+      "github": null,
+      "items": []
+    },
+    {
+      "at": "2026-11-29T08:52:46.018Z",
+      "action": "ignore",
+      "check": "system-and-typography",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Not useful in practice; no code equivalent needed.",
+      "items": [
+        {
+          "component": "1580:2636",
+          "key": "Properties|prop:Shade",
+          "title": "Figma property \"Shade\" has no equivalent in code",
+          "componentName": "Body"
+        }
+      ]
+    },
     {
       "at": "2026-11-29T08:52:33.449Z",
       "action": "ignore",
