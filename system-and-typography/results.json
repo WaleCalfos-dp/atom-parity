@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-11-27T13:44:49.586Z",
-    "durationMs": 91405,
+    "generatedAt": "2026-11-29T08:47:28.348Z",
+    "durationMs": 89134,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -30,7 +30,7 @@
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
         "lastModified": "2026-11-27T10:59:24Z"
       },
-      "exportedAt": "2026-11-27T13:43:36.240Z",
+      "exportedAt": "2026-11-29T08:46:31.506Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -1371,7 +1371,7 @@
       "key": "1580:2636",
       "name": "Body",
       "status": "Drifted",
-      "score": 55,
+      "score": 63,
       "match": "alias",
       "figma": {
         "id": "1580:2636",
@@ -1752,7 +1752,7 @@
           "category": "Properties",
           "subject": "values:Size",
           "label": "Size values",
-          "status": "fail",
+          "status": "ignored",
           "title": "Size values missing in code",
           "owner": "Both",
           "detail": "Missing in code: Caption (closest: caption-small), Micro (closest: caption-micro) · Only in code: caption-small, caption-micro",
@@ -1776,7 +1776,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Value names differ only. Not a defect.",
+            "at": "2026-11-29T08:45:42.936Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "fail"
         },
         {
           "key": "Properties|prop:weight",
@@ -1845,7 +1852,7 @@
           "category": "Properties",
           "subject": "code-only",
           "label": "Code-only props",
-          "status": "warn",
+          "status": "ignored",
           "title": "Code has props with no Figma property",
           "owner": "Design",
           "detail": "type, variant, align, lineCount, ellipsis, breakWord, underline, color, title, animated, showSkeleton, skeletonProps, strong, isTitle",
@@ -1869,7 +1876,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+            "at": "2026-11-29T08:45:30.314Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Properties|coverage",
@@ -4056,7 +4070,7 @@
       "key": "1580:2709",
       "name": "Text Link",
       "status": "Drifted",
-      "score": 86,
+      "score": 92,
       "match": "alias",
       "figma": {
         "id": "1580:2709",
@@ -4436,7 +4450,7 @@
           "category": "Properties",
           "subject": "code-only",
           "label": "Code-only props",
-          "status": "warn",
+          "status": "ignored",
           "title": "Code has props with no Figma property",
           "owner": "Design",
           "detail": "url, underline, target, rel, title, strong",
@@ -4460,7 +4474,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+            "at": "2026-11-29T08:45:30.314Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Properties|coverage",
@@ -5385,7 +5406,7 @@
     }
   ],
   "summary": {
-    "score": 47,
+    "score": 52,
     "headline": "0 of 3 Figma components match Storybook. 2 have drifted and 1 isn't built yet.",
     "components": {
       "total": 7,
@@ -5400,8 +5421,8 @@
     },
     "checks": {
       "pass": 12,
-      "warn": 5,
-      "fail": 4
+      "warn": 3,
+      "fail": 3
     },
     "byCategory": {
       "Naming": {
@@ -5411,8 +5432,8 @@
       },
       "Properties": {
         "pass": 0,
-        "warn": 4,
-        "fail": 3
+        "warn": 2,
+        "fail": 2
       },
       "Tokens": {
         "pass": 0,
@@ -5447,7 +5468,7 @@
     },
     "byOwner": {
       "Design": {
-        "warn": 3,
+        "warn": 1,
         "fail": 0
       },
       "Dev": {
@@ -5456,27 +5477,10 @@
       },
       "Both": {
         "warn": 2,
-        "fail": 1
+        "fail": 0
       }
     },
     "themes": [
-      {
-        "category": "Properties",
-        "title": "Property values missing in code",
-        "status": "fail",
-        "owner": "Both",
-        "components": [
-          "Body"
-        ],
-        "items": [
-          {
-            "component": "1580:2636",
-            "key": "Properties|values:Size",
-            "title": "Size values missing in code",
-            "componentName": "Body"
-          }
-        ]
-      },
       {
         "category": "Properties",
         "title": "Figma property missing in code",
@@ -5514,30 +5518,6 @@
             "key": "Naming|name",
             "title": "Not found in Storybook",
             "componentName": "Title"
-          }
-        ]
-      },
-      {
-        "category": "Properties",
-        "title": "Code has props with no Figma property",
-        "status": "warn",
-        "owner": "Design",
-        "components": [
-          "Body",
-          "Text Link"
-        ],
-        "items": [
-          {
-            "component": "1580:2636",
-            "key": "Properties|code-only",
-            "title": "Code has props with no Figma property",
-            "componentName": "Body"
-          },
-          {
-            "component": "1580:2709",
-            "key": "Properties|code-only",
-            "title": "Code has props with no Figma property",
-            "componentName": "Text Link"
           }
         ]
       },
@@ -5608,6 +5588,32 @@
         "owner": "Both",
         "reason": "Same component, different naming: Figma \"Body\" vs Storybook \"Text\". Not a defect.",
         "at": "2026-11-25T07:17:04.782Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Body",
+        "componentKey": "1580:2636",
+        "key": "Properties|values:Size",
+        "category": "Properties",
+        "title": "Size values missing in code",
+        "was": "fail",
+        "owner": "Both",
+        "reason": "Value names differ only. Not a defect.",
+        "at": "2026-11-29T08:45:42.936Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Body",
+        "componentKey": "1580:2636",
+        "key": "Properties|code-only",
+        "category": "Properties",
+        "title": "Code has props with no Figma property",
+        "was": "warn",
+        "owner": "Design",
+        "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+        "at": "2026-11-29T08:45:30.314Z",
         "by": "frontenddev.ai",
         "github": null
       },
@@ -5703,6 +5709,19 @@
         "github": null
       },
       {
+        "component": "Text Link",
+        "componentKey": "1580:2709",
+        "key": "Properties|code-only",
+        "category": "Properties",
+        "title": "Code has props with no Figma property",
+        "was": "warn",
+        "owner": "Design",
+        "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+        "at": "2026-11-29T08:45:30.314Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
         "component": "Title",
         "componentKey": "706:50315",
         "key": "Accessibility|design:contrast",
@@ -5718,19 +5737,6 @@
     ],
     "brokenComponents": [],
     "issues": [
-      {
-        "component": "Body",
-        "componentKey": "1580:2636",
-        "key": "Properties|values:Size",
-        "category": "Properties",
-        "subject": "values:Size",
-        "status": "fail",
-        "title": "Size values missing in code",
-        "detail": "Missing in code: Caption (closest: caption-small), Micro (closest: caption-micro) · Only in code: caption-small, caption-micro",
-        "owner": "Both",
-        "brands": [],
-        "variants": 0
-      },
       {
         "component": "Body",
         "componentKey": "1580:2636",
@@ -5754,19 +5760,6 @@
         "title": "Figma property \"Shade\" has no equivalent in code",
         "detail": "Values: Light, Dark",
         "owner": "Dev",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Body",
-        "componentKey": "1580:2636",
-        "key": "Properties|code-only",
-        "category": "Properties",
-        "subject": "code-only",
-        "status": "warn",
-        "title": "Code has props with no Figma property",
-        "detail": "type, variant, align, lineCount, ellipsis, breakWord, underline, color, title, animated, showSkeleton, skeletonProps, strong, isTitle",
-        "owner": "Design",
         "brands": [],
         "variants": 0
       },
@@ -5800,19 +5793,6 @@
           "Assurant"
         ],
         "variants": 18
-      },
-      {
-        "component": "Text Link",
-        "componentKey": "1580:2709",
-        "key": "Properties|code-only",
-        "category": "Properties",
-        "subject": "code-only",
-        "status": "warn",
-        "title": "Code has props with no Figma property",
-        "detail": "url, underline, target, rel, title, strong",
-        "owner": "Design",
-        "brands": [],
-        "variants": 0
       },
       {
         "component": "Text Link",
@@ -6412,12 +6392,58 @@
     ]
   },
   "delta": {
-    "since": "2026-11-27T11:08:31.280Z",
+    "since": "2026-11-27T13:44:49.586Z",
     "previousScore": 47,
     "newFails": [],
-    "fixed": []
+    "fixed": [
+      {
+        "status": "fail",
+        "component": "Body",
+        "title": "Size values missing in code",
+        "category": "Properties",
+        "now": "ignored"
+      }
+    ]
   },
   "activity": [
+    {
+      "at": "2026-11-29T08:45:42.936Z",
+      "action": "ignore",
+      "check": "system-and-typography",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Value names differ only. Not a defect.",
+      "items": [
+        {
+          "component": "1580:2636",
+          "key": "Properties|values:Size",
+          "title": "Size values missing in code",
+          "componentName": "Body"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T08:45:30.314Z",
+      "action": "ignore",
+      "check": "system-and-typography",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+      "items": [
+        {
+          "component": "1580:2636",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Body"
+        },
+        {
+          "component": "1580:2709",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Text Link"
+        }
+      ]
+    },
     {
       "at": "2026-11-25T15:13:10.514Z",
       "action": "ignore",
