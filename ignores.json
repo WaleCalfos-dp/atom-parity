@@ -3629,6 +3629,39 @@
       "by": "frontenddev.ai",
       "github": null,
       "at": "2026-11-29T08:51:56.827Z"
+    },
+    {
+      "check": "system-feedback",
+      "component": "1151:40938",
+      "key": "Properties|values:Status",
+      "title": "Status values missing in code",
+      "componentName": "Alert",
+      "reason": "Value names differ only. Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T08:52:06.642Z"
+    },
+    {
+      "check": "system-feedback",
+      "component": "7839:97889",
+      "key": "Properties|values:Status",
+      "title": "Status values missing in code",
+      "componentName": "Toast",
+      "reason": "Value names differ only. Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T08:52:06.642Z"
+    },
+    {
+      "check": "system-feedback",
+      "component": "8560:2779",
+      "key": "Properties|values:Tip Direction",
+      "title": "Tip Direction values missing in code",
+      "componentName": "Tooltip",
+      "reason": "Value names differ only. Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T08:52:06.642Z"
     }
   ]
 }

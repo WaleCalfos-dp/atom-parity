@@ -4163,6 +4163,34 @@
           "componentName": "Tooltip"
         }
       ]
+    },
+    {
+      "at": "2026-11-29T08:52:06.642Z",
+      "action": "ignore",
+      "check": "system-feedback",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Value names differ only. Not a defect.",
+      "items": [
+        {
+          "component": "1151:40938",
+          "key": "Properties|values:Status",
+          "title": "Status values missing in code",
+          "componentName": "Alert"
+        },
+        {
+          "component": "7839:97889",
+          "key": "Properties|values:Status",
+          "title": "Status values missing in code",
+          "componentName": "Toast"
+        },
+        {
+          "component": "8560:2779",
+          "key": "Properties|values:Tip Direction",
+          "title": "Tip Direction values missing in code",
+          "componentName": "Tooltip"
+        }
+      ]
     }
   ]
 }
