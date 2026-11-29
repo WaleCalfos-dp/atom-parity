@@ -4753,6 +4753,22 @@
           "componentName": "Text Card"
         }
       ]
+    },
+    {
+      "at": "2026-11-29T11:26:50.238Z",
+      "action": "ignore",
+      "check": "system-and-typography",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Same component, different naming: Figma \"Title\" vs Storybook \"Text\" (rendered with isTitle=true). Not a defect.",
+      "items": [
+        {
+          "component": "706:50315",
+          "key": "Naming|name",
+          "title": "Not found in Storybook",
+          "componentName": "Title"
+        }
+      ]
     }
   ]
 }
