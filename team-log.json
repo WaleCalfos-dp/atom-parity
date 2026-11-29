@@ -3583,6 +3583,46 @@
           "componentName": "Time Picker"
         }
       ]
+    },
+    {
+      "at": "2026-11-29T08:48:04.376Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+      "items": [
+        {
+          "component": "14347:6046",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Content Block"
+        },
+        {
+          "component": "2991:63143",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Data Row"
+        },
+        {
+          "component": "14969:20257",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "List"
+        },
+        {
+          "component": "15027:1802",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "QR Code"
+        },
+        {
+          "component": "1658:46512",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Steps"
+        }
+      ]
     }
   ]
 }
