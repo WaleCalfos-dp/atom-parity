@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T08:52:40.241Z",
+  "generatedAt": "2026-11-29T08:52:43.440Z",
   "entries": [
     {
       "id": "actions",
@@ -2194,6 +2194,10 @@
             "owner": "Both"
           }
         ]
+      },
+      "stale": {
+        "at": "2026-11-29T08:52:36.778Z",
+        "error": "Figma API 429: {\"status\":429,\"err\":\"Rate limit exceeded\"}"
       }
     }
   ]
