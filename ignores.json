@@ -3574,6 +3574,28 @@
       "by": "frontenddev.ai",
       "github": null,
       "at": "2026-11-29T08:51:40.427Z"
+    },
+    {
+      "check": "data-display",
+      "component": "218:1707",
+      "key": "Properties|prop:Expanded Description",
+      "title": "Figma property \"Expanded Description\" has no equivalent in code",
+      "componentName": "Accordion",
+      "reason": "Naming only: the Figma property is exposed under a different name in code. Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T08:51:48.454Z"
+    },
+    {
+      "check": "data-display",
+      "component": "14969:20257",
+      "key": "Properties|prop:Style",
+      "title": "Figma property \"Style\" has no equivalent in code",
+      "componentName": "List",
+      "reason": "Naming only: the Figma property is exposed under a different name in code. Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T08:51:48.454Z"
     }
   ]
 }
