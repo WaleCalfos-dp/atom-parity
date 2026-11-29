@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T08:54:24.329Z",
+  "generatedAt": "2026-11-29T08:54:28.666Z",
   "entries": [
     {
       "id": "actions",
@@ -1489,7 +1489,7 @@
       "name": "System and typography",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=12636-16720",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-11-27T13:44:49.586Z",
+      "ranAt": "2026-11-29T08:54:09.581Z",
       "ok": true,
       "history": [
         {
@@ -1591,6 +1591,10 @@
         {
           "at": "2026-11-27T13:44:49.586Z",
           "score": 47
+        },
+        {
+          "at": "2026-11-29T08:54:09.581Z",
+          "score": 52
         }
       ],
       "preview": null,
@@ -1598,7 +1602,7 @@
         {
           "name": "Body",
           "status": "Drifted",
-          "score": 55
+          "score": 64
         },
         {
           "name": "Home Indicator",
@@ -1623,7 +1627,7 @@
         {
           "name": "Text Link",
           "status": "Drifted",
-          "score": 86
+          "score": 92
         },
         {
           "name": "Title",
@@ -1631,7 +1635,7 @@
           "score": 0
         }
       ],
-      "score": 47,
+      "score": 52,
       "headline": "0 of 3 Figma components match Storybook. 2 have drifted and 1 isn't built yet.",
       "counts": {
         "total": 7,
@@ -1646,17 +1650,17 @@
       },
       "previousScore": 47,
       "newFails": 0,
-      "fixed": 0,
+      "fixed": 1,
       "tokenSource": {
         "exportedAt": "2026-11-16T12:49:41.258Z",
         "stale": true
       },
       "themes": [
-        "Property values missing in code",
         "Figma property missing in code",
-        "Not built in Storybook"
+        "Not built in Storybook",
+        "Text contrast is too low in Figma"
       ],
-      "ignored": 9,
+      "ignored": 13,
       "place": {
         "group": "OTHER",
         "section": null,
@@ -1681,10 +1685,6 @@
             "owner": "Design"
           }
         ]
-      },
-      "stale": {
-        "at": "2026-11-29T08:47:57.217Z",
-        "error": "Figma API 429: {\"status\":429,\"err\":\"Rate limit exceeded\"}"
       }
     },
     {
