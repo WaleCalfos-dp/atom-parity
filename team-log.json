@@ -3281,6 +3281,40 @@
           "componentName": "Accordion"
         }
       ]
+    },
+    {
+      "at": "2026-11-29T08:45:25.786Z",
+      "action": "ignore",
+      "check": "system-feedback",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+      "items": [
+        {
+          "component": "1151:40938",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Alert"
+        },
+        {
+          "component": "15577:80832",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Loading Indicator"
+        },
+        {
+          "component": "7839:97889",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Toast"
+        },
+        {
+          "component": "8560:2779",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Tooltip"
+        }
+      ]
     }
   ]
 }
