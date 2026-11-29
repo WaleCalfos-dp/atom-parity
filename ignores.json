@@ -3673,6 +3673,17 @@
       "by": "frontenddev.ai",
       "github": null,
       "at": "2026-11-29T08:52:13.111Z"
+    },
+    {
+      "check": "data-display",
+      "component": "1888:5974",
+      "key": "Naming|name",
+      "title": "Not found in Storybook",
+      "componentName": "Badge",
+      "reason": "Implemented in Storybook as \"Tag\": same component, different naming. Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T08:52:26.201Z"
     }
   ]
 }
