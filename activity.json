@@ -1,6 +1,203 @@
 {
-  "generatedAt": "2026-11-29T08:55:59.656Z",
+  "generatedAt": "2026-11-29T08:56:09.696Z",
   "log": [
+    {
+      "at": "2026-11-29T08:53:54.400Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+      "items": [
+        {
+          "component": "360:57017",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Checkbox"
+        },
+        {
+          "component": "1617:15924",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Date Picker"
+        },
+        {
+          "component": "13003:7343",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Radio Button"
+        },
+        {
+          "component": "263:5381",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Select"
+        },
+        {
+          "component": "299:228",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Switch"
+        },
+        {
+          "component": "15113:67057",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Time Picker"
+        }
+      ],
+      "checkName": "Data entry"
+    },
+    {
+      "at": "2026-11-29T08:53:34.956Z",
+      "action": "ignore",
+      "check": "actions",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Icons are off by default in code, which explains the pixel diff. Expected.",
+      "items": [
+        {
+          "component": "1454:7798",
+          "key": "Visual|pixels",
+          "title": "Visual differences",
+          "componentName": "Button"
+        }
+      ],
+      "checkName": "Actions"
+    },
+    {
+      "at": "2026-11-29T08:53:22.078Z",
+      "action": "ignore",
+      "check": "actions",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "No button instance in the design is 64px high. False positive.",
+      "items": [
+        {
+          "component": "1454:7798",
+          "key": "Visual|height",
+          "title": "Height differs from design",
+          "componentName": "Button"
+        }
+      ],
+      "checkName": "Actions"
+    },
+    {
+      "at": "2026-11-29T08:53:11.223Z",
+      "action": "ignore",
+      "check": "actions",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "On desktop this token resolves to Spacing & Sizing/16 — mapping is correct. False positive.",
+      "items": [
+        {
+          "component": "1454:7798",
+          "key": "Tokens|value:Label · Font size",
+          "title": "Label · Font size differs from design",
+          "componentName": "Button"
+        }
+      ],
+      "checkName": "Actions"
+    },
+    {
+      "at": "2026-11-29T08:53:05.952Z",
+      "action": "ignore",
+      "check": "navigation",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+      "items": [
+        {
+          "component": "781:17271",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Bottom Navigation"
+        },
+        {
+          "component": "1491:5016",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Tabs"
+        }
+      ],
+      "checkName": "Navigation"
+    },
+    {
+      "at": "2026-11-29T08:52:52.783Z",
+      "action": "ignore",
+      "check": "actions",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Same token value, exposed under a different CSS variable name. Not a defect.",
+      "items": [
+        {
+          "component": "1454:7798",
+          "key": "Tokens|token:Background colour",
+          "title": "Background colour uses a different token",
+          "componentName": "Button"
+        },
+        {
+          "component": "1454:7798",
+          "key": "Tokens|token:Border colour",
+          "title": "Border colour uses a different token",
+          "componentName": "Button"
+        },
+        {
+          "component": "1454:7798",
+          "key": "Tokens|token:Horizontal padding",
+          "title": "Horizontal padding uses a different token",
+          "componentName": "Button"
+        },
+        {
+          "component": "1454:7798",
+          "key": "Tokens|token:Label · Font size",
+          "title": "Label · Font size uses a different token",
+          "componentName": "Button"
+        },
+        {
+          "component": "1454:7798",
+          "key": "Tokens|token:Label · Font weight",
+          "title": "Label · Font weight uses a different token",
+          "componentName": "Button"
+        },
+        {
+          "component": "1454:7798",
+          "key": "Tokens|token:Label · Line height",
+          "title": "Label · Line height uses a different token",
+          "componentName": "Button"
+        },
+        {
+          "component": "1454:7798",
+          "key": "Tokens|token:Label · Text colour",
+          "title": "Label · Text colour uses a different token",
+          "componentName": "Button"
+        },
+        {
+          "component": "1454:7798",
+          "key": "Tokens|token:Vertical padding",
+          "title": "Vertical padding uses a different token",
+          "componentName": "Button"
+        }
+      ],
+      "checkName": "Actions"
+    },
+    {
+      "at": "2026-11-29T08:52:46.018Z",
+      "action": "ignore",
+      "check": "system-and-typography",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Not useful in practice; no code equivalent needed.",
+      "items": [
+        {
+          "component": "1580:2636",
+          "key": "Properties|prop:Shade",
+          "title": "Figma property \"Shade\" has no equivalent in code",
+          "componentName": "Body"
+        }
+      ],
+      "checkName": "System and typography"
+    },
     {
       "at": "2026-11-29T08:52:33.449Z",
       "action": "ignore",
