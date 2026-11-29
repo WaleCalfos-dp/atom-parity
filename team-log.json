@@ -3387,6 +3387,22 @@
           "componentName": "Body"
         }
       ]
+    },
+    {
+      "at": "2026-11-29T08:45:48.784Z",
+      "action": "ignore",
+      "check": "navigation",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Item count comes from business data at runtime, not a variant property. Not a defect.",
+      "items": [
+        {
+          "component": "781:17271",
+          "key": "Properties|coverage",
+          "title": "3 of 3 variants can't be shown in code",
+          "componentName": "Bottom Navigation"
+        }
+      ]
     }
   ]
 }
