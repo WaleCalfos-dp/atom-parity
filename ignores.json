@@ -3750,6 +3750,17 @@
       "by": "frontenddev.ai",
       "github": null,
       "at": "2026-11-29T08:55:37.024Z"
+    },
+    {
+      "check": "images",
+      "component": "8468:8021",
+      "key": "Naming|name",
+      "title": "Not found in Storybook",
+      "componentName": "Product Images",
+      "reason": "Implemented in Storybook as \"Gallery\": same component, different naming. Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T08:56:01.390Z"
     }
   ]
 }
