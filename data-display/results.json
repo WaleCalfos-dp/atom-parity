@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-11-29T11:30:27.288Z",
-    "durationMs": 203026,
+    "generatedAt": "2026-11-29T11:32:02.941Z",
+    "durationMs": 182235,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -30,7 +30,7 @@
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
         "lastModified": "2026-11-27T10:59:24Z"
       },
-      "exportedAt": "2026-11-29T11:29:26.077Z",
+      "exportedAt": "2026-11-29T11:31:04.987Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -11702,8 +11702,8 @@
     {
       "key": "15169:82432",
       "name": "Text Card",
-      "status": "Ignored",
-      "score": null,
+      "status": "Missing in code",
+      "score": 0,
       "match": null,
       "suggestions": [
         {
@@ -11740,7 +11740,7 @@
           "category": "Naming",
           "subject": "name",
           "label": "Component",
-          "status": "ignored",
+          "status": "fail",
           "title": "Not found in Storybook",
           "owner": "Dev",
           "detail": "Possible matches: Basics/Text, Data Display/Card, Data Entry/TextArea. Rename it, or add it to components.aliases.",
@@ -11764,43 +11764,36 @@
             "info": 0
           },
           "brands": [],
-          "variants": [],
-          "ignored": {
-            "reason": "Same component, different naming: Figma \"Text Card\" vs Storybook \"Card\". Not a defect.",
-            "at": "2026-11-29T11:26:45.482Z",
-            "by": "frontenddev.ai",
-            "github": null
-          },
-          "was": "fail"
+          "variants": []
         }
       ],
       "gallery": []
     }
   ],
   "summary": {
-    "score": 80,
-    "headline": "3 of 7 Figma components match Storybook. 3 have drifted and 1 isn't built yet.",
+    "score": 70,
+    "headline": "3 of 8 Figma components match Storybook. 3 have drifted and 2 aren't built yet.",
     "components": {
       "total": 13,
-      "figma": 7,
+      "figma": 8,
       "paired": 6,
       "aligned": 3,
       "drifted": 3,
       "broken": 0,
-      "missingInCode": 1,
+      "missingInCode": 2,
       "missingInDesign": 0,
-      "ignored": 6
+      "ignored": 5
     },
     "checks": {
       "pass": 36,
       "warn": 4,
-      "fail": 1
+      "fail": 2
     },
     "byCategory": {
       "Naming": {
         "pass": 19,
         "warn": 1,
-        "fail": 1
+        "fail": 2
       },
       "Properties": {
         "pass": 3,
@@ -11845,7 +11838,7 @@
       },
       "Dev": {
         "warn": 0,
-        "fail": 1
+        "fail": 2
       },
       "Both": {
         "warn": 1,
@@ -11859,7 +11852,8 @@
         "status": "fail",
         "owner": "Dev",
         "components": [
-          "Empty State"
+          "Empty State",
+          "Text Card"
         ],
         "items": [
           {
@@ -11867,6 +11861,12 @@
             "key": "Naming|name",
             "title": "Not found in Storybook",
             "componentName": "Empty State"
+          },
+          {
+            "component": "15169:82432",
+            "key": "Naming|name",
+            "title": "Not found in Storybook",
+            "componentName": "Text Card"
           }
         ]
       },
@@ -13042,19 +13042,6 @@
         "at": "2026-11-29T08:45:05.307Z",
         "by": "frontenddev.ai",
         "github": null
-      },
-      {
-        "component": "Text Card",
-        "componentKey": "15169:82432",
-        "key": "Naming|name",
-        "category": "Naming",
-        "title": "Not found in Storybook",
-        "was": "fail",
-        "owner": "Dev",
-        "reason": "Same component, different naming: Figma \"Text Card\" vs Storybook \"Card\". Not a defect.",
-        "at": "2026-11-29T11:26:45.482Z",
-        "by": "frontenddev.ai",
-        "github": null
       }
     ],
     "brokenComponents": [],
@@ -13121,6 +13108,19 @@
         "title": "No description in Figma",
         "detail": null,
         "owner": "Design",
+        "brands": [],
+        "variants": 0
+      },
+      {
+        "component": "Text Card",
+        "componentKey": "15169:82432",
+        "key": "Naming|name",
+        "category": "Naming",
+        "subject": "name",
+        "status": "fail",
+        "title": "Not found in Storybook",
+        "detail": "Possible matches: Basics/Text, Data Display/Card, Data Entry/TextArea. Rename it, or add it to components.aliases.",
+        "owner": "Dev",
         "brands": [],
         "variants": 0
       }
@@ -13497,33 +13497,10 @@
         "title": "Not found in Storybook",
         "category": "Naming",
         "now": "ignored"
-      },
-      {
-        "status": "fail",
-        "component": "Text Card",
-        "title": "Not found in Storybook",
-        "category": "Naming",
-        "now": "ignored"
       }
     ]
   },
   "activity": [
-    {
-      "at": "2026-11-29T11:26:45.482Z",
-      "action": "ignore",
-      "check": "data-display",
-      "by": "frontenddev.ai",
-      "github": null,
-      "reason": "Same component, different naming: Figma \"Text Card\" vs Storybook \"Card\". Not a defect.",
-      "items": [
-        {
-          "component": "15169:82432",
-          "key": "Naming|name",
-          "title": "Not found in Storybook",
-          "componentName": "Text Card"
-        }
-      ]
-    },
     {
       "at": "2026-11-29T11:26:39.767Z",
       "action": "ignore",

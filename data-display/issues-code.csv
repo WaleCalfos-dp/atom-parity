@@ -12,3 +12,9 @@ Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story
 Report: https://walecalfos-dp.github.io/atom-parity/data-display/#c-14969%3A20257
 
 Found by atom-parity on 2026-11-29","Task","Medium","atom-parity parity-naming fix-in-both","Atom Design System"
+"[Atom parity] Text Card: Not found in Storybook","Possible matches: Basics/Text, Data Display/Card, Data Entry/TextArea. Rename it, or add it to components.aliases.
+
+Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=15169-82432
+Report: https://walecalfos-dp.github.io/atom-parity/data-display/#c-15169%3A82432
+
+Found by atom-parity on 2026-11-29","Task","High","atom-parity parity-naming fix-in-code","Atom Design System"
