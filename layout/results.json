@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-11-27T13:40:06.362Z",
-    "durationMs": 86825,
+    "generatedAt": "2026-11-29T08:52:22.412Z",
+    "durationMs": 143448,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -30,7 +30,7 @@
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
         "lastModified": "2026-11-27T10:59:24Z"
       },
-      "exportedAt": "2026-11-27T13:38:59.175Z",
+      "exportedAt": "2026-11-29T08:51:31.007Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -1371,7 +1371,7 @@
       "key": "3058:1805",
       "name": "Divider",
       "status": "Drifted",
-      "score": 83,
+      "score": 90,
       "match": "exact",
       "figma": {
         "id": "3058:1805",
@@ -1651,7 +1651,7 @@
           "category": "Properties",
           "subject": "code-only",
           "label": "Code-only props",
-          "status": "warn",
+          "status": "ignored",
           "title": "Code has props with no Figma property",
           "owner": "Design",
           "detail": "direction, contentPosition, variant",
@@ -1675,7 +1675,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+            "at": "2026-11-29T08:48:40.284Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Properties|coverage",
@@ -1776,7 +1783,7 @@
     }
   ],
   "summary": {
-    "score": 83,
+    "score": 90,
     "headline": "0 of 1 Figma components match Storybook. 1 has drifted.",
     "components": {
       "total": 2,
@@ -1791,7 +1798,7 @@
     },
     "checks": {
       "pass": 4,
-      "warn": 2,
+      "warn": 1,
       "fail": 0
     },
     "byCategory": {
@@ -1802,7 +1809,7 @@
       },
       "Properties": {
         "pass": 0,
-        "warn": 2,
+        "warn": 1,
         "fail": 0
       },
       "Tokens": {
@@ -1838,7 +1845,7 @@
     },
     "byOwner": {
       "Design": {
-        "warn": 1,
+        "warn": 0,
         "fail": 0
       },
       "Dev": {
@@ -1851,23 +1858,6 @@
       }
     },
     "themes": [
-      {
-        "category": "Properties",
-        "title": "Code has props with no Figma property",
-        "status": "warn",
-        "owner": "Design",
-        "components": [
-          "Divider"
-        ],
-        "items": [
-          {
-            "component": "3058:1805",
-            "key": "Properties|code-only",
-            "title": "Code has props with no Figma property",
-            "componentName": "Divider"
-          }
-        ]
-      },
       {
         "category": "Properties",
         "title": "4 of 4 variants can't be shown in code",
@@ -1918,6 +1908,19 @@
         "github": null
       },
       {
+        "component": "Divider",
+        "componentKey": "3058:1805",
+        "key": "Properties|code-only",
+        "category": "Properties",
+        "title": "Code has props with no Figma property",
+        "was": "warn",
+        "owner": "Design",
+        "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+        "at": "2026-11-29T08:48:40.284Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
         "component": "Overlay",
         "componentKey": "3211:21394",
         "key": "Naming|name",
@@ -1933,19 +1936,6 @@
     ],
     "brokenComponents": [],
     "issues": [
-      {
-        "component": "Divider",
-        "componentKey": "3058:1805",
-        "key": "Properties|code-only",
-        "category": "Properties",
-        "subject": "code-only",
-        "status": "warn",
-        "title": "Code has props with no Figma property",
-        "detail": "direction, contentPosition, variant",
-        "owner": "Design",
-        "brands": [],
-        "variants": 0
-      },
       {
         "component": "Divider",
         "componentKey": "3058:1805",
@@ -2315,12 +2305,28 @@
     "issues": []
   },
   "delta": {
-    "since": "2026-11-27T11:03:29.271Z",
+    "since": "2026-11-27T13:40:06.362Z",
     "previousScore": 83,
     "newFails": [],
     "fixed": []
   },
   "activity": [
+    {
+      "at": "2026-11-29T08:48:40.284Z",
+      "action": "ignore",
+      "check": "layout",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+      "items": [
+        {
+          "component": "3058:1805",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Divider"
+        }
+      ]
+    },
     {
       "at": "2026-11-25T15:15:40.999Z",
       "action": "ignore",

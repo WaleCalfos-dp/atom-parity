@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T08:52:36.500Z",
+  "generatedAt": "2026-11-29T08:52:40.241Z",
   "entries": [
     {
       "id": "actions",
@@ -929,7 +929,7 @@
       "name": "Layout",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=12636-16264",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-11-27T13:40:06.362Z",
+      "ranAt": "2026-11-29T08:52:22.412Z",
       "ok": true,
       "history": [
         {
@@ -1027,6 +1027,10 @@
         {
           "at": "2026-11-27T13:40:06.362Z",
           "score": 83
+        },
+        {
+          "at": "2026-11-29T08:52:22.412Z",
+          "score": 90
         }
       ],
       "preview": null,
@@ -1034,7 +1038,7 @@
         {
           "name": "Divider",
           "status": "Drifted",
-          "score": 83
+          "score": 90
         },
         {
           "name": "Overlay",
@@ -1042,7 +1046,7 @@
           "score": null
         }
       ],
-      "score": 83,
+      "score": 90,
       "headline": "0 of 1 Figma components match Storybook. 1 has drifted.",
       "counts": {
         "total": 2,
@@ -1063,10 +1067,9 @@
         "stale": true
       },
       "themes": [
-        "Code has props with no Figma property",
         "4 of 4 variants can't be shown in code"
       ],
-      "ignored": 3,
+      "ignored": 4,
       "place": {
         "group": "CORE COMPONENTS",
         "section": "LAYOUT",
