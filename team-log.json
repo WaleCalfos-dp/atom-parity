@@ -4501,6 +4501,22 @@
           "componentName": "Data Row"
         }
       ]
+    },
+    {
+      "at": "2026-11-29T08:54:52.852Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "The existing `vertical` prop already covers these layout variants. Not a defect.",
+      "items": [
+        {
+          "component": "2991:63143",
+          "key": "Properties|values:Type",
+          "title": "Type values missing in code",
+          "componentName": "Data Row"
+        }
+      ]
     }
   ]
 }
