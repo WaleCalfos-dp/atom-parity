@@ -1,6 +1,127 @@
 {
-  "generatedAt": "2026-11-29T08:50:00.799Z",
+  "generatedAt": "2026-11-29T08:50:20.999Z",
   "log": [
+    {
+      "at": "2026-11-29T08:48:54.779Z",
+      "action": "ignore",
+      "check": "navigation",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Not needed — divider visibility is derived from whether the copyright block renders.",
+      "items": [
+        {
+          "component": "15169:84760",
+          "key": "Properties|prop:Show Divider",
+          "title": "Figma property \"Show Divider\" has no equivalent in code",
+          "componentName": "Footer"
+        }
+      ],
+      "checkName": "Navigation"
+    },
+    {
+      "at": "2026-11-29T08:48:48.501Z",
+      "action": "ignore",
+      "check": "system-feedback",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Naming only: the Figma property is exposed under a different name in code. Not a defect.",
+      "items": [
+        {
+          "component": "3581:33620",
+          "key": "Properties|prop:Show Close Icon",
+          "title": "Figma property \"Show Close Icon\" has no equivalent in code",
+          "componentName": "Dialog"
+        },
+        {
+          "component": "3581:33620",
+          "key": "Properties|prop:Show Subtitle",
+          "title": "Figma property \"Show Subtitle\" has no equivalent in code",
+          "componentName": "Dialog"
+        },
+        {
+          "component": "3581:33620",
+          "key": "Properties|prop:Status",
+          "title": "Figma property \"Status\" has no equivalent in code",
+          "componentName": "Dialog"
+        },
+        {
+          "component": "3581:33620",
+          "key": "Properties|prop:Subtitle",
+          "title": "Figma property \"Subtitle\" has no equivalent in code",
+          "componentName": "Dialog"
+        },
+        {
+          "component": "3581:33620",
+          "key": "Properties|prop:Type",
+          "title": "Figma property \"Type\" has no equivalent in code",
+          "componentName": "Dialog"
+        },
+        {
+          "component": "8560:2779",
+          "key": "Properties|prop:Tip Centred",
+          "title": "Figma property \"Tip Centred\" has no equivalent in code",
+          "componentName": "Tooltip"
+        }
+      ],
+      "checkName": "System feedback"
+    },
+    {
+      "at": "2026-11-29T08:48:40.284Z",
+      "action": "ignore",
+      "check": "layout",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+      "items": [
+        {
+          "component": "3058:1805",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Divider"
+        }
+      ],
+      "checkName": "Layout"
+    },
+    {
+      "at": "2026-11-29T08:48:32.734Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Naming only: the Figma property is exposed under a different name in code. Not a defect.",
+      "items": [
+        {
+          "component": "1617:15924",
+          "key": "Properties|prop:Type",
+          "title": "Figma property \"Type\" has no equivalent in code",
+          "componentName": "Date Picker"
+        },
+        {
+          "component": "263:5381",
+          "key": "Properties|prop:Label",
+          "title": "Figma property \"Label\" has no equivalent in code",
+          "componentName": "Select"
+        }
+      ],
+      "checkName": "Data entry"
+    },
+    {
+      "at": "2026-11-29T08:48:23.692Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "The existing `vertical` prop already covers these layout variants. Not a defect.",
+      "items": [
+        {
+          "component": "2991:63143",
+          "key": "Properties|values:Type",
+          "title": "Type values missing in code",
+          "componentName": "Data Row"
+        }
+      ],
+      "checkName": "Data display"
+    },
     {
       "at": "2026-11-29T08:48:14.631Z",
       "action": "ignore",
