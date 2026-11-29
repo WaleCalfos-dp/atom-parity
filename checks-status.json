@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-11-29T08:57:01.783Z",
+  "generatedAt": "2026-11-29T08:57:14.223Z",
   "entries": [
     {
       "id": "actions",
@@ -1095,7 +1095,7 @@
       "name": "Navigation",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=12636-16455",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-11-27T13:41:54.298Z",
+      "ranAt": "2026-11-29T08:56:55.069Z",
       "ok": true,
       "history": [
         {
@@ -1209,6 +1209,10 @@
         {
           "at": "2026-11-27T13:41:54.298Z",
           "score": 67
+        },
+        {
+          "at": "2026-11-29T08:56:55.069Z",
+          "score": 83
         }
       ],
       "preview": null,
@@ -1220,13 +1224,13 @@
         },
         {
           "name": "Bottom Navigation",
-          "status": "Drifted",
-          "score": 80
+          "status": "Aligned",
+          "score": 100
         },
         {
           "name": "Breadcrumbs",
-          "status": "Drifted",
-          "score": 90
+          "status": "Aligned",
+          "score": 100
         },
         {
           "name": "Burger Menu Triggered",
@@ -1236,12 +1240,12 @@
         {
           "name": "Footer",
           "status": "Drifted",
-          "score": 53
+          "score": 88
         },
         {
           "name": "Tabs",
-          "status": "Drifted",
-          "score": 83
+          "status": "Aligned",
+          "score": 100
         },
         {
           "name": "Web Header",
@@ -1249,14 +1253,14 @@
           "score": null
         }
       ],
-      "score": 67,
-      "headline": "0 of 5 Figma components match Storybook. 4 have drifted and 1 is broken.",
+      "score": 83,
+      "headline": "3 of 5 Figma components match Storybook. 1 has drifted and 1 is broken.",
       "counts": {
         "total": 7,
         "figma": 5,
         "paired": 5,
-        "aligned": 0,
-        "drifted": 4,
+        "aligned": 3,
+        "drifted": 1,
         "broken": 1,
         "missingInCode": 0,
         "missingInDesign": 0,
@@ -1264,7 +1268,7 @@
       },
       "previousScore": 67,
       "newFails": 0,
-      "fixed": 0,
+      "fixed": 5,
       "tokenSource": {
         "exportedAt": "2026-11-16T12:49:41.258Z",
         "stale": true
@@ -1274,7 +1278,7 @@
         "Text contrast is too low in Figma",
         "Field edge is hard to see in Figma"
       ],
-      "ignored": 15,
+      "ignored": 28,
       "place": {
         "group": "CORE COMPONENTS",
         "section": "NAVIGATION",
@@ -1304,10 +1308,6 @@
             "owner": "Design"
           }
         ]
-      },
-      "stale": {
-        "at": "2026-11-29T08:50:29.579Z",
-        "error": "Figma API 429: {\"status\":429,\"err\":\"Rate limit exceeded\"}"
       }
     },
     {

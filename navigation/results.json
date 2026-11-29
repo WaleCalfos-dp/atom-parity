@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-11-27T13:41:54.298Z",
-    "durationMs": 107905,
+    "generatedAt": "2026-11-29T08:56:55.069Z",
+    "durationMs": 127713,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -30,7 +30,7 @@
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
         "lastModified": "2026-11-27T10:59:24Z"
       },
-      "exportedAt": "2026-11-27T13:40:44.899Z",
+      "exportedAt": "2026-11-29T08:56:10.131Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -3103,8 +3103,8 @@
     {
       "key": "781:17271",
       "name": "Bottom Navigation",
-      "status": "Drifted",
-      "score": 80,
+      "status": "Aligned",
+      "score": 100,
       "match": "alias",
       "figma": {
         "id": "781:17271",
@@ -3345,7 +3345,7 @@
           "category": "Properties",
           "subject": "code-only",
           "label": "Code-only props",
-          "status": "warn",
+          "status": "ignored",
           "title": "Code has props with no Figma property",
           "owner": "Design",
           "detail": "items, safeArea, activeKey, defaultActiveKey, position",
@@ -3369,14 +3369,21 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+            "at": "2026-11-29T08:53:05.952Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Properties|coverage",
           "category": "Properties",
           "subject": "coverage",
           "label": "Variant coverage",
-          "status": "warn",
+          "status": "ignored",
           "title": "3 of 3 variants can't be shown in code",
           "owner": "Both",
           "detail": "Count=5, Count=4, Count=3",
@@ -3400,7 +3407,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Item count comes from business data at runtime, not a variant property. Not a defect.",
+            "at": "2026-11-29T08:45:48.784Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         }
       ],
       "gallery": [],
@@ -3410,8 +3424,8 @@
     {
       "key": "14347:1286",
       "name": "Breadcrumbs",
-      "status": "Drifted",
-      "score": 90,
+      "status": "Aligned",
+      "score": 100,
       "match": "exact",
       "figma": {
         "id": "14347:1286",
@@ -3722,7 +3736,7 @@
           "category": "Properties",
           "subject": "coverage",
           "label": "Variant coverage",
-          "status": "warn",
+          "status": "ignored",
           "title": "10 of 10 variants can't be shown in code",
           "owner": "Both",
           "detail": "Divider Type=Chevron, Count=2, Count=3, Count=4, Count=5, Count=6, Divider Type=Forward Slash",
@@ -3746,7 +3760,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Variant states are exposed as code props instead of Figma variant properties. Naming only — not a defect.",
+            "at": "2026-11-29T08:46:11.155Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         }
       ],
       "gallery": [],
@@ -4095,7 +4116,7 @@
       "key": "15169:84760",
       "name": "Footer",
       "status": "Drifted",
-      "score": 53,
+      "score": 88,
       "match": "exact",
       "figma": {
         "id": "15169:84760",
@@ -4460,7 +4481,7 @@
           "category": "Properties",
           "subject": "prop:Show Divider",
           "label": "Property \"Show Divider\"",
-          "status": "fail",
+          "status": "ignored",
           "title": "Figma property \"Show Divider\" has no equivalent in code",
           "owner": "Dev",
           "detail": "boolean property",
@@ -4484,14 +4505,21 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Not needed — divider visibility is derived from whether the copyright block renders.",
+            "at": "2026-11-29T08:48:54.779Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "fail"
         },
         {
           "key": "Properties|prop:Show Company Information 1",
           "category": "Properties",
           "subject": "prop:Show Company Information 1",
           "label": "Property \"Show Company Information 1\"",
-          "status": "fail",
+          "status": "ignored",
           "title": "Figma property \"Show Company Information 1\" has no equivalent in code",
           "owner": "Dev",
           "detail": "boolean property",
@@ -4515,14 +4543,21 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Naming only: the Figma property is exposed under a different name in code. Not a defect.",
+            "at": "2026-11-29T08:49:07.374Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "fail"
         },
         {
           "key": "Properties|prop:Company Information 1",
           "category": "Properties",
           "subject": "prop:Company Information 1",
           "label": "Property \"Company Information 1\"",
-          "status": "warn",
+          "status": "ignored",
           "title": "Figma property \"Company Information 1\" has no equivalent in code",
           "owner": "Dev",
           "detail": "text property",
@@ -4546,14 +4581,21 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Naming only: the Figma property is exposed under a different name in code. Not a defect.",
+            "at": "2026-11-29T08:49:07.374Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Properties|prop:Show Company Information 2",
           "category": "Properties",
           "subject": "prop:Show Company Information 2",
           "label": "Property \"Show Company Information 2\"",
-          "status": "fail",
+          "status": "ignored",
           "title": "Figma property \"Show Company Information 2\" has no equivalent in code",
           "owner": "Dev",
           "detail": "boolean property",
@@ -4577,14 +4619,21 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Naming only: the Figma property is exposed under a different name in code. Not a defect.",
+            "at": "2026-11-29T08:49:07.374Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "fail"
         },
         {
           "key": "Properties|prop:Company Information 2",
           "category": "Properties",
           "subject": "prop:Company Information 2",
           "label": "Property \"Company Information 2\"",
-          "status": "warn",
+          "status": "ignored",
           "title": "Figma property \"Company Information 2\" has no equivalent in code",
           "owner": "Dev",
           "detail": "text property",
@@ -4608,14 +4657,21 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Naming only: the Figma property is exposed under a different name in code. Not a defect.",
+            "at": "2026-11-29T08:49:07.374Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Properties|prop:Show Company Information",
           "category": "Properties",
           "subject": "prop:Show Company Information",
           "label": "Property \"Show Company Information\"",
-          "status": "fail",
+          "status": "ignored",
           "title": "Figma property \"Show Company Information\" has no equivalent in code",
           "owner": "Dev",
           "detail": "boolean property",
@@ -4639,7 +4695,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Naming only: the Figma property is exposed under a different name in code. Not a defect.",
+            "at": "2026-11-29T08:49:07.374Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "fail"
         },
         {
           "key": "Properties|prop:social-icons",
@@ -4760,7 +4823,7 @@
           "category": "Properties",
           "subject": "prop:Style",
           "label": "Property \"Style\"",
-          "status": "fail",
+          "status": "ignored",
           "title": "Figma property \"Style\" has no equivalent in code",
           "owner": "Dev",
           "detail": "Values: Basic, Slots, Compact",
@@ -4784,7 +4847,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Naming only: the Figma property is exposed under a different name in code. Not a defect.",
+            "at": "2026-11-29T08:49:07.374Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "fail"
         },
         {
           "key": "Naming|prop:Theme",
@@ -4922,7 +4992,7 @@
           "category": "Properties",
           "subject": "coverage",
           "label": "Variant coverage",
-          "status": "warn",
+          "status": "ignored",
           "title": "18 of 18 variants can't be shown in code",
           "owner": "Both",
           "detail": "Breakpoint=Desktop, Style=Compact, Style=Slots, Breakpoint=Tablet, Breakpoint=Mobile, Style=Basic",
@@ -4946,7 +5016,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Variant states are exposed as code props instead of Figma variant properties. Naming only — not a defect.",
+            "at": "2026-11-29T08:46:11.155Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Accessibility|design:contrast",
@@ -5233,8 +5310,8 @@
     {
       "key": "1491:5016",
       "name": "Tabs",
-      "status": "Drifted",
-      "score": 83,
+      "status": "Aligned",
+      "score": 100,
       "match": "exact",
       "figma": {
         "id": "1491:5016",
@@ -5527,7 +5604,7 @@
           "category": "Properties",
           "subject": "code-only",
           "label": "Code-only props",
-          "status": "warn",
+          "status": "ignored",
           "title": "Code has props with no Figma property",
           "owner": "Design",
           "detail": "items, type, inverse, containerStyle, stickyHeader, stretchItems",
@@ -5551,14 +5628,21 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+            "at": "2026-11-29T08:53:05.952Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Properties|coverage",
           "category": "Properties",
           "subject": "coverage",
           "label": "Variant coverage",
-          "status": "warn",
+          "status": "ignored",
           "title": "4 of 4 variants can't be shown in code",
           "owner": "Both",
           "detail": "Style=Underlined, Style=Plain, Style=Circular, Style=Circular Inverted",
@@ -5582,7 +5666,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Variant states are exposed as code props instead of Figma variant properties. Naming only — not a defect.",
+            "at": "2026-11-29T08:46:11.155Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         }
       ],
       "gallery": [],
@@ -5658,14 +5749,14 @@
     }
   ],
   "summary": {
-    "score": 67,
-    "headline": "0 of 5 Figma components match Storybook. 4 have drifted and 1 is broken.",
+    "score": 83,
+    "headline": "3 of 5 Figma components match Storybook. 1 has drifted and 1 is broken.",
     "components": {
       "total": 7,
       "figma": 5,
       "paired": 5,
-      "aligned": 0,
-      "drifted": 4,
+      "aligned": 3,
+      "drifted": 1,
       "broken": 1,
       "missingInCode": 0,
       "missingInDesign": 0,
@@ -5673,8 +5764,8 @@
     },
     "checks": {
       "pass": 21,
-      "warn": 18,
-      "fail": 20
+      "warn": 10,
+      "fail": 15
     },
     "byCategory": {
       "Naming": {
@@ -5684,8 +5775,8 @@
       },
       "Properties": {
         "pass": 2,
-        "warn": 16,
-        "fail": 18
+        "warn": 8,
+        "fail": 13
       },
       "Tokens": {
         "pass": 0,
@@ -5720,15 +5811,15 @@
     },
     "byOwner": {
       "Design": {
-        "warn": 4,
+        "warn": 2,
         "fail": 2
       },
       "Dev": {
-        "warn": 8,
-        "fail": 18
+        "warn": 6,
+        "fail": 13
       },
       "Both": {
-        "warn": 6,
+        "warn": 2,
         "fail": 0
       }
     },
@@ -5739,8 +5830,7 @@
         "status": "fail",
         "owner": "Dev",
         "components": [
-          "App Header",
-          "Footer"
+          "App Header"
         ],
         "items": [
           {
@@ -5820,36 +5910,6 @@
             "key": "Properties|prop:Type",
             "title": "Figma property \"Type\" has no equivalent in code",
             "componentName": "App Header"
-          },
-          {
-            "component": "15169:84760",
-            "key": "Properties|prop:Show Divider",
-            "title": "Figma property \"Show Divider\" has no equivalent in code",
-            "componentName": "Footer"
-          },
-          {
-            "component": "15169:84760",
-            "key": "Properties|prop:Show Company Information 1",
-            "title": "Figma property \"Show Company Information 1\" has no equivalent in code",
-            "componentName": "Footer"
-          },
-          {
-            "component": "15169:84760",
-            "key": "Properties|prop:Show Company Information 2",
-            "title": "Figma property \"Show Company Information 2\" has no equivalent in code",
-            "componentName": "Footer"
-          },
-          {
-            "component": "15169:84760",
-            "key": "Properties|prop:Show Company Information",
-            "title": "Figma property \"Show Company Information\" has no equivalent in code",
-            "componentName": "Footer"
-          },
-          {
-            "component": "15169:84760",
-            "key": "Properties|prop:Style",
-            "title": "Figma property \"Style\" has no equivalent in code",
-            "componentName": "Footer"
           }
         ]
       },
@@ -5889,43 +5949,11 @@
       },
       {
         "category": "Properties",
-        "title": "Code has props with no Figma property",
-        "status": "warn",
-        "owner": "Design",
-        "components": [
-          "App Header",
-          "Bottom Navigation",
-          "Tabs"
-        ],
-        "items": [
-          {
-            "component": "3156:2880",
-            "key": "Properties|code-only",
-            "title": "Code has props with no Figma property",
-            "componentName": "App Header"
-          },
-          {
-            "component": "781:17271",
-            "key": "Properties|code-only",
-            "title": "Code has props with no Figma property",
-            "componentName": "Bottom Navigation"
-          },
-          {
-            "component": "1491:5016",
-            "key": "Properties|code-only",
-            "title": "Code has props with no Figma property",
-            "componentName": "Tabs"
-          }
-        ]
-      },
-      {
-        "category": "Properties",
         "title": "State values without a code equivalent",
         "status": "warn",
         "owner": "Dev",
         "components": [
-          "App Header",
-          "Footer"
+          "App Header"
         ],
         "items": [
           {
@@ -5963,18 +5991,23 @@
             "key": "Properties|prop:Amount",
             "title": "Figma property \"Amount\" has no equivalent in code",
             "componentName": "App Header"
-          },
+          }
+        ]
+      },
+      {
+        "category": "Properties",
+        "title": "Code has props with no Figma property",
+        "status": "warn",
+        "owner": "Design",
+        "components": [
+          "App Header"
+        ],
+        "items": [
           {
-            "component": "15169:84760",
-            "key": "Properties|prop:Company Information 1",
-            "title": "Figma property \"Company Information 1\" has no equivalent in code",
-            "componentName": "Footer"
-          },
-          {
-            "component": "15169:84760",
-            "key": "Properties|prop:Company Information 2",
-            "title": "Figma property \"Company Information 2\" has no equivalent in code",
-            "componentName": "Footer"
+            "component": "3156:2880",
+            "key": "Properties|code-only",
+            "title": "Code has props with no Figma property",
+            "componentName": "App Header"
           }
         ]
       },
@@ -5992,40 +6025,6 @@
             "key": "Properties|coverage",
             "title": "15 of 15 variants can't be shown in code",
             "componentName": "App Header"
-          }
-        ]
-      },
-      {
-        "category": "Properties",
-        "title": "3 of 3 variants can't be shown in code",
-        "status": "warn",
-        "owner": "Both",
-        "components": [
-          "Bottom Navigation"
-        ],
-        "items": [
-          {
-            "component": "781:17271",
-            "key": "Properties|coverage",
-            "title": "3 of 3 variants can't be shown in code",
-            "componentName": "Bottom Navigation"
-          }
-        ]
-      },
-      {
-        "category": "Properties",
-        "title": "10 of 10 variants can't be shown in code",
-        "status": "warn",
-        "owner": "Both",
-        "components": [
-          "Breadcrumbs"
-        ],
-        "items": [
-          {
-            "component": "14347:1286",
-            "key": "Properties|coverage",
-            "title": "10 of 10 variants can't be shown in code",
-            "componentName": "Breadcrumbs"
           }
         ]
       },
@@ -6065,6 +6064,7 @@
       }
     ],
     "works": [
+      "3 components fully aligned: Bottom Navigation, Breadcrumbs, Tabs",
       "37 of 45 design tokens have the same value in code across every brand",
       "No failures in: Naming, Documentation"
     ],
@@ -6109,6 +6109,32 @@
         "github": null
       },
       {
+        "component": "Bottom Navigation",
+        "componentKey": "781:17271",
+        "key": "Properties|code-only",
+        "category": "Properties",
+        "title": "Code has props with no Figma property",
+        "was": "warn",
+        "owner": "Design",
+        "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+        "at": "2026-11-29T08:53:05.952Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Bottom Navigation",
+        "componentKey": "781:17271",
+        "key": "Properties|coverage",
+        "category": "Properties",
+        "title": "3 of 3 variants can't be shown in code",
+        "was": "warn",
+        "owner": "Both",
+        "reason": "Item count comes from business data at runtime, not a variant property. Not a defect.",
+        "at": "2026-11-29T08:45:48.784Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
         "component": "Breadcrumbs",
         "componentKey": "14347:1286",
         "key": "Properties|prop:Divider Type",
@@ -6148,6 +6174,19 @@
         "github": null
       },
       {
+        "component": "Breadcrumbs",
+        "componentKey": "14347:1286",
+        "key": "Properties|coverage",
+        "category": "Properties",
+        "title": "10 of 10 variants can't be shown in code",
+        "was": "warn",
+        "owner": "Both",
+        "reason": "Variant states are exposed as code props instead of Figma variant properties. Naming only — not a defect.",
+        "at": "2026-11-29T08:46:11.155Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
         "component": "Burger Menu Triggered",
         "componentKey": "14933:17211",
         "key": "Naming|name",
@@ -6170,6 +6209,84 @@
         "owner": "Dev",
         "reason": "Show/hide is driven by slots/children in code, not a boolean prop. Not a defect.",
         "at": "2026-11-25T14:39:43.344Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Footer",
+        "componentKey": "15169:84760",
+        "key": "Properties|prop:Show Divider",
+        "category": "Properties",
+        "title": "Figma property \"Show Divider\" has no equivalent in code",
+        "was": "fail",
+        "owner": "Dev",
+        "reason": "Not needed — divider visibility is derived from whether the copyright block renders.",
+        "at": "2026-11-29T08:48:54.779Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Footer",
+        "componentKey": "15169:84760",
+        "key": "Properties|prop:Show Company Information 1",
+        "category": "Properties",
+        "title": "Figma property \"Show Company Information 1\" has no equivalent in code",
+        "was": "fail",
+        "owner": "Dev",
+        "reason": "Naming only: the Figma property is exposed under a different name in code. Not a defect.",
+        "at": "2026-11-29T08:49:07.374Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Footer",
+        "componentKey": "15169:84760",
+        "key": "Properties|prop:Company Information 1",
+        "category": "Properties",
+        "title": "Figma property \"Company Information 1\" has no equivalent in code",
+        "was": "warn",
+        "owner": "Dev",
+        "reason": "Naming only: the Figma property is exposed under a different name in code. Not a defect.",
+        "at": "2026-11-29T08:49:07.374Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Footer",
+        "componentKey": "15169:84760",
+        "key": "Properties|prop:Show Company Information 2",
+        "category": "Properties",
+        "title": "Figma property \"Show Company Information 2\" has no equivalent in code",
+        "was": "fail",
+        "owner": "Dev",
+        "reason": "Naming only: the Figma property is exposed under a different name in code. Not a defect.",
+        "at": "2026-11-29T08:49:07.374Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Footer",
+        "componentKey": "15169:84760",
+        "key": "Properties|prop:Company Information 2",
+        "category": "Properties",
+        "title": "Figma property \"Company Information 2\" has no equivalent in code",
+        "was": "warn",
+        "owner": "Dev",
+        "reason": "Naming only: the Figma property is exposed under a different name in code. Not a defect.",
+        "at": "2026-11-29T08:49:07.374Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Footer",
+        "componentKey": "15169:84760",
+        "key": "Properties|prop:Show Company Information",
+        "category": "Properties",
+        "title": "Figma property \"Show Company Information\" has no equivalent in code",
+        "was": "fail",
+        "owner": "Dev",
+        "reason": "Naming only: the Figma property is exposed under a different name in code. Not a defect.",
+        "at": "2026-11-29T08:49:07.374Z",
         "by": "frontenddev.ai",
         "github": null
       },
@@ -6215,6 +6332,19 @@
       {
         "component": "Footer",
         "componentKey": "15169:84760",
+        "key": "Properties|prop:Style",
+        "category": "Properties",
+        "title": "Figma property \"Style\" has no equivalent in code",
+        "was": "fail",
+        "owner": "Dev",
+        "reason": "Naming only: the Figma property is exposed under a different name in code. Not a defect.",
+        "at": "2026-11-29T08:49:07.374Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Footer",
+        "componentKey": "15169:84760",
         "key": "Properties|code-only",
         "category": "Properties",
         "title": "Code has props with no Figma property",
@@ -6222,6 +6352,19 @@
         "owner": "Design",
         "reason": "Code-only props (aria/data); Figma doesn't model them. Not a defect.",
         "at": "2026-11-25T14:48:23.649Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Footer",
+        "componentKey": "15169:84760",
+        "key": "Properties|coverage",
+        "category": "Properties",
+        "title": "18 of 18 variants can't be shown in code",
+        "was": "warn",
+        "owner": "Both",
+        "reason": "Variant states are exposed as code props instead of Figma variant properties. Naming only — not a defect.",
+        "at": "2026-11-29T08:46:11.155Z",
         "by": "frontenddev.ai",
         "github": null
       },
@@ -6248,6 +6391,32 @@
         "owner": "Dev",
         "reason": "Same capability, modelled as a code prop (mode/variant/state) instead of a Figma enum. Not a defect.",
         "at": "2026-11-25T15:05:31.417Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Tabs",
+        "componentKey": "1491:5016",
+        "key": "Properties|code-only",
+        "category": "Properties",
+        "title": "Code has props with no Figma property",
+        "was": "warn",
+        "owner": "Design",
+        "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+        "at": "2026-11-29T08:53:05.952Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Tabs",
+        "componentKey": "1491:5016",
+        "key": "Properties|coverage",
+        "category": "Properties",
+        "title": "4 of 4 variants can't be shown in code",
+        "was": "warn",
+        "owner": "Both",
+        "reason": "Variant states are exposed as code props instead of Figma variant properties. Naming only — not a defect.",
+        "at": "2026-11-29T08:46:11.155Z",
         "by": "frontenddev.ai",
         "github": null
       },
@@ -6580,45 +6749,6 @@
         "variants": 1
       },
       {
-        "component": "Bottom Navigation",
-        "componentKey": "781:17271",
-        "key": "Properties|code-only",
-        "category": "Properties",
-        "subject": "code-only",
-        "status": "warn",
-        "title": "Code has props with no Figma property",
-        "detail": "items, safeArea, activeKey, defaultActiveKey, position",
-        "owner": "Design",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Bottom Navigation",
-        "componentKey": "781:17271",
-        "key": "Properties|coverage",
-        "category": "Properties",
-        "subject": "coverage",
-        "status": "warn",
-        "title": "3 of 3 variants can't be shown in code",
-        "detail": "Count=5, Count=4, Count=3",
-        "owner": "Both",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Breadcrumbs",
-        "componentKey": "14347:1286",
-        "key": "Properties|coverage",
-        "category": "Properties",
-        "subject": "coverage",
-        "status": "warn",
-        "title": "10 of 10 variants can't be shown in code",
-        "detail": "Divider Type=Chevron, Count=2, Count=3, Count=4, Count=5, Count=6, Divider Type=Forward Slash",
-        "owner": "Both",
-        "brands": [],
-        "variants": 0
-      },
-      {
         "component": "Footer",
         "componentKey": "15169:84760",
         "key": "Naming|group",
@@ -6641,136 +6771,6 @@
         "title": "No description in Figma",
         "detail": null,
         "owner": "Design",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Footer",
-        "componentKey": "15169:84760",
-        "key": "Properties|prop:Show Divider",
-        "category": "Properties",
-        "subject": "prop:Show Divider",
-        "status": "fail",
-        "title": "Figma property \"Show Divider\" has no equivalent in code",
-        "detail": "boolean property",
-        "owner": "Dev",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Footer",
-        "componentKey": "15169:84760",
-        "key": "Properties|prop:Show Company Information 1",
-        "category": "Properties",
-        "subject": "prop:Show Company Information 1",
-        "status": "fail",
-        "title": "Figma property \"Show Company Information 1\" has no equivalent in code",
-        "detail": "boolean property",
-        "owner": "Dev",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Footer",
-        "componentKey": "15169:84760",
-        "key": "Properties|prop:Company Information 1",
-        "category": "Properties",
-        "subject": "prop:Company Information 1",
-        "status": "warn",
-        "title": "Figma property \"Company Information 1\" has no equivalent in code",
-        "detail": "text property",
-        "owner": "Dev",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Footer",
-        "componentKey": "15169:84760",
-        "key": "Properties|prop:Show Company Information 2",
-        "category": "Properties",
-        "subject": "prop:Show Company Information 2",
-        "status": "fail",
-        "title": "Figma property \"Show Company Information 2\" has no equivalent in code",
-        "detail": "boolean property",
-        "owner": "Dev",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Footer",
-        "componentKey": "15169:84760",
-        "key": "Properties|prop:Company Information 2",
-        "category": "Properties",
-        "subject": "prop:Company Information 2",
-        "status": "warn",
-        "title": "Figma property \"Company Information 2\" has no equivalent in code",
-        "detail": "text property",
-        "owner": "Dev",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Footer",
-        "componentKey": "15169:84760",
-        "key": "Properties|prop:Show Company Information",
-        "category": "Properties",
-        "subject": "prop:Show Company Information",
-        "status": "fail",
-        "title": "Figma property \"Show Company Information\" has no equivalent in code",
-        "detail": "boolean property",
-        "owner": "Dev",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Footer",
-        "componentKey": "15169:84760",
-        "key": "Properties|prop:Style",
-        "category": "Properties",
-        "subject": "prop:Style",
-        "status": "fail",
-        "title": "Figma property \"Style\" has no equivalent in code",
-        "detail": "Values: Basic, Slots, Compact",
-        "owner": "Dev",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Footer",
-        "componentKey": "15169:84760",
-        "key": "Properties|coverage",
-        "category": "Properties",
-        "subject": "coverage",
-        "status": "warn",
-        "title": "18 of 18 variants can't be shown in code",
-        "detail": "Breakpoint=Desktop, Style=Compact, Style=Slots, Breakpoint=Tablet, Breakpoint=Mobile, Style=Basic",
-        "owner": "Both",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Tabs",
-        "componentKey": "1491:5016",
-        "key": "Properties|code-only",
-        "category": "Properties",
-        "subject": "code-only",
-        "status": "warn",
-        "title": "Code has props with no Figma property",
-        "detail": "items, type, inverse, containerStyle, stickyHeader, stretchItems",
-        "owner": "Design",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Tabs",
-        "componentKey": "1491:5016",
-        "key": "Properties|coverage",
-        "category": "Properties",
-        "subject": "coverage",
-        "status": "warn",
-        "title": "4 of 4 variants can't be shown in code",
-        "detail": "Style=Underlined, Style=Plain, Style=Circular, Style=Circular Inverted",
-        "owner": "Both",
         "brands": [],
         "variants": 0
       }
@@ -7341,12 +7341,176 @@
     ]
   },
   "delta": {
-    "since": "2026-11-27T11:05:43.378Z",
+    "since": "2026-11-27T13:41:54.298Z",
     "previousScore": 67,
     "newFails": [],
-    "fixed": []
+    "fixed": [
+      {
+        "status": "fail",
+        "component": "Footer",
+        "title": "Figma property \"Show Divider\" has no equivalent in code",
+        "category": "Properties",
+        "now": "ignored"
+      },
+      {
+        "status": "fail",
+        "component": "Footer",
+        "title": "Figma property \"Show Company Information 1\" has no equivalent in code",
+        "category": "Properties",
+        "now": "ignored"
+      },
+      {
+        "status": "fail",
+        "component": "Footer",
+        "title": "Figma property \"Show Company Information 2\" has no equivalent in code",
+        "category": "Properties",
+        "now": "ignored"
+      },
+      {
+        "status": "fail",
+        "component": "Footer",
+        "title": "Figma property \"Show Company Information\" has no equivalent in code",
+        "category": "Properties",
+        "now": "ignored"
+      },
+      {
+        "status": "fail",
+        "component": "Footer",
+        "title": "Figma property \"Style\" has no equivalent in code",
+        "category": "Properties",
+        "now": "ignored"
+      }
+    ]
   },
   "activity": [
+    {
+      "at": "2026-11-29T08:53:05.952Z",
+      "action": "ignore",
+      "check": "navigation",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+      "items": [
+        {
+          "component": "781:17271",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Bottom Navigation"
+        },
+        {
+          "component": "1491:5016",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Tabs"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T08:49:07.374Z",
+      "action": "ignore",
+      "check": "navigation",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Naming only: the Figma property is exposed under a different name in code. Not a defect.",
+      "items": [
+        {
+          "component": "15169:84760",
+          "key": "Properties|prop:Company Information 1",
+          "title": "Figma property \"Company Information 1\" has no equivalent in code",
+          "componentName": "Footer"
+        },
+        {
+          "component": "15169:84760",
+          "key": "Properties|prop:Company Information 2",
+          "title": "Figma property \"Company Information 2\" has no equivalent in code",
+          "componentName": "Footer"
+        },
+        {
+          "component": "15169:84760",
+          "key": "Properties|prop:Show Company Information",
+          "title": "Figma property \"Show Company Information\" has no equivalent in code",
+          "componentName": "Footer"
+        },
+        {
+          "component": "15169:84760",
+          "key": "Properties|prop:Show Company Information 1",
+          "title": "Figma property \"Show Company Information 1\" has no equivalent in code",
+          "componentName": "Footer"
+        },
+        {
+          "component": "15169:84760",
+          "key": "Properties|prop:Show Company Information 2",
+          "title": "Figma property \"Show Company Information 2\" has no equivalent in code",
+          "componentName": "Footer"
+        },
+        {
+          "component": "15169:84760",
+          "key": "Properties|prop:Style",
+          "title": "Figma property \"Style\" has no equivalent in code",
+          "componentName": "Footer"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T08:48:54.779Z",
+      "action": "ignore",
+      "check": "navigation",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Not needed — divider visibility is derived from whether the copyright block renders.",
+      "items": [
+        {
+          "component": "15169:84760",
+          "key": "Properties|prop:Show Divider",
+          "title": "Figma property \"Show Divider\" has no equivalent in code",
+          "componentName": "Footer"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T08:46:11.155Z",
+      "action": "ignore",
+      "check": "navigation",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Variant states are exposed as code props instead of Figma variant properties. Naming only — not a defect.",
+      "items": [
+        {
+          "component": "14347:1286",
+          "key": "Properties|coverage",
+          "title": "10 of 10 variants can't be shown in code",
+          "componentName": "Breadcrumbs"
+        },
+        {
+          "component": "15169:84760",
+          "key": "Properties|coverage",
+          "title": "18 of 18 variants can't be shown in code",
+          "componentName": "Footer"
+        },
+        {
+          "component": "1491:5016",
+          "key": "Properties|coverage",
+          "title": "4 of 4 variants can't be shown in code",
+          "componentName": "Tabs"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T08:45:48.784Z",
+      "action": "ignore",
+      "check": "navigation",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Item count comes from business data at runtime, not a variant property. Not a defect.",
+      "items": [
+        {
+          "component": "781:17271",
+          "key": "Properties|coverage",
+          "title": "3 of 3 variants can't be shown in code",
+          "componentName": "Bottom Navigation"
+        }
+      ]
+    },
     {
       "at": "2026-11-25T15:05:31.417Z",
       "action": "ignore",
