@@ -1,6 +1,156 @@
 {
-  "generatedAt": "2026-11-27T13:49:39.400Z",
+  "generatedAt": "2026-11-29T08:47:13.611Z",
   "log": [
+    {
+      "at": "2026-11-29T08:45:25.786Z",
+      "action": "ignore",
+      "check": "system-feedback",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+      "items": [
+        {
+          "component": "1151:40938",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Alert"
+        },
+        {
+          "component": "15577:80832",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Loading Indicator"
+        },
+        {
+          "component": "7839:97889",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Toast"
+        },
+        {
+          "component": "8560:2779",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Tooltip"
+        }
+      ],
+      "checkName": "System feedback"
+    },
+    {
+      "at": "2026-11-29T08:45:20.177Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Same result achievable via custom rendering (children/slot) in code. Not a defect.",
+      "items": [
+        {
+          "component": "218:1707",
+          "key": "Properties|prop:Subtitle",
+          "title": "Figma property \"Subtitle\" has no equivalent in code",
+          "componentName": "Accordion"
+        }
+      ],
+      "checkName": "Data display"
+    },
+    {
+      "at": "2026-11-29T08:45:15.351Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Not instantiated in the design files and not currently used; no action.",
+      "items": [
+        {
+          "component": "218:1707",
+          "key": "Properties|prop:Supportive Text",
+          "title": "Figma property \"Supportive Text\" has no equivalent in code",
+          "componentName": "Accordion"
+        }
+      ],
+      "checkName": "Data display"
+    },
+    {
+      "at": "2026-11-29T08:45:10.368Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Aligning this would be a breaking change in code; intentionally left as is.",
+      "items": [
+        {
+          "component": "218:1707",
+          "key": "Properties|default:Filled",
+          "title": "Default Filled differs",
+          "componentName": "Accordion"
+        }
+      ],
+      "checkName": "Data display"
+    },
+    {
+      "at": "2026-11-29T08:45:05.307Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Variant states are exposed as code props instead of Figma variant properties. Naming only — not a defect.",
+      "items": [
+        {
+          "component": "218:1707",
+          "key": "Properties|coverage",
+          "title": "24 of 24 variants can't be shown in code",
+          "componentName": "Accordion"
+        },
+        {
+          "component": "14347:6046",
+          "key": "Properties|coverage",
+          "title": "20 of 20 variants can't be shown in code",
+          "componentName": "Content Block"
+        },
+        {
+          "component": "2991:63143",
+          "key": "Properties|coverage",
+          "title": "8 of 8 variants can't be shown in code",
+          "componentName": "Data Row"
+        },
+        {
+          "component": "14969:20257",
+          "key": "Properties|coverage",
+          "title": "3 of 3 variants can't be shown in code",
+          "componentName": "List"
+        },
+        {
+          "component": "15027:1802",
+          "key": "Properties|coverage",
+          "title": "21 of 21 variants can't be shown in code",
+          "componentName": "QR Code"
+        },
+        {
+          "component": "1658:46512",
+          "key": "Properties|coverage",
+          "title": "24 of 24 variants can't be shown in code",
+          "componentName": "Steps"
+        }
+      ],
+      "checkName": "Data display"
+    },
+    {
+      "at": "2026-11-29T08:44:59.689Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Partly naming, partly props required by the code implementation. Not a defect.",
+      "items": [
+        {
+          "component": "218:1707",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Accordion"
+        }
+      ],
+      "checkName": "Data display"
+    },
     {
       "at": "2026-11-27T06:08:36.675Z",
       "action": "run",
