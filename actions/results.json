@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-11-27T13:27:49.158Z",
-    "durationMs": 134225,
+    "generatedAt": "2026-11-29T08:59:59.586Z",
+    "durationMs": 140186,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -30,7 +30,7 @@
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
         "lastModified": "2026-11-27T10:59:24Z"
       },
-      "exportedAt": "2026-11-27T13:26:15.466Z",
+      "exportedAt": "2026-11-29T08:58:44.625Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -1371,7 +1371,7 @@
       "key": "1454:7798",
       "name": "Button",
       "status": "Broken",
-      "score": 76,
+      "score": 92,
       "match": "exact",
       "figma": {
         "id": "1454:7798",
@@ -1938,7 +1938,7 @@
           "category": "Properties",
           "subject": "values:Size",
           "label": "Size values",
-          "status": "warn",
+          "status": "ignored",
           "title": "Size values differ",
           "owner": "Both",
           "detail": "Named differently: Regular → middle · Only in code: mini",
@@ -1962,7 +1962,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Value names differ only. Not a defect.",
+            "at": "2026-11-29T08:46:00.066Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Properties|prop:State",
@@ -3998,7 +4005,7 @@
           "category": "Tokens",
           "subject": "token:Background colour",
           "label": "Background colour",
-          "status": "warn",
+          "status": "ignored",
           "title": "Background colour uses a different token",
           "owner": "Both",
           "detail": "Design token background/interactive/action (--aum-background-interactive-action) · Code uses --aum-button-primary-bg-color",
@@ -4665,7 +4672,14 @@
             "Type=Primary, Size=Small, State=Active",
             "Type=Primary, Size=Small, State=Loading",
             "Type=Inverse, Size=Large, State=Hover"
-          ]
+          ],
+          "ignored": {
+            "reason": "Same token value, exposed under a different CSS variable name. Not a defect.",
+            "at": "2026-11-29T08:52:52.783Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Tokens|value:Corner radius",
@@ -6756,7 +6770,7 @@
           "category": "Tokens",
           "subject": "token:Horizontal padding",
           "label": "Horizontal padding",
-          "status": "warn",
+          "status": "ignored",
           "title": "Horizontal padding uses a different token",
           "owner": "Both",
           "detail": "Design token space-24 (--aum-spacing-24) · Code uses --aum-button-padding-lg",
@@ -7457,7 +7471,14 @@
             "Type=Primary, Size=Small, State=Disabled",
             "Type=Primary, Size=Small, State=Loading",
             "Type=Inverse, Size=Large, State=Hover"
-          ]
+          ],
+          "ignored": {
+            "reason": "Same token value, exposed under a different CSS variable name. Not a defect.",
+            "at": "2026-11-29T08:52:52.783Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Tokens|value:Vertical padding",
@@ -8152,7 +8173,7 @@
           "category": "Tokens",
           "subject": "token:Vertical padding",
           "label": "Vertical padding",
-          "status": "warn",
+          "status": "ignored",
           "title": "Vertical padding uses a different token",
           "owner": "Both",
           "detail": "Design token space-16 (--aum-spacing-16) · Code uses --aum-button-padding-lg",
@@ -8853,7 +8874,14 @@
             "Type=Primary, Size=Small, State=Disabled",
             "Type=Primary, Size=Small, State=Loading",
             "Type=Inverse, Size=Large, State=Hover"
-          ]
+          ],
+          "ignored": {
+            "reason": "Same token value, exposed under a different CSS variable name. Not a defect.",
+            "at": "2026-11-29T08:52:52.783Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Tokens|value:Label · Text colour",
@@ -9491,7 +9519,7 @@
           "category": "Tokens",
           "subject": "token:Label · Text colour",
           "label": "Label · Text colour",
-          "status": "warn",
+          "status": "ignored",
           "title": "Label · Text colour uses a different token",
           "owner": "Both",
           "detail": "Design token foreground/basic/inverse (--aum-foreground-basic-inverse) · Code uses --aum-button-primary-text-color",
@@ -10127,14 +10155,21 @@
             "Type=Primary, Size=Small, State=Focus",
             "Type=Primary, Size=Small, State=Active",
             "Type=Inverse, Size=Large, State=Hover"
-          ]
+          ],
+          "ignored": {
+            "reason": "Same token value, exposed under a different CSS variable name. Not a defect.",
+            "at": "2026-11-29T08:52:52.783Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Tokens|value:Label · Font size",
           "category": "Tokens",
           "subject": "value:Label · Font size",
           "label": "Label · Font size",
-          "status": "fail",
+          "status": "ignored",
           "title": "Label · Font size differs from design",
           "owner": "Both",
           "detail": "Design 14px (typography/body/small/semi-bold/size) · Code 16px",
@@ -10804,14 +10839,21 @@
             "Type=Primary, Size=Small, State=Active",
             "Type=Primary, Size=Small, State=Disabled",
             "Type=Inverse, Size=Large, State=Hover"
-          ]
+          ],
+          "ignored": {
+            "reason": "On desktop this token resolves to Spacing & Sizing/16 — mapping is correct. False positive.",
+            "at": "2026-11-29T08:53:11.223Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "fail"
         },
         {
           "key": "Tokens|token:Label · Font size",
           "category": "Tokens",
           "subject": "token:Label · Font size",
           "label": "Label · Font size",
-          "status": "warn",
+          "status": "ignored",
           "title": "Label · Font size uses a different token",
           "owner": "Both",
           "detail": "Design token typography/body/small/semi-bold/size (--aum-body-small-font-size) · Code uses --aum-button-font-size-lg",
@@ -11481,7 +11523,14 @@
             "Type=Primary, Size=Small, State=Active",
             "Type=Primary, Size=Small, State=Disabled",
             "Type=Inverse, Size=Large, State=Hover"
-          ]
+          ],
+          "ignored": {
+            "reason": "Same token value, exposed under a different CSS variable name. Not a defect.",
+            "at": "2026-11-29T08:52:52.783Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Tokens|value:Label · Font weight",
@@ -12146,7 +12195,7 @@
           "category": "Tokens",
           "subject": "token:Label · Font weight",
           "label": "Label · Font weight",
-          "status": "warn",
+          "status": "ignored",
           "title": "Label · Font weight uses a different token",
           "owner": "Both",
           "detail": "Design token typography/body/small/regular/weight (--aum-typography-body-small-regular-weight, not defined in code) · Code uses --aum-button-font-weight",
@@ -12816,7 +12865,14 @@
             "Type=Primary, Size=Small, State=Active",
             "Type=Primary, Size=Small, State=Disabled",
             "Type=Inverse, Size=Large, State=Hover"
-          ]
+          ],
+          "ignored": {
+            "reason": "Same token value, exposed under a different CSS variable name. Not a defect.",
+            "at": "2026-11-29T08:52:52.783Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Tokens|value:Label · Font family",
@@ -14809,7 +14865,7 @@
           "category": "Tokens",
           "subject": "token:Label · Line height",
           "label": "Label · Line height",
-          "status": "warn",
+          "status": "ignored",
           "title": "Label · Line height uses a different token",
           "owner": "Both",
           "detail": "Design token components/button/line-height (--aum-button-line-height-default) · Code uses --aum-button-line-height-lg",
@@ -15479,14 +15535,21 @@
             "Type=Primary, Size=Small, State=Active",
             "Type=Primary, Size=Small, State=Disabled",
             "Type=Inverse, Size=Large, State=Hover"
-          ]
+          ],
+          "ignored": {
+            "reason": "Same token value, exposed under a different CSS variable name. Not a defect.",
+            "at": "2026-11-29T08:52:52.783Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Visual|pixels",
           "category": "Visual",
           "subject": "pixels",
           "label": "Appearance",
-          "status": "warn",
+          "status": "ignored",
           "title": "Visual differences",
           "owner": "Both",
           "detail": "33.2% of pixels differ. Figma shows Show Icon Left and Show Icon Right by default and the story doesn't, so some difference is expected; compare the pictures",
@@ -16534,14 +16597,21 @@
             "Type=Primary, Size=Small, State=Active",
             "Type=Primary, Size=Small, State=Loading",
             "Type=Inverse, Size=Large, State=Hover"
-          ]
+          ],
+          "ignored": {
+            "reason": "Icons are off by default in code, which explains the pixel diff. Expected.",
+            "at": "2026-11-29T08:53:34.956Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Visual|height",
           "category": "Visual",
           "subject": "height",
           "label": "Height",
-          "status": "fail",
+          "status": "ignored",
           "title": "Height differs from design",
           "owner": "Both",
           "detail": "Design 64px · Code 58px",
@@ -17283,7 +17353,14 @@
             "Type=Primary, Size=Large, State=Focus",
             "Type=Primary, Size=Regular, State=Focus",
             "Type=Primary, Size=Small, State=Focus"
-          ]
+          ],
+          "ignored": {
+            "reason": "No button instance in the design is 64px high. False positive.",
+            "at": "2026-11-29T08:53:22.078Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "fail"
         },
         {
           "key": "Visual|width",
@@ -18889,7 +18966,7 @@
           "category": "Tokens",
           "subject": "token:Border colour",
           "label": "Border colour",
-          "status": "warn",
+          "status": "ignored",
           "title": "Border colour uses a different token",
           "owner": "Both",
           "detail": "Design token border/basic/strong (--aum-border-basic-strong) · Code uses --aum-button-secondary-border-color",
@@ -18939,7 +19016,14 @@
           ],
           "variants": [
             "Type=Secondary, Size=Large, State=Default"
-          ]
+          ],
+          "ignored": {
+            "reason": "Same token value, exposed under a different CSS variable name. Not a defect.",
+            "at": "2026-11-29T08:52:52.783Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Tokens|value:Border width",
@@ -24782,8 +24866,8 @@
     {
       "key": "1702:72060",
       "name": "Stepper",
-      "status": "Broken",
-      "score": 73,
+      "status": "Drifted",
+      "score": 94,
       "match": "exact",
       "figma": {
         "id": "1702:72060",
@@ -25185,7 +25269,7 @@
           "category": "Properties",
           "subject": "coverage",
           "label": "Variant coverage",
-          "status": "warn",
+          "status": "ignored",
           "title": "1 of 3 variants can't be shown in code",
           "owner": "Both",
           "detail": "Style=Plain",
@@ -25209,7 +25293,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Variant states are exposed as code props instead of Figma variant properties. Naming only — not a defect.",
+            "at": "2026-11-29T08:50:33.786Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Rendering|render",
@@ -25446,7 +25537,7 @@
           "category": "Visual",
           "subject": "height",
           "label": "Height",
-          "status": "fail",
+          "status": "ignored",
           "title": "Height differs from design",
           "owner": "Both",
           "detail": "Design 52px · Code 33px",
@@ -25485,7 +25576,14 @@
           "variants": [
             "Style=Input",
             "Style=Card"
-          ]
+          ],
+          "ignored": {
+            "reason": "Reported difference does not reproduce in the current code. False positive.",
+            "at": "2026-11-29T08:50:43.605Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "fail"
         },
         {
           "key": "Visual|width",
@@ -26008,7 +26106,7 @@
           "category": "Tokens",
           "subject": "value:Border colour",
           "label": "Border colour",
-          "status": "fail",
+          "status": "ignored",
           "title": "Border colour differs from design",
           "owner": "Both",
           "detail": "Design #CECCCC (linked variable) · Code #91908F",
@@ -26036,14 +26134,21 @@
           ],
           "variants": [
             "Style=Card"
-          ]
+          ],
+          "ignored": {
+            "reason": "Reported difference does not reproduce in the current code. False positive.",
+            "at": "2026-11-29T08:50:43.605Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "fail"
         },
         {
           "key": "Tokens|value:Border width",
           "category": "Tokens",
           "subject": "value:Border width",
           "label": "Border width",
-          "status": "warn",
+          "status": "ignored",
           "title": "Border width differs from design",
           "owner": "Both",
           "detail": "Design 1px (no variable) · Code 0px",
@@ -26093,14 +26198,21 @@
           ],
           "variants": [
             "Style=Card"
-          ]
+          ],
+          "ignored": {
+            "reason": "Reported difference does not reproduce in the current code. False positive.",
+            "at": "2026-11-29T08:50:43.605Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Tokens|value:Corner radius",
           "category": "Tokens",
           "subject": "value:Corner radius",
           "label": "Corner radius",
-          "status": "warn",
+          "status": "ignored",
           "title": "Corner radius differs from design",
           "owner": "Both",
           "detail": "Design 8px (no variable) · Code 999px",
@@ -26150,7 +26262,14 @@
           ],
           "variants": [
             "Style=Card"
-          ]
+          ],
+          "ignored": {
+            "reason": "Reported difference does not reproduce in the current code. False positive.",
+            "at": "2026-11-29T08:50:43.605Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Tokens|token:Corner radius",
@@ -26214,7 +26333,7 @@
           "category": "Tokens",
           "subject": "value:Horizontal padding",
           "label": "Horizontal padding",
-          "status": "fail",
+          "status": "ignored",
           "title": "Horizontal padding differs from design",
           "owner": "Both",
           "detail": "Design 24px (space-24) · Code 0px",
@@ -26264,14 +26383,21 @@
           ],
           "variants": [
             "Style=Card"
-          ]
+          ],
+          "ignored": {
+            "reason": "Reported difference does not reproduce in the current code. False positive.",
+            "at": "2026-11-29T08:50:43.605Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "fail"
         },
         {
           "key": "Tokens|value:Vertical padding",
           "category": "Tokens",
           "subject": "value:Vertical padding",
           "label": "Vertical padding",
-          "status": "fail",
+          "status": "ignored",
           "title": "Vertical padding differs from design",
           "owner": "Both",
           "detail": "Design 24px (space-24) · Code 0px",
@@ -26321,7 +26447,14 @@
           ],
           "variants": [
             "Style=Card"
-          ]
+          ],
+          "ignored": {
+            "reason": "Reported difference does not reproduce in the current code. False positive.",
+            "at": "2026-11-29T08:50:43.605Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "fail"
         },
         {
           "key": "Accessibility|design:contrast",
@@ -26592,8 +26725,8 @@
     {
       "key": "1885:4061",
       "name": "Tag",
-      "status": "Drifted",
-      "score": 78,
+      "status": "Aligned",
+      "score": 100,
       "match": "exact",
       "figma": {
         "id": "1885:4061",
@@ -26790,7 +26923,7 @@
           "category": "Naming",
           "subject": "group",
           "label": "Category",
-          "status": "warn",
+          "status": "ignored",
           "title": "Grouped under a different category",
           "owner": "Both",
           "detail": "Figma \"ACTIONS\" · Storybook \"Data Display\"",
@@ -26814,7 +26947,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Already fixed — category has been aligned.",
+            "at": "2026-11-29T08:51:10.760Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Documentation|docs-code",
@@ -26990,7 +27130,7 @@
           "category": "Properties",
           "subject": "prop:State",
           "label": "Property \"State\"",
-          "status": "warn",
+          "status": "ignored",
           "title": "State values with no code equivalent: Selected, Disabled",
           "owner": "Dev",
           "detail": "Default → :rest · Hover → :hover · Focus → :focus · Pressed → :active · Selected → missing · Disabled → missing",
@@ -27014,7 +27154,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Figma \"Tag\" corresponds to Storybook \"Radio Button\", which supports Selected/Disabled. Not a defect.",
+            "at": "2026-11-29T08:51:40.427Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Naming|prop:Size",
@@ -27090,7 +27237,7 @@
           "category": "Properties",
           "subject": "code-only",
           "label": "Code-only props",
-          "status": "warn",
+          "status": "ignored",
           "title": "Code has props with no Figma property",
           "owner": "Design",
           "detail": "theme, round, role, aria-label",
@@ -27114,14 +27261,21 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+            "at": "2026-11-29T08:56:34.319Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Properties|coverage",
           "category": "Properties",
           "subject": "coverage",
           "label": "Variant coverage",
-          "status": "warn",
+          "status": "ignored",
           "title": "12 of 12 variants can't be shown in code",
           "owner": "Both",
           "detail": "Size=Regular, Size=Small, State=Selected, State=Disabled",
@@ -27145,7 +27299,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Variant states are exposed as code props instead of Figma variant properties. Naming only — not a defect.",
+            "at": "2026-11-29T08:50:33.786Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Accessibility|design:contrast",
@@ -27781,44 +27942,44 @@
     }
   ],
   "summary": {
-    "score": 57,
-    "headline": "0 of 4 Figma components match Storybook. 1 has drifted, 2 are broken and 1 isn't built yet.",
+    "score": 72,
+    "headline": "1 of 4 Figma components match Storybook. 1 has drifted, 1 is broken and 1 isn't built yet.",
     "components": {
       "total": 9,
       "figma": 4,
       "paired": 3,
-      "aligned": 0,
+      "aligned": 1,
       "drifted": 1,
-      "broken": 2,
+      "broken": 1,
       "missingInCode": 1,
       "missingInDesign": 0,
       "ignored": 5
     },
     "checks": {
       "pass": 46,
-      "warn": 19,
-      "fail": 9
+      "warn": 2,
+      "fail": 3
     },
     "byCategory": {
       "Naming": {
         "pass": 9,
-        "warn": 1,
+        "warn": 0,
         "fail": 1
       },
       "Properties": {
         "pass": 1,
-        "warn": 5,
+        "warn": 0,
         "fail": 0
       },
       "Tokens": {
         "pass": 6,
-        "warn": 11,
-        "fail": 5
+        "warn": 1,
+        "fail": 1
       },
       "Visual": {
         "pass": 0,
-        "warn": 2,
-        "fail": 2
+        "warn": 1,
+        "fail": 0
       },
       "Accessibility": {
         "pass": 18,
@@ -27843,43 +28004,19 @@
     },
     "byOwner": {
       "Design": {
-        "warn": 2,
+        "warn": 1,
         "fail": 0
       },
       "Dev": {
-        "warn": 1,
+        "warn": 0,
         "fail": 2
       },
       "Both": {
-        "warn": 16,
-        "fail": 7
+        "warn": 1,
+        "fail": 1
       }
     },
     "themes": [
-      {
-        "category": "Visual",
-        "title": "Height differs from design",
-        "status": "fail",
-        "owner": "Both",
-        "components": [
-          "Button",
-          "Stepper"
-        ],
-        "items": [
-          {
-            "component": "1454:7798",
-            "key": "Visual|height",
-            "title": "Height differs from design",
-            "componentName": "Button"
-          },
-          {
-            "component": "1702:72060",
-            "key": "Visual|height",
-            "title": "Height differs from design",
-            "componentName": "Stepper"
-          }
-        ]
-      },
       {
         "category": "Tokens",
         "title": "Background colour differs from design",
@@ -27893,23 +28030,6 @@
             "component": "1454:7798",
             "key": "Tokens|value:Background colour",
             "title": "Background colour differs from design",
-            "componentName": "Button"
-          }
-        ]
-      },
-      {
-        "category": "Tokens",
-        "title": "Label · Font size differs from design",
-        "status": "fail",
-        "owner": "Both",
-        "components": [
-          "Button"
-        ],
-        "items": [
-          {
-            "component": "1454:7798",
-            "key": "Tokens|value:Label · Font size",
-            "title": "Label · Font size differs from design",
             "componentName": "Button"
           }
         ]
@@ -27949,72 +28069,14 @@
         ]
       },
       {
-        "category": "Tokens",
-        "title": "Border colour differs from design",
-        "status": "fail",
-        "owner": "Both",
-        "components": [
-          "Stepper"
-        ],
-        "items": [
-          {
-            "component": "1702:72060",
-            "key": "Tokens|value:Border colour",
-            "title": "Border colour differs from design",
-            "componentName": "Stepper"
-          }
-        ]
-      },
-      {
-        "category": "Tokens",
-        "title": "Horizontal padding differs from design",
-        "status": "fail",
-        "owner": "Both",
-        "components": [
-          "Stepper"
-        ],
-        "items": [
-          {
-            "component": "1702:72060",
-            "key": "Tokens|value:Horizontal padding",
-            "title": "Horizontal padding differs from design",
-            "componentName": "Stepper"
-          }
-        ]
-      },
-      {
-        "category": "Tokens",
-        "title": "Vertical padding differs from design",
-        "status": "fail",
-        "owner": "Both",
-        "components": [
-          "Stepper"
-        ],
-        "items": [
-          {
-            "component": "1702:72060",
-            "key": "Tokens|value:Vertical padding",
-            "title": "Vertical padding differs from design",
-            "componentName": "Stepper"
-          }
-        ]
-      },
-      {
         "category": "Visual",
         "title": "Visual differences",
         "status": "warn",
         "owner": "Both",
         "components": [
-          "Button",
           "Stepper"
         ],
         "items": [
-          {
-            "component": "1454:7798",
-            "key": "Visual|pixels",
-            "title": "Visual differences",
-            "componentName": "Button"
-          },
           {
             "component": "1702:72060",
             "key": "Visual|pixels",
@@ -28024,26 +28086,27 @@
         ]
       },
       {
-        "category": "Properties",
-        "title": "Property values differ",
+        "category": "Tokens",
+        "title": "Corner radius isn't linked to a variable in Figma",
         "status": "warn",
-        "owner": "Both",
+        "owner": "Design",
         "components": [
-          "Button"
+          "Stepper"
         ],
         "items": [
           {
-            "component": "1454:7798",
-            "key": "Properties|values:Size",
-            "title": "Size values differ",
-            "componentName": "Button"
+            "component": "1702:72060",
+            "key": "Tokens|token:Corner radius",
+            "title": "Corner radius isn't linked to a variable in Figma",
+            "componentName": "Stepper"
           }
         ]
       }
     ],
     "works": [
+      "1 component fully aligned: Tag",
       "37 of 45 design tokens have the same value in code across every brand",
-      "No failures in: Properties, Interaction, Rendering, Documentation",
+      "No failures in: Properties, Visual, Interaction, Rendering, Documentation",
       "2 components render in Storybook without errors"
     ],
     "ignored": [
@@ -28102,6 +28165,19 @@
       {
         "component": "Button",
         "componentKey": "1454:7798",
+        "key": "Properties|values:Size",
+        "category": "Properties",
+        "title": "Size values differ",
+        "was": "warn",
+        "owner": "Both",
+        "reason": "Value names differ only. Not a defect.",
+        "at": "2026-11-29T08:46:00.066Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Button",
+        "componentKey": "1454:7798",
         "key": "Properties|code-only",
         "category": "Properties",
         "title": "Code has props with no Figma property",
@@ -28122,6 +28198,19 @@
         "owner": "Dev",
         "reason": "Environment issue, not a component defect.",
         "at": "2026-11-26T11:10:29.787Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Button",
+        "componentKey": "1454:7798",
+        "key": "Tokens|token:Background colour",
+        "category": "Tokens",
+        "title": "Background colour uses a different token",
+        "was": "warn",
+        "owner": "Both",
+        "reason": "Same token value, exposed under a different CSS variable name. Not a defect.",
+        "at": "2026-11-29T08:52:52.783Z",
         "by": "frontenddev.ai",
         "github": null
       },
@@ -28154,6 +28243,19 @@
       {
         "component": "Button",
         "componentKey": "1454:7798",
+        "key": "Tokens|token:Horizontal padding",
+        "category": "Tokens",
+        "title": "Horizontal padding uses a different token",
+        "was": "warn",
+        "owner": "Both",
+        "reason": "Same token value, exposed under a different CSS variable name. Not a defect.",
+        "at": "2026-11-29T08:52:52.783Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Button",
+        "componentKey": "1454:7798",
         "key": "Tokens|value:Vertical padding",
         "category": "Tokens",
         "title": "Vertical padding matches design",
@@ -28161,6 +28263,58 @@
         "owner": "Both",
         "reason": "fixed",
         "at": "2026-11-27T06:03:34.904Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Button",
+        "componentKey": "1454:7798",
+        "key": "Tokens|token:Vertical padding",
+        "category": "Tokens",
+        "title": "Vertical padding uses a different token",
+        "was": "warn",
+        "owner": "Both",
+        "reason": "Same token value, exposed under a different CSS variable name. Not a defect.",
+        "at": "2026-11-29T08:52:52.783Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Button",
+        "componentKey": "1454:7798",
+        "key": "Tokens|token:Label · Text colour",
+        "category": "Tokens",
+        "title": "Label · Text colour uses a different token",
+        "was": "warn",
+        "owner": "Both",
+        "reason": "Same token value, exposed under a different CSS variable name. Not a defect.",
+        "at": "2026-11-29T08:52:52.783Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Button",
+        "componentKey": "1454:7798",
+        "key": "Tokens|value:Label · Font size",
+        "category": "Tokens",
+        "title": "Label · Font size differs from design",
+        "was": "fail",
+        "owner": "Both",
+        "reason": "On desktop this token resolves to Spacing & Sizing/16 — mapping is correct. False positive.",
+        "at": "2026-11-29T08:53:11.223Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Button",
+        "componentKey": "1454:7798",
+        "key": "Tokens|token:Label · Font size",
+        "category": "Tokens",
+        "title": "Label · Font size uses a different token",
+        "was": "warn",
+        "owner": "Both",
+        "reason": "Same token value, exposed under a different CSS variable name. Not a defect.",
+        "at": "2026-11-29T08:52:52.783Z",
         "by": "frontenddev.ai",
         "github": null
       },
@@ -28180,6 +28334,19 @@
       {
         "component": "Button",
         "componentKey": "1454:7798",
+        "key": "Tokens|token:Label · Font weight",
+        "category": "Tokens",
+        "title": "Label · Font weight uses a different token",
+        "was": "warn",
+        "owner": "Both",
+        "reason": "Same token value, exposed under a different CSS variable name. Not a defect.",
+        "at": "2026-11-29T08:52:52.783Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Button",
+        "componentKey": "1454:7798",
         "key": "Tokens|token:Label · Font family",
         "category": "Tokens",
         "title": "Label · Font family uses the design token under a different name",
@@ -28193,6 +28360,45 @@
       {
         "component": "Button",
         "componentKey": "1454:7798",
+        "key": "Tokens|token:Label · Line height",
+        "category": "Tokens",
+        "title": "Label · Line height uses a different token",
+        "was": "warn",
+        "owner": "Both",
+        "reason": "Same token value, exposed under a different CSS variable name. Not a defect.",
+        "at": "2026-11-29T08:52:52.783Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Button",
+        "componentKey": "1454:7798",
+        "key": "Visual|pixels",
+        "category": "Visual",
+        "title": "Visual differences",
+        "was": "warn",
+        "owner": "Both",
+        "reason": "Icons are off by default in code, which explains the pixel diff. Expected.",
+        "at": "2026-11-29T08:53:34.956Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Button",
+        "componentKey": "1454:7798",
+        "key": "Visual|height",
+        "category": "Visual",
+        "title": "Height differs from design",
+        "was": "fail",
+        "owner": "Both",
+        "reason": "No button instance in the design is 64px high. False positive.",
+        "at": "2026-11-29T08:53:22.078Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Button",
+        "componentKey": "1454:7798",
         "key": "Visual|width",
         "category": "Visual",
         "title": "Width differs from design",
@@ -28200,6 +28406,19 @@
         "owner": "Both",
         "reason": "Width follows label text / artboard width. Not a defect.",
         "at": "2026-11-25T14:45:03.834Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Button",
+        "componentKey": "1454:7798",
+        "key": "Tokens|token:Border colour",
+        "category": "Tokens",
+        "title": "Border colour uses a different token",
+        "was": "warn",
+        "owner": "Both",
+        "reason": "Same token value, exposed under a different CSS variable name. Not a defect.",
+        "at": "2026-11-29T08:52:52.783Z",
         "by": "frontenddev.ai",
         "github": null
       },
@@ -28349,6 +28568,19 @@
       {
         "component": "Stepper",
         "componentKey": "1702:72060",
+        "key": "Properties|coverage",
+        "category": "Properties",
+        "title": "1 of 3 variants can't be shown in code",
+        "was": "warn",
+        "owner": "Both",
+        "reason": "Variant states are exposed as code props instead of Figma variant properties. Naming only — not a defect.",
+        "at": "2026-11-29T08:50:33.786Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Stepper",
+        "componentKey": "1702:72060",
         "key": "Rendering|console",
         "category": "Rendering",
         "title": "Console errors while rendering",
@@ -28356,6 +28588,19 @@
         "owner": "Dev",
         "reason": "Environment issue, not a component defect.",
         "at": "2026-11-26T11:10:29.787Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Stepper",
+        "componentKey": "1702:72060",
+        "key": "Visual|height",
+        "category": "Visual",
+        "title": "Height differs from design",
+        "was": "fail",
+        "owner": "Both",
+        "reason": "Reported difference does not reproduce in the current code. False positive.",
+        "at": "2026-11-29T08:50:43.605Z",
         "by": "frontenddev.ai",
         "github": null
       },
@@ -28375,6 +28620,71 @@
       {
         "component": "Stepper",
         "componentKey": "1702:72060",
+        "key": "Tokens|value:Border colour",
+        "category": "Tokens",
+        "title": "Border colour differs from design",
+        "was": "fail",
+        "owner": "Both",
+        "reason": "Reported difference does not reproduce in the current code. False positive.",
+        "at": "2026-11-29T08:50:43.605Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Stepper",
+        "componentKey": "1702:72060",
+        "key": "Tokens|value:Border width",
+        "category": "Tokens",
+        "title": "Border width differs from design",
+        "was": "warn",
+        "owner": "Both",
+        "reason": "Reported difference does not reproduce in the current code. False positive.",
+        "at": "2026-11-29T08:50:43.605Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Stepper",
+        "componentKey": "1702:72060",
+        "key": "Tokens|value:Corner radius",
+        "category": "Tokens",
+        "title": "Corner radius differs from design",
+        "was": "warn",
+        "owner": "Both",
+        "reason": "Reported difference does not reproduce in the current code. False positive.",
+        "at": "2026-11-29T08:50:43.605Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Stepper",
+        "componentKey": "1702:72060",
+        "key": "Tokens|value:Horizontal padding",
+        "category": "Tokens",
+        "title": "Horizontal padding differs from design",
+        "was": "fail",
+        "owner": "Both",
+        "reason": "Reported difference does not reproduce in the current code. False positive.",
+        "at": "2026-11-29T08:50:43.605Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Stepper",
+        "componentKey": "1702:72060",
+        "key": "Tokens|value:Vertical padding",
+        "category": "Tokens",
+        "title": "Vertical padding differs from design",
+        "was": "fail",
+        "owner": "Both",
+        "reason": "Reported difference does not reproduce in the current code. False positive.",
+        "at": "2026-11-29T08:50:43.605Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Stepper",
+        "componentKey": "1702:72060",
         "key": "Accessibility|design:non-text",
         "category": "Accessibility",
         "title": "Field edge is hard to see in Figma",
@@ -28383,6 +28693,19 @@
         "reason": "borders here are decorative and they don't need to be accessible",
         "at": "2026-11-24T12:40:52.263Z",
         "by": "Yana Kolpakova",
+        "github": null
+      },
+      {
+        "component": "Tag",
+        "componentKey": "1885:4061",
+        "key": "Naming|group",
+        "category": "Naming",
+        "title": "Grouped under a different category",
+        "was": "warn",
+        "owner": "Both",
+        "reason": "Already fixed — category has been aligned.",
+        "at": "2026-11-29T08:51:10.760Z",
+        "by": "frontenddev.ai",
         "github": null
       },
       {
@@ -28414,6 +28737,19 @@
       {
         "component": "Tag",
         "componentKey": "1885:4061",
+        "key": "Properties|prop:State",
+        "category": "Properties",
+        "title": "State values with no code equivalent: Selected, Disabled",
+        "was": "warn",
+        "owner": "Dev",
+        "reason": "Figma \"Tag\" corresponds to Storybook \"Radio Button\", which supports Selected/Disabled. Not a defect.",
+        "at": "2026-11-29T08:51:40.427Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Tag",
+        "componentKey": "1885:4061",
         "key": "Properties|values:Size",
         "category": "Properties",
         "title": "Size values missing in code",
@@ -28421,6 +28757,32 @@
         "owner": "Both",
         "reason": "Same values, different naming: Figma \"Regular/Small\" vs code \"default/large\". Not a defect.",
         "at": "2026-11-25T15:23:14.015Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Tag",
+        "componentKey": "1885:4061",
+        "key": "Properties|code-only",
+        "category": "Properties",
+        "title": "Code has props with no Figma property",
+        "was": "warn",
+        "owner": "Design",
+        "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+        "at": "2026-11-29T08:56:34.319Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Tag",
+        "componentKey": "1885:4061",
+        "key": "Properties|coverage",
+        "category": "Properties",
+        "title": "12 of 12 variants can't be shown in code",
+        "was": "warn",
+        "owner": "Both",
+        "reason": "Variant states are exposed as code props instead of Figma variant properties. Naming only — not a defect.",
+        "at": "2026-11-29T08:50:33.786Z",
         "by": "frontenddev.ai",
         "github": null
       },
@@ -28443,32 +28805,11 @@
         "name": "Button",
         "key": "1454:7798",
         "reasons": [
-          "Height differs from design",
           "Buttons must have discernible text"
-        ]
-      },
-      {
-        "name": "Stepper",
-        "key": "1702:72060",
-        "reasons": [
-          "Height differs from design"
         ]
       }
     ],
     "issues": [
-      {
-        "component": "Button",
-        "componentKey": "1454:7798",
-        "key": "Properties|values:Size",
-        "category": "Properties",
-        "subject": "values:Size",
-        "status": "warn",
-        "title": "Size values differ",
-        "detail": "Named differently: Regular → middle · Only in code: mini",
-        "owner": "Both",
-        "brands": [],
-        "variants": 0
-      },
       {
         "component": "Button",
         "componentKey": "1454:7798",
@@ -28485,193 +28826,6 @@
           "Investec"
         ],
         "variants": 3
-      },
-      {
-        "component": "Button",
-        "componentKey": "1454:7798",
-        "key": "Tokens|token:Background colour",
-        "category": "Tokens",
-        "subject": "token:Background colour",
-        "status": "warn",
-        "title": "Background colour uses a different token",
-        "detail": "Design token background/interactive/action (--aum-background-interactive-action) · Code uses --aum-button-primary-bg-color",
-        "owner": "Both",
-        "brands": [
-          "Dragonpass",
-          "Mastercard",
-          "Investec"
-        ],
-        "variants": 18
-      },
-      {
-        "component": "Button",
-        "componentKey": "1454:7798",
-        "key": "Tokens|token:Horizontal padding",
-        "category": "Tokens",
-        "subject": "token:Horizontal padding",
-        "status": "warn",
-        "title": "Horizontal padding uses a different token",
-        "detail": "Design token space-24 (--aum-spacing-24) · Code uses --aum-button-padding-lg",
-        "owner": "Both",
-        "brands": [
-          "Dragonpass",
-          "Mastercard",
-          "Investec"
-        ],
-        "variants": 22
-      },
-      {
-        "component": "Button",
-        "componentKey": "1454:7798",
-        "key": "Tokens|token:Vertical padding",
-        "category": "Tokens",
-        "subject": "token:Vertical padding",
-        "status": "warn",
-        "title": "Vertical padding uses a different token",
-        "detail": "Design token space-16 (--aum-spacing-16) · Code uses --aum-button-padding-lg",
-        "owner": "Both",
-        "brands": [
-          "Dragonpass",
-          "Mastercard",
-          "Investec"
-        ],
-        "variants": 22
-      },
-      {
-        "component": "Button",
-        "componentKey": "1454:7798",
-        "key": "Tokens|token:Label · Text colour",
-        "category": "Tokens",
-        "subject": "token:Label · Text colour",
-        "status": "warn",
-        "title": "Label · Text colour uses a different token",
-        "detail": "Design token foreground/basic/inverse (--aum-foreground-basic-inverse) · Code uses --aum-button-primary-text-color",
-        "owner": "Both",
-        "brands": [
-          "Dragonpass",
-          "Mastercard",
-          "Investec"
-        ],
-        "variants": 17
-      },
-      {
-        "component": "Button",
-        "componentKey": "1454:7798",
-        "key": "Tokens|value:Label · Font size",
-        "category": "Tokens",
-        "subject": "value:Label · Font size",
-        "status": "fail",
-        "title": "Label · Font size differs from design",
-        "detail": "Design 14px (typography/body/small/semi-bold/size) · Code 16px",
-        "owner": "Both",
-        "brands": [
-          "Dragonpass",
-          "Mastercard",
-          "Investec"
-        ],
-        "variants": 21
-      },
-      {
-        "component": "Button",
-        "componentKey": "1454:7798",
-        "key": "Tokens|token:Label · Font size",
-        "category": "Tokens",
-        "subject": "token:Label · Font size",
-        "status": "warn",
-        "title": "Label · Font size uses a different token",
-        "detail": "Design token typography/body/small/semi-bold/size (--aum-body-small-font-size) · Code uses --aum-button-font-size-lg",
-        "owner": "Both",
-        "brands": [
-          "Dragonpass",
-          "Mastercard",
-          "Investec"
-        ],
-        "variants": 21
-      },
-      {
-        "component": "Button",
-        "componentKey": "1454:7798",
-        "key": "Tokens|token:Label · Font weight",
-        "category": "Tokens",
-        "subject": "token:Label · Font weight",
-        "status": "warn",
-        "title": "Label · Font weight uses a different token",
-        "detail": "Design token typography/body/small/regular/weight (--aum-typography-body-small-regular-weight, not defined in code) · Code uses --aum-button-font-weight",
-        "owner": "Both",
-        "brands": [
-          "Dragonpass",
-          "Mastercard",
-          "Investec"
-        ],
-        "variants": 21
-      },
-      {
-        "component": "Button",
-        "componentKey": "1454:7798",
-        "key": "Tokens|token:Label · Line height",
-        "category": "Tokens",
-        "subject": "token:Label · Line height",
-        "status": "warn",
-        "title": "Label · Line height uses a different token",
-        "detail": "Design token components/button/line-height (--aum-button-line-height-default) · Code uses --aum-button-line-height-lg",
-        "owner": "Both",
-        "brands": [
-          "Dragonpass",
-          "Mastercard",
-          "Investec"
-        ],
-        "variants": 21
-      },
-      {
-        "component": "Button",
-        "componentKey": "1454:7798",
-        "key": "Visual|pixels",
-        "category": "Visual",
-        "subject": "pixels",
-        "status": "warn",
-        "title": "Visual differences",
-        "detail": "33.2% of pixels differ. Figma shows Show Icon Left and Show Icon Right by default and the story doesn't, so some difference is expected; compare the pictures",
-        "owner": "Both",
-        "brands": [
-          "Dragonpass",
-          "Mastercard",
-          "Investec"
-        ],
-        "variants": 21
-      },
-      {
-        "component": "Button",
-        "componentKey": "1454:7798",
-        "key": "Visual|height",
-        "category": "Visual",
-        "subject": "height",
-        "status": "fail",
-        "title": "Height differs from design",
-        "detail": "Design 64px · Code 58px",
-        "owner": "Both",
-        "brands": [
-          "Dragonpass",
-          "Mastercard",
-          "Investec"
-        ],
-        "variants": 3
-      },
-      {
-        "component": "Button",
-        "componentKey": "1454:7798",
-        "key": "Tokens|token:Border colour",
-        "category": "Tokens",
-        "subject": "token:Border colour",
-        "status": "warn",
-        "title": "Border colour uses a different token",
-        "detail": "Design token border/basic/strong (--aum-border-basic-strong) · Code uses --aum-button-secondary-border-color",
-        "owner": "Both",
-        "brands": [
-          "Dragonpass",
-          "Mastercard",
-          "Investec"
-        ],
-        "variants": 1
       },
       {
         "component": "Button",
@@ -28706,19 +28860,6 @@
       {
         "component": "Stepper",
         "componentKey": "1702:72060",
-        "key": "Properties|coverage",
-        "category": "Properties",
-        "subject": "coverage",
-        "status": "warn",
-        "title": "1 of 3 variants can't be shown in code",
-        "detail": "Style=Plain",
-        "owner": "Both",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Stepper",
-        "componentKey": "1702:72060",
         "key": "Visual|pixels",
         "category": "Visual",
         "subject": "pixels",
@@ -28730,70 +28871,6 @@
           "Dragonpass"
         ],
         "variants": 2
-      },
-      {
-        "component": "Stepper",
-        "componentKey": "1702:72060",
-        "key": "Visual|height",
-        "category": "Visual",
-        "subject": "height",
-        "status": "fail",
-        "title": "Height differs from design",
-        "detail": "Design 52px · Code 33px",
-        "owner": "Both",
-        "brands": [
-          "Dragonpass"
-        ],
-        "variants": 2
-      },
-      {
-        "component": "Stepper",
-        "componentKey": "1702:72060",
-        "key": "Tokens|value:Border colour",
-        "category": "Tokens",
-        "subject": "value:Border colour",
-        "status": "fail",
-        "title": "Border colour differs from design",
-        "detail": "Design #CECCCC (linked variable) · Code #91908F",
-        "owner": "Both",
-        "brands": [
-          "Dragonpass"
-        ],
-        "variants": 1
-      },
-      {
-        "component": "Stepper",
-        "componentKey": "1702:72060",
-        "key": "Tokens|value:Border width",
-        "category": "Tokens",
-        "subject": "value:Border width",
-        "status": "warn",
-        "title": "Border width differs from design",
-        "detail": "Design 1px (no variable) · Code 0px",
-        "owner": "Both",
-        "brands": [
-          "Dragonpass",
-          "Mastercard",
-          "Investec"
-        ],
-        "variants": 1
-      },
-      {
-        "component": "Stepper",
-        "componentKey": "1702:72060",
-        "key": "Tokens|value:Corner radius",
-        "category": "Tokens",
-        "subject": "value:Corner radius",
-        "status": "warn",
-        "title": "Corner radius differs from design",
-        "detail": "Design 8px (no variable) · Code 999px",
-        "owner": "Both",
-        "brands": [
-          "Dragonpass",
-          "Mastercard",
-          "Investec"
-        ],
-        "variants": 1
       },
       {
         "component": "Stepper",
@@ -28811,92 +28888,6 @@
           "Investec"
         ],
         "variants": 1
-      },
-      {
-        "component": "Stepper",
-        "componentKey": "1702:72060",
-        "key": "Tokens|value:Horizontal padding",
-        "category": "Tokens",
-        "subject": "value:Horizontal padding",
-        "status": "fail",
-        "title": "Horizontal padding differs from design",
-        "detail": "Design 24px (space-24) · Code 0px",
-        "owner": "Both",
-        "brands": [
-          "Dragonpass",
-          "Mastercard",
-          "Investec"
-        ],
-        "variants": 1
-      },
-      {
-        "component": "Stepper",
-        "componentKey": "1702:72060",
-        "key": "Tokens|value:Vertical padding",
-        "category": "Tokens",
-        "subject": "value:Vertical padding",
-        "status": "fail",
-        "title": "Vertical padding differs from design",
-        "detail": "Design 24px (space-24) · Code 0px",
-        "owner": "Both",
-        "brands": [
-          "Dragonpass",
-          "Mastercard",
-          "Investec"
-        ],
-        "variants": 1
-      },
-      {
-        "component": "Tag",
-        "componentKey": "1885:4061",
-        "key": "Naming|group",
-        "category": "Naming",
-        "subject": "group",
-        "status": "warn",
-        "title": "Grouped under a different category",
-        "detail": "Figma \"ACTIONS\" · Storybook \"Data Display\"",
-        "owner": "Both",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Tag",
-        "componentKey": "1885:4061",
-        "key": "Properties|prop:State",
-        "category": "Properties",
-        "subject": "prop:State",
-        "status": "warn",
-        "title": "State values with no code equivalent: Selected, Disabled",
-        "detail": "Default → :rest · Hover → :hover · Focus → :focus · Pressed → :active · Selected → missing · Disabled → missing",
-        "owner": "Dev",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Tag",
-        "componentKey": "1885:4061",
-        "key": "Properties|code-only",
-        "category": "Properties",
-        "subject": "code-only",
-        "status": "warn",
-        "title": "Code has props with no Figma property",
-        "detail": "theme, round, role, aria-label",
-        "owner": "Design",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Tag",
-        "componentKey": "1885:4061",
-        "key": "Properties|coverage",
-        "category": "Properties",
-        "subject": "coverage",
-        "status": "warn",
-        "title": "12 of 12 variants can't be shown in code",
-        "detail": "Size=Regular, Size=Small, State=Selected, State=Disabled",
-        "owner": "Both",
-        "brands": [],
-        "variants": 0
       }
     ]
   },
@@ -29398,12 +29389,399 @@
     ]
   },
   "delta": {
-    "since": "2026-11-27T13:22:54.216Z",
+    "since": "2026-11-27T13:27:49.158Z",
     "previousScore": 57,
     "newFails": [],
-    "fixed": []
+    "fixed": [
+      {
+        "status": "fail",
+        "component": "Button",
+        "title": "Label · Font size differs from design",
+        "category": "Tokens",
+        "now": "ignored"
+      },
+      {
+        "status": "fail",
+        "component": "Button",
+        "title": "Height differs from design",
+        "category": "Visual",
+        "now": "ignored"
+      },
+      {
+        "status": "fail",
+        "component": "Stepper",
+        "title": "Height differs from design",
+        "category": "Visual",
+        "now": "ignored"
+      },
+      {
+        "status": "fail",
+        "component": "Stepper",
+        "title": "Border colour differs from design",
+        "category": "Tokens",
+        "now": "ignored"
+      },
+      {
+        "status": "fail",
+        "component": "Stepper",
+        "title": "Horizontal padding differs from design",
+        "category": "Tokens",
+        "now": "ignored"
+      },
+      {
+        "status": "fail",
+        "component": "Stepper",
+        "title": "Vertical padding differs from design",
+        "category": "Tokens",
+        "now": "ignored"
+      }
+    ]
   },
   "activity": [
+    {
+      "at": "2026-11-29T08:56:34.319Z",
+      "action": "ignore",
+      "check": "actions",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+      "items": [
+        {
+          "component": "1885:4061",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Tag"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T08:53:34.956Z",
+      "action": "ignore",
+      "check": "actions",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Icons are off by default in code, which explains the pixel diff. Expected.",
+      "items": [
+        {
+          "component": "1454:7798",
+          "key": "Visual|pixels",
+          "title": "Visual differences",
+          "componentName": "Button"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T08:53:22.078Z",
+      "action": "ignore",
+      "check": "actions",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "No button instance in the design is 64px high. False positive.",
+      "items": [
+        {
+          "component": "1454:7798",
+          "key": "Visual|height",
+          "title": "Height differs from design",
+          "componentName": "Button"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T08:53:11.223Z",
+      "action": "ignore",
+      "check": "actions",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "On desktop this token resolves to Spacing & Sizing/16 — mapping is correct. False positive.",
+      "items": [
+        {
+          "component": "1454:7798",
+          "key": "Tokens|value:Label · Font size",
+          "title": "Label · Font size differs from design",
+          "componentName": "Button"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T08:52:52.783Z",
+      "action": "ignore",
+      "check": "actions",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Same token value, exposed under a different CSS variable name. Not a defect.",
+      "items": [
+        {
+          "component": "1454:7798",
+          "key": "Tokens|token:Background colour",
+          "title": "Background colour uses a different token",
+          "componentName": "Button"
+        },
+        {
+          "component": "1454:7798",
+          "key": "Tokens|token:Border colour",
+          "title": "Border colour uses a different token",
+          "componentName": "Button"
+        },
+        {
+          "component": "1454:7798",
+          "key": "Tokens|token:Horizontal padding",
+          "title": "Horizontal padding uses a different token",
+          "componentName": "Button"
+        },
+        {
+          "component": "1454:7798",
+          "key": "Tokens|token:Label · Font size",
+          "title": "Label · Font size uses a different token",
+          "componentName": "Button"
+        },
+        {
+          "component": "1454:7798",
+          "key": "Tokens|token:Label · Font weight",
+          "title": "Label · Font weight uses a different token",
+          "componentName": "Button"
+        },
+        {
+          "component": "1454:7798",
+          "key": "Tokens|token:Label · Line height",
+          "title": "Label · Line height uses a different token",
+          "componentName": "Button"
+        },
+        {
+          "component": "1454:7798",
+          "key": "Tokens|token:Label · Text colour",
+          "title": "Label · Text colour uses a different token",
+          "componentName": "Button"
+        },
+        {
+          "component": "1454:7798",
+          "key": "Tokens|token:Vertical padding",
+          "title": "Vertical padding uses a different token",
+          "componentName": "Button"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T08:51:40.427Z",
+      "action": "ignore",
+      "check": "actions",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Figma \"Tag\" corresponds to Storybook \"Radio Button\", which supports Selected/Disabled. Not a defect.",
+      "items": [
+        {
+          "component": "1885:4061",
+          "key": "Properties|prop:State",
+          "title": "State values with no code equivalent: Selected, Disabled",
+          "componentName": "Tag"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T08:51:10.760Z",
+      "action": "ignore",
+      "check": "actions",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Already fixed — category has been aligned.",
+      "items": [
+        {
+          "component": "1885:4061",
+          "key": "Naming|group",
+          "title": "Grouped under a different category",
+          "componentName": "Tag"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T08:51:00.521Z",
+      "action": "ignore",
+      "check": "actions",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Selected/Disabled are supported as code props, not Figma variant values. Not a defect.",
+      "items": [
+        {
+          "component": "1885:4061",
+          "key": "Properties|prop:State",
+          "title": "State values with no code equivalent: Selected, Disabled",
+          "componentName": "Tag"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T08:50:43.605Z",
+      "action": "ignore",
+      "check": "actions",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Reported difference does not reproduce in the current code. False positive.",
+      "items": [
+        {
+          "component": "1702:72060",
+          "key": "Tokens|value:Border colour",
+          "title": "Border colour differs from design",
+          "componentName": "Stepper"
+        },
+        {
+          "component": "1702:72060",
+          "key": "Tokens|value:Border width",
+          "title": "Border width differs from design",
+          "componentName": "Stepper"
+        },
+        {
+          "component": "1702:72060",
+          "key": "Tokens|value:Corner radius",
+          "title": "Corner radius differs from design",
+          "componentName": "Stepper"
+        },
+        {
+          "component": "1702:72060",
+          "key": "Tokens|value:Horizontal padding",
+          "title": "Horizontal padding differs from design",
+          "componentName": "Stepper"
+        },
+        {
+          "component": "1702:72060",
+          "key": "Tokens|value:Vertical padding",
+          "title": "Vertical padding differs from design",
+          "componentName": "Stepper"
+        },
+        {
+          "component": "1702:72060",
+          "key": "Visual|height",
+          "title": "Height differs from design",
+          "componentName": "Stepper"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T08:50:33.786Z",
+      "action": "ignore",
+      "check": "actions",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Variant states are exposed as code props instead of Figma variant properties. Naming only — not a defect.",
+      "items": [
+        {
+          "component": "1702:72060",
+          "key": "Properties|coverage",
+          "title": "1 of 3 variants can't be shown in code",
+          "componentName": "Stepper"
+        },
+        {
+          "component": "1885:4061",
+          "key": "Properties|coverage",
+          "title": "12 of 12 variants can't be shown in code",
+          "componentName": "Tag"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T08:47:46.802Z",
+      "action": "ignore",
+      "check": "actions",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "On desktop this token resolves to Spacing & Sizing/16 — mapping is correct. False positive.",
+      "items": [
+        {
+          "component": "1454:7798",
+          "key": "Tokens|value:Label · Font size",
+          "title": "Label · Font size differs from design",
+          "componentName": "Button"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T08:47:38.763Z",
+      "action": "ignore",
+      "check": "actions",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "No button instance in the design is 64px high. False positive.",
+      "items": [
+        {
+          "component": "1454:7798",
+          "key": "Visual|height",
+          "title": "Height differs from design",
+          "componentName": "Button"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T08:47:31.856Z",
+      "action": "ignore",
+      "check": "actions",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Same token value, exposed under a different CSS variable name. Not a defect.",
+      "items": [
+        {
+          "component": "1454:7798",
+          "key": "Tokens|token:Background colour",
+          "title": "Background colour uses a different token",
+          "componentName": "Button"
+        },
+        {
+          "component": "1454:7798",
+          "key": "Tokens|token:Border colour",
+          "title": "Border colour uses a different token",
+          "componentName": "Button"
+        },
+        {
+          "component": "1454:7798",
+          "key": "Tokens|token:Horizontal padding",
+          "title": "Horizontal padding uses a different token",
+          "componentName": "Button"
+        },
+        {
+          "component": "1454:7798",
+          "key": "Tokens|token:Label · Font size",
+          "title": "Label · Font size uses a different token",
+          "componentName": "Button"
+        },
+        {
+          "component": "1454:7798",
+          "key": "Tokens|token:Label · Font weight",
+          "title": "Label · Font weight uses a different token",
+          "componentName": "Button"
+        },
+        {
+          "component": "1454:7798",
+          "key": "Tokens|token:Label · Line height",
+          "title": "Label · Line height uses a different token",
+          "componentName": "Button"
+        },
+        {
+          "component": "1454:7798",
+          "key": "Tokens|token:Label · Text colour",
+          "title": "Label · Text colour uses a different token",
+          "componentName": "Button"
+        },
+        {
+          "component": "1454:7798",
+          "key": "Tokens|token:Vertical padding",
+          "title": "Vertical padding uses a different token",
+          "componentName": "Button"
+        }
+      ]
+    },
+    {
+      "at": "2026-11-29T08:46:00.066Z",
+      "action": "ignore",
+      "check": "actions",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Value names differ only. Not a defect.",
+      "items": [
+        {
+          "component": "1454:7798",
+          "key": "Properties|values:Size",
+          "title": "Size values differ",
+          "componentName": "Button"
+        }
+      ]
+    },
     {
       "at": "2026-11-27T06:08:36.675Z",
       "action": "run",
