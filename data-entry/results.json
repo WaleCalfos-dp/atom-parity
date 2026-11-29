@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-11-29T08:59:47.586Z",
-    "durationMs": 248802,
+    "generatedAt": "2026-11-29T08:59:53.873Z",
+    "durationMs": 193000,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -30,7 +30,7 @@
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
         "lastModified": "2026-11-27T10:59:24Z"
       },
-      "exportedAt": "2026-11-29T08:58:42.778Z",
+      "exportedAt": "2026-11-29T08:58:51.777Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -9914,7 +9914,7 @@
       "key": "263:5381",
       "name": "Select",
       "status": "Broken",
-      "score": 63,
+      "score": 71,
       "match": "alias",
       "figma": {
         "id": "263:5381",
@@ -10484,7 +10484,7 @@
           "category": "Properties",
           "subject": "prop:Show Helper Text",
           "label": "Property \"Show Helper Text\"",
-          "status": "fail",
+          "status": "ignored",
           "title": "Figma property \"Show Helper Text\" has no equivalent in code",
           "owner": "Dev",
           "detail": "boolean property",
@@ -10508,7 +10508,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Not required on the code side. Not a defect.",
+            "at": "2026-11-29T08:56:20.481Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "fail"
         },
         {
           "key": "Properties|prop:Label",
@@ -15481,7 +15488,7 @@
     }
   ],
   "summary": {
-    "score": 52,
+    "score": 53,
     "headline": "0 of 8 Figma components match Storybook. 4 have drifted, 2 are broken and 2 aren't built yet.",
     "components": {
       "total": 9,
@@ -15497,7 +15504,7 @@
     "checks": {
       "pass": 43,
       "warn": 7,
-      "fail": 18
+      "fail": 17
     },
     "byCategory": {
       "Naming": {
@@ -15508,7 +15515,7 @@
       "Properties": {
         "pass": 4,
         "warn": 2,
-        "fail": 11
+        "fail": 10
       },
       "Tokens": {
         "pass": 1,
@@ -15548,7 +15555,7 @@
       },
       "Dev": {
         "warn": 0,
-        "fail": 13
+        "fail": 12
       },
       "Both": {
         "warn": 4,
@@ -15557,13 +15564,36 @@
     },
     "themes": [
       {
+        "category": "Naming",
+        "title": "Not built in Storybook",
+        "status": "fail",
+        "owner": "Dev",
+        "components": [
+          "Check Indicator",
+          "Password Criteria"
+        ],
+        "items": [
+          {
+            "component": "13003:7342",
+            "key": "Naming|name",
+            "title": "Not found in Storybook",
+            "componentName": "Check Indicator"
+          },
+          {
+            "component": "443:14487",
+            "key": "Naming|name",
+            "title": "Not found in Storybook",
+            "componentName": "Password Criteria"
+          }
+        ]
+      },
+      {
         "category": "Properties",
         "title": "Figma property missing in code",
         "status": "fail",
         "owner": "Dev",
         "components": [
           "Date Picker",
-          "Select",
           "Time Picker"
         ],
         "items": [
@@ -15598,12 +15628,6 @@
             "componentName": "Date Picker"
           },
           {
-            "component": "263:5381",
-            "key": "Properties|prop:Show Helper Text",
-            "title": "Figma property \"Show Helper Text\" has no equivalent in code",
-            "componentName": "Select"
-          },
-          {
             "component": "15113:67057",
             "key": "Properties|prop:Show Buttons",
             "title": "Figma property \"Show Buttons\" has no equivalent in code",
@@ -15632,30 +15656,6 @@
             "key": "Properties|prop:Type",
             "title": "Figma property \"Type\" has no equivalent in code",
             "componentName": "Time Picker"
-          }
-        ]
-      },
-      {
-        "category": "Naming",
-        "title": "Not built in Storybook",
-        "status": "fail",
-        "owner": "Dev",
-        "components": [
-          "Check Indicator",
-          "Password Criteria"
-        ],
-        "items": [
-          {
-            "component": "13003:7342",
-            "key": "Naming|name",
-            "title": "Not found in Storybook",
-            "componentName": "Check Indicator"
-          },
-          {
-            "component": "443:14487",
-            "key": "Naming|name",
-            "title": "Not found in Storybook",
-            "componentName": "Password Criteria"
           }
         ]
       },
@@ -16008,6 +16008,19 @@
         "owner": "Dev",
         "reason": "Figma-only property, not applied in any design. Not a defect.",
         "at": "2026-11-25T14:46:32.529Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Select",
+        "componentKey": "263:5381",
+        "key": "Properties|prop:Show Helper Text",
+        "category": "Properties",
+        "title": "Figma property \"Show Helper Text\" has no equivalent in code",
+        "was": "fail",
+        "owner": "Dev",
+        "reason": "Not required on the code side. Not a defect.",
+        "at": "2026-11-29T08:56:20.481Z",
         "by": "frontenddev.ai",
         "github": null
       },
@@ -16425,19 +16438,6 @@
         "title": "No description in Figma",
         "detail": null,
         "owner": "Design",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Select",
-        "componentKey": "263:5381",
-        "key": "Properties|prop:Show Helper Text",
-        "category": "Properties",
-        "subject": "prop:Show Helper Text",
-        "status": "fail",
-        "title": "Figma property \"Show Helper Text\" has no equivalent in code",
-        "detail": "boolean property",
-        "owner": "Dev",
         "brands": [],
         "variants": 0
       },
@@ -17192,6 +17192,13 @@
       {
         "status": "fail",
         "component": "Select",
+        "title": "Figma property \"Show Helper Text\" has no equivalent in code",
+        "category": "Properties",
+        "now": "ignored"
+      },
+      {
+        "status": "fail",
+        "component": "Select",
         "title": "Figma property \"Label Position\" has no equivalent in code",
         "category": "Properties",
         "now": "ignored"
@@ -17199,6 +17206,22 @@
     ]
   },
   "activity": [
+    {
+      "at": "2026-11-29T08:56:20.481Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Not required on the code side. Not a defect.",
+      "items": [
+        {
+          "component": "263:5381",
+          "key": "Properties|prop:Show Helper Text",
+          "title": "Figma property \"Show Helper Text\" has no equivalent in code",
+          "componentName": "Select"
+        }
+      ]
+    },
     {
       "at": "2026-11-29T08:55:13.139Z",
       "action": "ignore",
