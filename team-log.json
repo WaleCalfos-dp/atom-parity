@@ -3933,6 +3933,22 @@
           "componentName": "Switch"
         }
       ]
+    },
+    {
+      "at": "2026-11-29T08:50:13.829Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Only the Inside label position is implemented (current default); Outside is not required.",
+      "items": [
+        {
+          "component": "263:5381",
+          "key": "Properties|prop:Label Position",
+          "title": "Figma property \"Label Position\" has no equivalent in code",
+          "componentName": "Select"
+        }
+      ]
     }
   ]
 }
