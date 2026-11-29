@@ -1,6 +1,23 @@
 {
-  "generatedAt": "2026-11-29T08:49:57.675Z",
+  "generatedAt": "2026-11-29T08:50:00.799Z",
   "log": [
+    {
+      "at": "2026-11-29T08:48:14.631Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "These values are not used on the design side; no code equivalent needed.",
+      "items": [
+        {
+          "component": "2991:63143",
+          "key": "Properties|prop:Position",
+          "title": "Figma property \"Position\" has no equivalent in code",
+          "componentName": "Data Row"
+        }
+      ],
+      "checkName": "Data display"
+    },
     {
       "at": "2026-11-29T08:48:09.393Z",
       "action": "ignore",
