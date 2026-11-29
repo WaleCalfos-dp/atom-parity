@@ -3794,6 +3794,17 @@
       "by": "frontenddev.ai",
       "github": null,
       "at": "2026-11-29T11:26:39.767Z"
+    },
+    {
+      "check": "data-display",
+      "component": "15169:82432",
+      "key": "Naming|name",
+      "title": "Not found in Storybook",
+      "componentName": "Text Card",
+      "reason": "Same component, different naming: Figma \"Text Card\" vs Storybook \"Card\". Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T11:26:45.482Z"
     }
   ]
 }
