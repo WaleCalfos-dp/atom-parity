@@ -1,6 +1,70 @@
 {
-  "generatedAt": "2026-11-29T08:49:45.447Z",
+  "generatedAt": "2026-11-29T08:49:41.598Z",
   "log": [
+    {
+      "at": "2026-11-29T08:47:54.145Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+      "items": [
+        {
+          "component": "360:57017",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Checkbox"
+        },
+        {
+          "component": "1617:15924",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Date Picker"
+        },
+        {
+          "component": "13003:7343",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Radio Button"
+        },
+        {
+          "component": "263:5381",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Select"
+        },
+        {
+          "component": "299:228",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Switch"
+        },
+        {
+          "component": "15113:67057",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Time Picker"
+        }
+      ],
+      "checkName": "Data entry"
+    },
+    {
+      "at": "2026-11-29T08:47:46.802Z",
+      "action": "ignore",
+      "check": "actions",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "On desktop this token resolves to Spacing & Sizing/16 — mapping is correct. False positive.",
+      "items": [
+        {
+          "component": "1454:7798",
+          "key": "Tokens|value:Label · Font size",
+          "title": "Label · Font size differs from design",
+          "componentName": "Button"
+        }
+      ],
+      "checkName": "Actions"
+    },
     {
       "at": "2026-11-29T08:47:38.763Z",
       "action": "ignore",
