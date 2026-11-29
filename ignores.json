@@ -2861,28 +2861,6 @@
       "at": "2026-11-29T08:46:11.155Z"
     },
     {
-      "check": "data-entry",
-      "component": "1617:15924",
-      "key": "Properties|prop:Type",
-      "title": "Figma property \"Type\" has no equivalent in code",
-      "componentName": "Date Picker",
-      "reason": "Naming only: the Figma property is exposed under a different name in code. Not a defect.",
-      "by": "frontenddev.ai",
-      "github": null,
-      "at": "2026-11-29T08:48:32.734Z"
-    },
-    {
-      "check": "data-entry",
-      "component": "263:5381",
-      "key": "Properties|prop:Label",
-      "title": "Figma property \"Label\" has no equivalent in code",
-      "componentName": "Select",
-      "reason": "Naming only: the Figma property is exposed under a different name in code. Not a defect.",
-      "by": "frontenddev.ai",
-      "github": null,
-      "at": "2026-11-29T08:48:32.734Z"
-    },
-    {
       "check": "layout",
       "component": "3058:1805",
       "key": "Properties|code-only",
@@ -3739,6 +3717,28 @@
       "by": "frontenddev.ai",
       "github": null,
       "at": "2026-11-29T08:54:52.852Z"
+    },
+    {
+      "check": "data-entry",
+      "component": "1617:15924",
+      "key": "Properties|prop:Type",
+      "title": "Figma property \"Type\" has no equivalent in code",
+      "componentName": "Date Picker",
+      "reason": "Naming only: the Figma property is exposed under a different name in code. Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T08:55:13.139Z"
+    },
+    {
+      "check": "data-entry",
+      "component": "263:5381",
+      "key": "Properties|prop:Label",
+      "title": "Figma property \"Label\" has no equivalent in code",
+      "componentName": "Select",
+      "reason": "Naming only: the Figma property is exposed under a different name in code. Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T08:55:13.139Z"
     }
   ]
 }
