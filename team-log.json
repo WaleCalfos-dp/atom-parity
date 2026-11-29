@@ -4097,6 +4097,22 @@
           "componentName": "Transport / Promotion Panel"
         }
       ]
+    },
+    {
+      "at": "2026-11-29T08:51:40.427Z",
+      "action": "ignore",
+      "check": "actions",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Figma \"Tag\" corresponds to Storybook \"Radio Button\", which supports Selected/Disabled. Not a defect.",
+      "items": [
+        {
+          "component": "1885:4061",
+          "key": "Properties|prop:State",
+          "title": "State values with no code equivalent: Selected, Disabled",
+          "componentName": "Tag"
+        }
+      ]
     }
   ]
 }
