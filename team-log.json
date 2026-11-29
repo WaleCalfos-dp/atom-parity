@@ -3521,6 +3521,22 @@
           "componentName": "Button"
         }
       ]
+    },
+    {
+      "at": "2026-11-29T08:47:46.802Z",
+      "action": "ignore",
+      "check": "actions",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "On desktop this token resolves to Spacing & Sizing/16 — mapping is correct. False positive.",
+      "items": [
+        {
+          "component": "1454:7798",
+          "key": "Tokens|value:Label · Font size",
+          "title": "Label · Font size differs from design",
+          "componentName": "Button"
+        }
+      ]
     }
   ]
 }
