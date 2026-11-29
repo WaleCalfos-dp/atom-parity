@@ -3905,6 +3905,34 @@
           "componentName": "Steps"
         }
       ]
+    },
+    {
+      "at": "2026-11-29T08:50:06.790Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Variant states are exposed as code props instead of Figma variant properties. Naming only — not a defect.",
+      "items": [
+        {
+          "component": "13003:7343",
+          "key": "Properties|coverage",
+          "title": "10 of 10 variants can't be shown in code",
+          "componentName": "Radio Button"
+        },
+        {
+          "component": "263:5381",
+          "key": "Properties|coverage",
+          "title": "24 of 24 variants can't be shown in code",
+          "componentName": "Select"
+        },
+        {
+          "component": "299:228",
+          "key": "Properties|coverage",
+          "title": "10 of 10 variants can't be shown in code",
+          "componentName": "Switch"
+        }
+      ]
     }
   ]
 }
