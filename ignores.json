@@ -3793,7 +3793,7 @@
       "reason": "Same component, different naming: Figma \"Image Card\" vs Storybook \"Card\". Not a defect.",
       "by": "frontenddev.ai",
       "github": null,
-      "at": "2026-11-29T11:26:27.304Z"
+      "at": "2026-11-29T11:26:39.767Z"
     }
   ]
 }
