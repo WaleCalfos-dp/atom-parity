@@ -3684,6 +3684,17 @@
       "by": "frontenddev.ai",
       "github": null,
       "at": "2026-11-29T08:52:26.201Z"
+    },
+    {
+      "check": "system-and-typography",
+      "component": "1580:2636",
+      "key": "Properties|prop:weight",
+      "title": "Figma property \"weight\" has no equivalent in code",
+      "componentName": "Body",
+      "reason": "Naming only: the Figma property is exposed under a different name in code. Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T08:52:33.449Z"
     }
   ]
 }
