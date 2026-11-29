@@ -3827,6 +3827,17 @@
       "by": "frontenddev.ai",
       "github": null,
       "at": "2026-11-29T11:26:55.279Z"
+    },
+    {
+      "check": "data-entry",
+      "component": "13003:7343",
+      "key": "Naming|group",
+      "title": "Grouped under a different category",
+      "componentName": "Radio Button",
+      "reason": "Same component, different naming: Figma \"Tag\" vs Storybook \"Radio Button\". Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T11:27:03.983Z"
     }
   ]
 }

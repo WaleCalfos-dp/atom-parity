@@ -4785,6 +4785,22 @@
           "componentName": "Web Payment"
         }
       ]
+    },
+    {
+      "at": "2026-11-29T11:27:03.983Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Same component, different naming: Figma \"Tag\" vs Storybook \"Radio Button\". Not a defect.",
+      "items": [
+        {
+          "component": "13003:7343",
+          "key": "Naming|group",
+          "title": "Grouped under a different category",
+          "componentName": "Radio Button"
+        }
+      ]
     }
   ]
 }
