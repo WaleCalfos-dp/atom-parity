@@ -4539,6 +4539,22 @@
           "componentName": "Select"
         }
       ]
+    },
+    {
+      "at": "2026-11-29T08:55:23.714Z",
+      "action": "ignore",
+      "check": "system-feedback",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Reproducible on the code side via props or slots. Not a defect.",
+      "items": [
+        {
+          "component": "3581:33620",
+          "key": "Properties|coverage",
+          "title": "10 of 10 variants can't be shown in code",
+          "componentName": "Dialog"
+        }
+      ]
     }
   ]
 }
