@@ -3403,6 +3403,22 @@
           "componentName": "Bottom Navigation"
         }
       ]
+    },
+    {
+      "at": "2026-11-29T08:46:00.066Z",
+      "action": "ignore",
+      "check": "actions",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Value names differ only. Not a defect.",
+      "items": [
+        {
+          "component": "1454:7798",
+          "key": "Properties|values:Size",
+          "title": "Size values differ",
+          "componentName": "Button"
+        }
+      ]
     }
   ]
 }
