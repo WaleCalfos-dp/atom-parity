@@ -4617,6 +4617,22 @@
           "componentName": "Product Images"
         }
       ]
+    },
+    {
+      "at": "2026-11-29T08:56:20.481Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Not required on the code side. Not a defect.",
+      "items": [
+        {
+          "component": "263:5381",
+          "key": "Properties|prop:Show Helper Text",
+          "title": "Figma property \"Show Helper Text\" has no equivalent in code",
+          "componentName": "Select"
+        }
+      ]
     }
   ]
 }
