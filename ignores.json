@@ -3816,6 +3816,17 @@
       "by": "frontenddev.ai",
       "github": null,
       "at": "2026-11-29T11:26:50.238Z"
+    },
+    {
+      "check": "patterns",
+      "component": "7811:32360",
+      "key": "Naming|name",
+      "title": "Not found in Storybook",
+      "componentName": "Web Payment",
+      "reason": "Same component, different naming: Figma \"Web Payment\" vs Storybook \"PayCard\". Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T11:26:55.279Z"
     }
   ]
 }
