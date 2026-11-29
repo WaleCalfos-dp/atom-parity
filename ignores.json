@@ -3310,6 +3310,17 @@
       "by": "frontenddev.ai",
       "github": null,
       "at": "2026-11-29T08:49:12.811Z"
+    },
+    {
+      "check": "images",
+      "component": "8469:708",
+      "key": "Properties|coverage",
+      "title": "3 of 3 variants can't be shown in code",
+      "componentName": "Lightbox Image Viewer",
+      "reason": "Breakpoints are detected automatically in code; per-breakpoint variants are obsolete.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T08:49:38.423Z"
     }
   ]
 }
