@@ -4135,6 +4135,34 @@
           "componentName": "List"
         }
       ]
+    },
+    {
+      "at": "2026-11-29T08:51:56.827Z",
+      "action": "ignore",
+      "check": "system-feedback",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Variant states are exposed as code props instead of Figma variant properties. Naming only — not a defect.",
+      "items": [
+        {
+          "component": "1151:40938",
+          "key": "Properties|coverage",
+          "title": "10 of 10 variants can't be shown in code",
+          "componentName": "Alert"
+        },
+        {
+          "component": "7839:97889",
+          "key": "Properties|coverage",
+          "title": "10 of 10 variants can't be shown in code",
+          "componentName": "Toast"
+        },
+        {
+          "component": "8560:2779",
+          "key": "Properties|coverage",
+          "title": "8 of 8 variants can't be shown in code",
+          "componentName": "Tooltip"
+        }
+      ]
     }
   ]
 }
