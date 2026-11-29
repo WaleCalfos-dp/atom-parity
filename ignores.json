@@ -3112,6 +3112,17 @@
       "by": "frontenddev.ai",
       "github": null,
       "at": "2026-11-29T08:48:14.631Z"
+    },
+    {
+      "check": "data-display",
+      "component": "2991:63143",
+      "key": "Properties|values:Type",
+      "title": "Type values missing in code",
+      "componentName": "Data Row",
+      "reason": "The existing `vertical` prop already covers these layout variants. Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T08:48:23.692Z"
     }
   ]
 }
