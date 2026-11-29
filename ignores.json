@@ -3772,6 +3772,17 @@
       "by": "frontenddev.ai",
       "github": null,
       "at": "2026-11-29T08:56:20.481Z"
+    },
+    {
+      "check": "actions",
+      "component": "1885:4061",
+      "key": "Properties|code-only",
+      "title": "Code has props with no Figma property",
+      "componentName": "Tag",
+      "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-11-29T08:56:34.319Z"
     }
   ]
 }

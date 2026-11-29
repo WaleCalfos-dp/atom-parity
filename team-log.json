@@ -4633,6 +4633,22 @@
           "componentName": "Select"
         }
       ]
+    },
+    {
+      "at": "2026-11-29T08:56:34.319Z",
+      "action": "ignore",
+      "check": "actions",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
+      "items": [
+        {
+          "component": "1885:4061",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Tag"
+        }
+      ]
     }
   ]
 }
