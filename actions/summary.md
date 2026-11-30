@@ -1,18 +1,10 @@
-## Atom parity: 72% match (+15 since last run)
+## Atom parity: 72% match (+0 since last run)
 
 1 of 4 Figma components match Storybook. 1 has drifted, 1 is broken and 1 isn't built yet.
 
 | Aligned | Drifted | Broken | Not built | Not in Figma |
 |---|---|---|---|---|
 | 1 | 1 | 1 | 1 | 0 |
-
-### 6 fixed
-- Button: Label · Font size differs from design
-- Button: Height differs from design
-- Stepper: Height differs from design
-- Stepper: Border colour differs from design
-- Stepper: Horizontal padding differs from design
-- Stepper: Vertical padding differs from design
 
 ### Biggest themes
 - 🔴 Background colour differs from design: 1 component (Both)

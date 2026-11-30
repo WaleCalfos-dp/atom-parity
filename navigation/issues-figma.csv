@@ -5,14 +5,14 @@ Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=3156-2880
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/navigation-navheader--usage
 Report: https://walecalfos-dp.github.io/atom-parity/navigation/#c-3156%3A2880
 
-Found by atom-parity on 2026-11-29","Task","Medium","atom-parity parity-properties fix-in-figma","Atom Design System"
+Found by atom-parity on 2026-11-30","Task","Medium","atom-parity parity-properties fix-in-figma","Atom Design System"
 "[Atom parity] App Header: 15 of 15 variants can't be shown in code","Type=Image Small, Type=Image Large, Type=Default, Type=Journey Wizard, Type=Default Transparent, Type=Link, Type=Tabs, Type=Brand Logo Centred, Type=Brand Logo Left, Type=Co-brand Centred, Type=Co-brand Left, Type=Search
 
 Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=3156-2880
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/navigation-navheader--usage
 Report: https://walecalfos-dp.github.io/atom-parity/navigation/#c-3156%3A2880
 
-Found by atom-parity on 2026-11-29","Task","Medium","atom-parity parity-properties fix-in-both","Atom Design System"
+Found by atom-parity on 2026-11-30","Task","Medium","atom-parity parity-properties fix-in-both","Atom Design System"
 "[Atom parity] App Header: Text contrast is too low in Figma","3.19:1, needs 4.5:1 · #91908F on #FFFFFF
 
 Brands: Dragonpass
@@ -22,7 +22,7 @@ Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=3156-2880
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/navigation-navheader--usage
 Report: https://walecalfos-dp.github.io/atom-parity/navigation/#c-3156%3A2880
 
-Found by atom-parity on 2026-11-29","Task","High","atom-parity parity-accessibility fix-in-figma","Atom Design System"
+Found by atom-parity on 2026-11-30","Task","High","atom-parity parity-accessibility fix-in-figma","Atom Design System"
 "[Atom parity] App Header: Field edge is hard to see in Figma","input-top: border 1.6:1, needs 3:1 · #CECCCC on #FFFFFF
 
 Brands: Dragonpass
@@ -32,16 +32,16 @@ Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=3156-2880
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/navigation-navheader--usage
 Report: https://walecalfos-dp.github.io/atom-parity/navigation/#c-3156%3A2880
 
-Found by atom-parity on 2026-11-29","Task","High","atom-parity parity-accessibility fix-in-figma","Atom Design System"
+Found by atom-parity on 2026-11-30","Task","High","atom-parity parity-accessibility fix-in-figma","Atom Design System"
 "[Atom parity] Footer: Grouped under a different category","Figma ""NAVIGATION"" · Storybook ""Layout""
 
 Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=15169-84760
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/layout-footer--usage
 Report: https://walecalfos-dp.github.io/atom-parity/navigation/#c-15169%3A84760
 
-Found by atom-parity on 2026-11-29","Task","Medium","atom-parity parity-naming fix-in-both","Atom Design System"
+Found by atom-parity on 2026-11-30","Task","Medium","atom-parity parity-naming fix-in-both","Atom Design System"
 "[Atom parity] Footer: No description in Figma","Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=15169-84760
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/layout-footer--usage
 Report: https://walecalfos-dp.github.io/atom-parity/navigation/#c-15169%3A84760
 
-Found by atom-parity on 2026-11-29","Task","Medium","atom-parity parity-documentation fix-in-figma","Atom Design System"
+Found by atom-parity on 2026-11-30","Task","Medium","atom-parity parity-documentation fix-in-figma","Atom Design System"

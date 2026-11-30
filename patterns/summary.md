@@ -6,7 +6,4 @@
 |---|---|---|---|---|
 | 0 | 0 | 0 | 0 | 0 |
 
-### 1 fixed
-- Web Payment : Not found in Storybook
-
 [Open the full report](https://walecalfos-dp.github.io/atom-parity/patterns/)

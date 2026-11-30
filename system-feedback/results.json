@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-11-29T09:12:31.106Z",
-    "durationMs": 146748,
+    "generatedAt": "2026-11-30T11:37:50.087Z",
+    "durationMs": 145562,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -30,7 +30,7 @@
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
         "lastModified": "2026-11-27T10:59:24Z"
       },
-      "exportedAt": "2026-11-29T09:11:34.045Z",
+      "exportedAt": "2026-11-30T11:36:56.547Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -10842,81 +10842,10 @@
     "issues": []
   },
   "delta": {
-    "since": "2026-11-27T13:30:30.929Z",
-    "previousScore": 52,
+    "since": "2026-11-29T09:12:31.106Z",
+    "previousScore": 77,
     "newFails": [],
-    "fixed": [
-      {
-        "status": "fail",
-        "component": "Alert",
-        "title": "Status values missing in code",
-        "category": "Properties",
-        "now": "ignored"
-      },
-      {
-        "status": "fail",
-        "component": "Dialog",
-        "title": "Figma property \"Show Close Icon\" has no equivalent in code",
-        "category": "Properties",
-        "now": "ignored"
-      },
-      {
-        "status": "fail",
-        "component": "Dialog",
-        "title": "Figma property \"Show Subtitle\" has no equivalent in code",
-        "category": "Properties",
-        "now": "ignored"
-      },
-      {
-        "status": "fail",
-        "component": "Dialog",
-        "title": "Figma property \"Type\" has no equivalent in code",
-        "category": "Properties",
-        "now": "ignored"
-      },
-      {
-        "status": "fail",
-        "component": "Dialog",
-        "title": "Figma property \"Status\" has no equivalent in code",
-        "category": "Properties",
-        "now": "ignored"
-      },
-      {
-        "status": "fail",
-        "component": "Loading Indicator",
-        "title": "Figma property \"Type\" has no equivalent in code",
-        "category": "Properties",
-        "now": "ignored"
-      },
-      {
-        "status": "fail",
-        "component": "Toast",
-        "title": "Status values missing in code",
-        "category": "Properties",
-        "now": "ignored"
-      },
-      {
-        "status": "fail",
-        "component": "Toast",
-        "title": "Figma property \"Lines of Text\" has no equivalent in code",
-        "category": "Properties",
-        "now": "ignored"
-      },
-      {
-        "status": "fail",
-        "component": "Tooltip",
-        "title": "Tip Direction values missing in code",
-        "category": "Properties",
-        "now": "ignored"
-      },
-      {
-        "status": "fail",
-        "component": "Tooltip",
-        "title": "Figma property \"Tip Centred\" has no equivalent in code",
-        "category": "Properties",
-        "now": "ignored"
-      }
-    ]
+    "fixed": []
   },
   "activity": [
     {

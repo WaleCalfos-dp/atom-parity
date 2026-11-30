@@ -1,4 +1,4 @@
-## Atom parity: 90% match (+7 since last run)
+## Atom parity: 90% match (+0 since last run)
 
 0 of 1 Figma components match Storybook. 1 has drifted.
 
