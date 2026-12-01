@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-11-30T11:35:24.476Z",
-    "durationMs": 155488,
+    "generatedAt": "2026-12-01T19:15:50.915Z",
+    "durationMs": 129479,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -22,15 +22,15 @@
         }
       ],
       "renderer": null,
-      "components": 89
+      "components": 90
     },
     "figma": {
       "file": {
         "name": "Component Library",
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
-        "lastModified": "2026-11-27T10:59:24Z"
+        "lastModified": "2026-12-01T17:08:56Z"
       },
-      "exportedAt": "2026-11-30T11:34:10.123Z",
+      "exportedAt": "2026-12-01T19:15:02.368Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -2836,7 +2836,7 @@
               "status": "warn",
               "brand": "Mastercard",
               "variant": "Type=Inverse, Size=Large, State=Default",
-              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/poppins-786cb506.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/cabin-d3c2eeca.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
               "figma": null,
               "code": null,
               "image": null,
@@ -2906,7 +2906,7 @@
               "status": "warn",
               "brand": "Investec",
               "variant": "Type=Tertiary, Size=Regular, State=Default",
-              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/poppins-786cb506.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/cabin-d3c2eeca.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
               "figma": null,
               "code": null,
               "image": null,
@@ -25504,7 +25504,7 @@
               "extra": null
             },
             {
-              "status": "warn",
+              "status": "pass",
               "brand": "Dragonpass",
               "variant": "Style=Card",
               "detail": "5.0% of pixels differ",
@@ -25519,8 +25519,8 @@
             }
           ],
           "counts": {
-            "pass": 0,
-            "warn": 2,
+            "pass": 1,
+            "warn": 1,
             "fail": 0,
             "info": 0
           },
@@ -25528,8 +25528,7 @@
             "Dragonpass"
           ],
           "variants": [
-            "Style=Input",
-            "Style=Card"
+            "Style=Input"
           ]
         },
         {
@@ -26629,7 +26628,7 @@
           "figma": "assets/figma/1702720601461054755dragonpass.png",
           "code": "assets/code/1702720601461054755dragonpass.png",
           "diff": "assets/diff/1702720601461054755dragonpass.png",
-          "mismatch": 0.06382844129554656,
+          "mismatch": 0.06354377530364372,
           "sizeDelta": {
             "w": -120,
             "h": -19
@@ -26651,7 +26650,7 @@
           "figma": "assets/figma/17027206022169457dragonpass.png",
           "code": "assets/code/17027206022169457dragonpass.png",
           "diff": "assets/diff/17027206022169457dragonpass.png",
-          "mismatch": 0.05000892857142857,
+          "mismatch": 0.049928571428571426,
           "sizeDelta": {
             "w": -218,
             "h": -79
@@ -28870,7 +28869,7 @@
         "brands": [
           "Dragonpass"
         ],
-        "variants": 2
+        "variants": 1
       },
       {
         "component": "Stepper",
@@ -29389,7 +29388,7 @@
     ]
   },
   "delta": {
-    "since": "2026-11-29T09:00:16.136Z",
+    "since": "2026-11-30T11:35:24.476Z",
     "previousScore": 72,
     "newFails": [],
     "fixed": []

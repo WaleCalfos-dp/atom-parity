@@ -4,7 +4,7 @@
 Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=13003-7342
 Report: https://walecalfos-dp.github.io/atom-parity/data-entry/#c-13003%3A7342
 
-Found by atom-parity on 2026-11-30","Task","High","atom-parity parity-naming fix-in-code","Atom Design System"
+Found by atom-parity on 2026-12-01","Task","High","atom-parity parity-naming fix-in-code","Atom Design System"
 "[Atom parity] Checkbox: Looks different from design","26.1% of pixels differ
 
 Brands: Dragonpass
@@ -14,7 +14,7 @@ Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=360-57017
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-entry-checkbox--usage
 Report: https://walecalfos-dp.github.io/atom-parity/data-entry/#c-360%3A57017
 
-Found by atom-parity on 2026-11-30","Task","High","atom-parity parity-visual fix-in-both","Atom Design System"
+Found by atom-parity on 2026-12-01","Task","High","atom-parity parity-visual fix-in-both","Atom Design System"
 "[Atom parity] Checkbox: Height differs from design","Design 28px · Code 20px
 
 Brands: Dragonpass
@@ -24,7 +24,7 @@ Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=360-57017
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-entry-checkbox--usage
 Report: https://walecalfos-dp.github.io/atom-parity/data-entry/#c-360%3A57017
 
-Found by atom-parity on 2026-11-30","Task","High","atom-parity parity-visual fix-in-both","Atom Design System"
+Found by atom-parity on 2026-12-01","Task","High","atom-parity parity-visual fix-in-both","Atom Design System"
 "[Atom parity] Checkbox: Width differs from design","Design 28px · Code 20px
 
 Brands: Dragonpass
@@ -34,94 +34,94 @@ Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=360-57017
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-entry-checkbox--usage
 Report: https://walecalfos-dp.github.io/atom-parity/data-entry/#c-360%3A57017
 
-Found by atom-parity on 2026-11-30","Task","Medium","atom-parity parity-visual fix-in-both","Atom Design System"
+Found by atom-parity on 2026-12-01","Task","Medium","atom-parity parity-visual fix-in-both","Atom Design System"
 "[Atom parity] Date Picker: Figma property ""Show Buttons"" has no equivalent in code","boolean property
 
 Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=1617-15924
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-entry-calendarpicker--usage
 Report: https://walecalfos-dp.github.io/atom-parity/data-entry/#c-1617%3A15924
 
-Found by atom-parity on 2026-11-30","Task","High","atom-parity parity-properties fix-in-code","Atom Design System"
+Found by atom-parity on 2026-12-01","Task","High","atom-parity parity-properties fix-in-code","Atom Design System"
 "[Atom parity] Date Picker: Figma property ""Show Month and Year"" has no equivalent in code","boolean property
 
 Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=1617-15924
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-entry-calendarpicker--usage
 Report: https://walecalfos-dp.github.io/atom-parity/data-entry/#c-1617%3A15924
 
-Found by atom-parity on 2026-11-30","Task","High","atom-parity parity-properties fix-in-code","Atom Design System"
+Found by atom-parity on 2026-12-01","Task","High","atom-parity parity-properties fix-in-code","Atom Design System"
 "[Atom parity] Date Picker: Figma property ""Show Pagination"" has no equivalent in code","boolean property
 
 Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=1617-15924
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-entry-calendarpicker--usage
 Report: https://walecalfos-dp.github.io/atom-parity/data-entry/#c-1617%3A15924
 
-Found by atom-parity on 2026-11-30","Task","High","atom-parity parity-properties fix-in-code","Atom Design System"
+Found by atom-parity on 2026-12-01","Task","High","atom-parity parity-properties fix-in-code","Atom Design System"
 "[Atom parity] Date Picker: Figma property ""Month"" has no equivalent in code","Values: One, Multiple
 
 Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=1617-15924
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-entry-calendarpicker--usage
 Report: https://walecalfos-dp.github.io/atom-parity/data-entry/#c-1617%3A15924
 
-Found by atom-parity on 2026-11-30","Task","High","atom-parity parity-properties fix-in-code","Atom Design System"
+Found by atom-parity on 2026-12-01","Task","High","atom-parity parity-properties fix-in-code","Atom Design System"
 "[Atom parity] Date Picker: Figma property ""Style"" has no equivalent in code","Values: Filled Background, No Background, No Stroke
 
 Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=1617-15924
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-entry-calendarpicker--usage
 Report: https://walecalfos-dp.github.io/atom-parity/data-entry/#c-1617%3A15924
 
-Found by atom-parity on 2026-11-30","Task","High","atom-parity parity-properties fix-in-code","Atom Design System"
+Found by atom-parity on 2026-12-01","Task","High","atom-parity parity-properties fix-in-code","Atom Design System"
 "[Atom parity] Date Picker: 24 of 24 variants can't be shown in code","Type=Default, Month=Multiple, Style=Filled Background, Type=Today Selected, Type=Day Selected, Type=Date Range, Type=Selecting Range, Month=One, Style=No Background, Style=No Stroke
 
 Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=1617-15924
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-entry-calendarpicker--usage
 Report: https://walecalfos-dp.github.io/atom-parity/data-entry/#c-1617%3A15924
 
-Found by atom-parity on 2026-11-30","Task","Medium","atom-parity parity-properties fix-in-both","Atom Design System"
+Found by atom-parity on 2026-12-01","Task","Medium","atom-parity parity-properties fix-in-both","Atom Design System"
 "[Atom parity] Password Criteria: Not found in Storybook","No similar component in Storybook
 
 Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=443-14487
 Report: https://walecalfos-dp.github.io/atom-parity/data-entry/#c-443%3A14487
 
-Found by atom-parity on 2026-11-30","Task","High","atom-parity parity-naming fix-in-code","Atom Design System"
+Found by atom-parity on 2026-12-01","Task","High","atom-parity parity-naming fix-in-code","Atom Design System"
 "[Atom parity] Time Picker: Figma property ""Show Buttons"" has no equivalent in code","boolean property
 
 Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=15113-67057
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-entry-timepicker--usage
 Report: https://walecalfos-dp.github.io/atom-parity/data-entry/#c-15113%3A67057
 
-Found by atom-parity on 2026-11-30","Task","High","atom-parity parity-properties fix-in-code","Atom Design System"
+Found by atom-parity on 2026-12-01","Task","High","atom-parity parity-properties fix-in-code","Atom Design System"
 "[Atom parity] Time Picker: Figma property ""Show Before Time"" has no equivalent in code","boolean property
 
 Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=15113-67057
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-entry-timepicker--usage
 Report: https://walecalfos-dp.github.io/atom-parity/data-entry/#c-15113%3A67057
 
-Found by atom-parity on 2026-11-30","Task","High","atom-parity parity-properties fix-in-code","Atom Design System"
+Found by atom-parity on 2026-12-01","Task","High","atom-parity parity-properties fix-in-code","Atom Design System"
 "[Atom parity] Time Picker: Figma property ""Show Current Time"" has no equivalent in code","boolean property
 
 Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=15113-67057
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-entry-timepicker--usage
 Report: https://walecalfos-dp.github.io/atom-parity/data-entry/#c-15113%3A67057
 
-Found by atom-parity on 2026-11-30","Task","High","atom-parity parity-properties fix-in-code","Atom Design System"
+Found by atom-parity on 2026-12-01","Task","High","atom-parity parity-properties fix-in-code","Atom Design System"
 "[Atom parity] Time Picker: Figma property ""Show After Time"" has no equivalent in code","boolean property
 
 Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=15113-67057
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-entry-timepicker--usage
 Report: https://walecalfos-dp.github.io/atom-parity/data-entry/#c-15113%3A67057
 
-Found by atom-parity on 2026-11-30","Task","High","atom-parity parity-properties fix-in-code","Atom Design System"
+Found by atom-parity on 2026-12-01","Task","High","atom-parity parity-properties fix-in-code","Atom Design System"
 "[Atom parity] Time Picker: Figma property ""Type"" has no equivalent in code","Values: Time Slots, Specific Time
 
 Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=15113-67057
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-entry-timepicker--usage
 Report: https://walecalfos-dp.github.io/atom-parity/data-entry/#c-15113%3A67057
 
-Found by atom-parity on 2026-11-30","Task","High","atom-parity parity-properties fix-in-code","Atom Design System"
+Found by atom-parity on 2026-12-01","Task","High","atom-parity parity-properties fix-in-code","Atom Design System"
 "[Atom parity] Time Picker: 2 of 2 variants can't be shown in code","Type=Specific Time, Type=Time Slots
 
 Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=15113-67057
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-entry-timepicker--usage
 Report: https://walecalfos-dp.github.io/atom-parity/data-entry/#c-15113%3A67057
 
-Found by atom-parity on 2026-11-30","Task","Medium","atom-parity parity-properties fix-in-both","Atom Design System"
+Found by atom-parity on 2026-12-01","Task","Medium","atom-parity parity-properties fix-in-both","Atom Design System"

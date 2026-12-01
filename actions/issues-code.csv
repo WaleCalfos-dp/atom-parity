@@ -8,7 +8,7 @@ Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=1454-7798
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/actions-button--usage
 Report: https://walecalfos-dp.github.io/atom-parity/actions/#c-1454%3A7798
 
-Found by atom-parity on 2026-11-30","Task","High","atom-parity parity-tokens fix-in-both","Atom Design System"
+Found by atom-parity on 2026-12-01","Task","High","atom-parity parity-tokens fix-in-both","Atom Design System"
 "[Atom parity] Button: Buttons must have discernible text","critical · 1 element · .adm-button · Fix any of the following: Element does not have inner text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute 
 
 Brands: Dragonpass, Mastercard, Investec
@@ -18,20 +18,20 @@ Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=1454-7798
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/actions-button--usage
 Report: https://walecalfos-dp.github.io/atom-parity/actions/#c-1454%3A7798
 
-Found by atom-parity on 2026-11-30","Task","High","atom-parity parity-accessibility fix-in-code","Atom Design System"
+Found by atom-parity on 2026-12-01","Task","High","atom-parity parity-accessibility fix-in-code","Atom Design System"
 "[Atom parity] CTA with Content: Not found in Storybook","No similar component in Storybook
 
 Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=14194-14015
 Report: https://walecalfos-dp.github.io/atom-parity/actions/#c-14194%3A14015
 
-Found by atom-parity on 2026-11-30","Task","High","atom-parity parity-naming fix-in-code","Atom Design System"
+Found by atom-parity on 2026-12-01","Task","High","atom-parity parity-naming fix-in-code","Atom Design System"
 "[Atom parity] Stepper: Visual differences","6.4% of pixels differ
 
 Brands: Dragonpass
-Variants: Style=Input; Style=Card
+Variants: Style=Input
 
 Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=1702-72060
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/actions-stepper--usage
 Report: https://walecalfos-dp.github.io/atom-parity/actions/#c-1702%3A72060
 
-Found by atom-parity on 2026-11-30","Task","Medium","atom-parity parity-visual fix-in-both","Atom Design System"
+Found by atom-parity on 2026-12-01","Task","Medium","atom-parity parity-visual fix-in-both","Atom Design System"

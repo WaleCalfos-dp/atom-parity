@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-11-30T11:57:59.667Z",
-    "durationMs": 165967,
+    "generatedAt": "2026-12-01T19:36:21.264Z",
+    "durationMs": 141737,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -22,15 +22,15 @@
         }
       ],
       "renderer": null,
-      "components": 89
+      "components": 90
     },
     "figma": {
       "file": {
         "name": "Component Library",
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
-        "lastModified": "2026-11-27T10:59:24Z"
+        "lastModified": "2026-12-01T19:34:03Z"
       },
-      "exportedAt": "2026-11-30T11:56:49.634Z",
+      "exportedAt": "2026-12-01T19:35:36.648Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -1488,73 +1488,10 @@
                 "fg": "#535252",
                 "bg": "#FFFFFF",
                 "fgToken": null,
-                "bgToken": "background/interactive/control",
+                "bgToken": null,
                 "size": 12,
                 "weight": 400,
                 "layer": "Remaining Label",
-                "assumed": false
-              }
-            },
-            {
-              "status": "pass",
-              "brand": "Mastercard",
-              "variant": "Status=Active - Full",
-              "detail": "17.93:1, needs 4.5:1 · #171717 on #FFFFFF",
-              "figma": null,
-              "code": null,
-              "image": null,
-              "extra": {
-                "ratio": 17.93,
-                "required": 4.5,
-                "fg": "#171717",
-                "bg": "#FFFFFF",
-                "fgToken": "foreground/basic/heading",
-                "bgToken": "background/interactive/control",
-                "size": 14,
-                "weight": 500,
-                "layer": "Remaining Value",
-                "assumed": false
-              }
-            },
-            {
-              "status": "pass",
-              "brand": "Investec",
-              "variant": "Status=Active - Full",
-              "detail": "11.54:1, needs 4.5:1 · #343946 on #FFFFFF",
-              "figma": null,
-              "code": null,
-              "image": null,
-              "extra": {
-                "ratio": 11.54,
-                "required": 4.5,
-                "fg": "#343946",
-                "bg": "#FFFFFF",
-                "fgToken": "foreground/basic/heading",
-                "bgToken": "background/interactive/control",
-                "size": 14,
-                "weight": 500,
-                "layer": "Remaining Value",
-                "assumed": false
-              }
-            },
-            {
-              "status": "pass",
-              "brand": "Assurant",
-              "variant": "Status=Active - Full",
-              "detail": "16.83:1, needs 4.5:1 · #01194D on #FFFFFF",
-              "figma": null,
-              "code": null,
-              "image": null,
-              "extra": {
-                "ratio": 16.83,
-                "required": 4.5,
-                "fg": "#01194D",
-                "bg": "#FFFFFF",
-                "fgToken": "foreground/basic/heading",
-                "bgToken": "background/interactive/control",
-                "size": 14,
-                "weight": 500,
-                "layer": "Remaining Value",
                 "assumed": false
               }
             },
@@ -1572,7 +1509,7 @@
                 "fg": "#C2082A",
                 "bg": "#FFFFFF",
                 "fgToken": null,
-                "bgToken": "background/interactive/control",
+                "bgToken": null,
                 "size": 14,
                 "weight": 500,
                 "layer": "Remaining Value",
@@ -1593,7 +1530,7 @@
                 "fg": "#C2082A",
                 "bg": "#FFFFFF",
                 "fgToken": null,
-                "bgToken": "background/interactive/control",
+                "bgToken": null,
                 "size": 14,
                 "weight": 500,
                 "layer": "Remaining Value",
@@ -1602,7 +1539,7 @@
             }
           ],
           "counts": {
-            "pass": 6,
+            "pass": 3,
             "warn": 0,
             "fail": 0,
             "info": 0
@@ -1757,69 +1694,6 @@
             },
             {
               "status": "pass",
-              "brand": "Mastercard",
-              "variant": "Breakpoint=Desktop, Activated=Yes",
-              "detail": "17.93:1, needs 4.5:1 · #171717 on #FFFFFF (no background in the component, measured on white)",
-              "figma": null,
-              "code": null,
-              "image": null,
-              "extra": {
-                "ratio": 17.93,
-                "required": 4.5,
-                "fg": "#171717",
-                "bg": "#FFFFFF",
-                "fgToken": "foreground/basic/heading",
-                "bgToken": null,
-                "size": 18,
-                "weight": 500,
-                "layer": "Activation Date",
-                "assumed": true
-              }
-            },
-            {
-              "status": "pass",
-              "brand": "Investec",
-              "variant": "Breakpoint=Desktop, Activated=Yes",
-              "detail": "11.54:1, needs 4.5:1 · #343946 on #FFFFFF (no background in the component, measured on white)",
-              "figma": null,
-              "code": null,
-              "image": null,
-              "extra": {
-                "ratio": 11.54,
-                "required": 4.5,
-                "fg": "#343946",
-                "bg": "#FFFFFF",
-                "fgToken": "foreground/basic/heading",
-                "bgToken": null,
-                "size": 18,
-                "weight": 500,
-                "layer": "Activation Date",
-                "assumed": true
-              }
-            },
-            {
-              "status": "pass",
-              "brand": "Assurant",
-              "variant": "Breakpoint=Desktop, Activated=Yes",
-              "detail": "16.83:1, needs 4.5:1 · #01194D on #FFFFFF (no background in the component, measured on white)",
-              "figma": null,
-              "code": null,
-              "image": null,
-              "extra": {
-                "ratio": 16.83,
-                "required": 4.5,
-                "fg": "#01194D",
-                "bg": "#FFFFFF",
-                "fgToken": "foreground/basic/heading",
-                "bgToken": null,
-                "size": 18,
-                "weight": 500,
-                "layer": "Activation Date",
-                "assumed": true
-              }
-            },
-            {
-              "status": "pass",
               "brand": "Dragonpass",
               "variant": "Breakpoint=Mobile, Activated=Yes",
               "detail": "7.79:1, needs 4.5:1 · #535252 on #FFFFFF",
@@ -1838,73 +1712,10 @@
                 "layer": "Activation Date",
                 "assumed": false
               }
-            },
-            {
-              "status": "pass",
-              "brand": "Mastercard",
-              "variant": "Breakpoint=Mobile, Activated=Yes",
-              "detail": "17.93:1, needs 4.5:1 · #171717 on #FFFFFF (no background in the component, measured on white)",
-              "figma": null,
-              "code": null,
-              "image": null,
-              "extra": {
-                "ratio": 17.93,
-                "required": 4.5,
-                "fg": "#171717",
-                "bg": "#FFFFFF",
-                "fgToken": "foreground/basic/heading",
-                "bgToken": null,
-                "size": 18,
-                "weight": 500,
-                "layer": "Activation Date",
-                "assumed": true
-              }
-            },
-            {
-              "status": "pass",
-              "brand": "Investec",
-              "variant": "Breakpoint=Mobile, Activated=Yes",
-              "detail": "11.54:1, needs 4.5:1 · #343946 on #FFFFFF (no background in the component, measured on white)",
-              "figma": null,
-              "code": null,
-              "image": null,
-              "extra": {
-                "ratio": 11.54,
-                "required": 4.5,
-                "fg": "#343946",
-                "bg": "#FFFFFF",
-                "fgToken": "foreground/basic/heading",
-                "bgToken": null,
-                "size": 18,
-                "weight": 500,
-                "layer": "Activation Date",
-                "assumed": true
-              }
-            },
-            {
-              "status": "pass",
-              "brand": "Assurant",
-              "variant": "Breakpoint=Mobile, Activated=Yes",
-              "detail": "16.83:1, needs 4.5:1 · #01194D on #FFFFFF (no background in the component, measured on white)",
-              "figma": null,
-              "code": null,
-              "image": null,
-              "extra": {
-                "ratio": 16.83,
-                "required": 4.5,
-                "fg": "#01194D",
-                "bg": "#FFFFFF",
-                "fgToken": "foreground/basic/heading",
-                "bgToken": null,
-                "size": 18,
-                "weight": 500,
-                "layer": "Activation Date",
-                "assumed": true
-              }
             }
           ],
           "counts": {
-            "pass": 10,
+            "pass": 4,
             "warn": 0,
             "fail": 0,
             "info": 0
@@ -2294,54 +2105,12 @@
                 "required": 4.5,
                 "fg": "#91908F",
                 "bg": "#FFFFFF",
-                "fgToken": "foreground/interactive/action-disabled",
+                "fgToken": null,
                 "bgToken": null,
                 "size": 12,
                 "weight": 400,
                 "layer": "Expiration date",
                 "assumed": false
-              }
-            },
-            {
-              "status": "warn",
-              "brand": "Mastercard",
-              "variant": "State=Expired",
-              "detail": "1.48:1, needs 4.5:1 · #D4D4D4 on #FFFFFF (no background in the component, measured on white)",
-              "figma": null,
-              "code": null,
-              "image": null,
-              "extra": {
-                "ratio": 1.48,
-                "required": 4.5,
-                "fg": "#D4D4D4",
-                "bg": "#FFFFFF",
-                "fgToken": "foreground/interactive/action-disabled",
-                "bgToken": null,
-                "size": 12,
-                "weight": 400,
-                "layer": "Expiration date",
-                "assumed": true
-              }
-            },
-            {
-              "status": "warn",
-              "brand": "Investec",
-              "variant": "State=Expired",
-              "detail": "3.46:1, needs 4.5:1 · #858A95 on #FFFFFF (no background in the component, measured on white)",
-              "figma": null,
-              "code": null,
-              "image": null,
-              "extra": {
-                "ratio": 3.46,
-                "required": 4.5,
-                "fg": "#858A95",
-                "bg": "#FFFFFF",
-                "fgToken": "foreground/interactive/action-disabled",
-                "bgToken": null,
-                "size": 12,
-                "weight": 400,
-                "layer": "Expiration date",
-                "assumed": true
               }
             },
             {
@@ -2364,32 +2133,11 @@
                 "layer": "Expiration date",
                 "assumed": false
               }
-            },
-            {
-              "status": "pass",
-              "brand": "Assurant",
-              "variant": "State=Expired",
-              "detail": "7.36:1, needs 4.5:1 · #4D5761 on #FFFFFF (no background in the component, measured on white)",
-              "figma": null,
-              "code": null,
-              "image": null,
-              "extra": {
-                "ratio": 7.36,
-                "required": 4.5,
-                "fg": "#4D5761",
-                "bg": "#FFFFFF",
-                "fgToken": "foreground/interactive/action-disabled",
-                "bgToken": null,
-                "size": 12,
-                "weight": 400,
-                "layer": "Expiration date",
-                "assumed": true
-              }
             }
           ],
           "counts": {
-            "pass": 2,
-            "warn": 2,
+            "pass": 1,
+            "warn": 0,
             "fail": 1,
             "info": 0
           },
@@ -4115,73 +3863,10 @@
                 "layer": "JUN 1",
                 "assumed": false
               }
-            },
-            {
-              "status": "pass",
-              "brand": "Mastercard",
-              "variant": "Flight Delay / Flight Card",
-              "detail": "17.93:1, needs 4.5:1 · #171717 on #FFFFFF (no background in the component, measured on white)",
-              "figma": null,
-              "code": null,
-              "image": null,
-              "extra": {
-                "ratio": 17.93,
-                "required": 4.5,
-                "fg": "#171717",
-                "bg": "#FFFFFF",
-                "fgToken": "foreground/basic/heading",
-                "bgToken": null,
-                "size": 12,
-                "weight": 500,
-                "layer": "Flight Number",
-                "assumed": true
-              }
-            },
-            {
-              "status": "pass",
-              "brand": "Investec",
-              "variant": "Flight Delay / Flight Card",
-              "detail": "11.54:1, needs 4.5:1 · #343946 on #FFFFFF (no background in the component, measured on white)",
-              "figma": null,
-              "code": null,
-              "image": null,
-              "extra": {
-                "ratio": 11.54,
-                "required": 4.5,
-                "fg": "#343946",
-                "bg": "#FFFFFF",
-                "fgToken": "foreground/basic/heading",
-                "bgToken": null,
-                "size": 12,
-                "weight": 500,
-                "layer": "Flight Number",
-                "assumed": true
-              }
-            },
-            {
-              "status": "pass",
-              "brand": "Assurant",
-              "variant": "Flight Delay / Flight Card",
-              "detail": "16.83:1, needs 4.5:1 · #01194D on #FFFFFF (no background in the component, measured on white)",
-              "figma": null,
-              "code": null,
-              "image": null,
-              "extra": {
-                "ratio": 16.83,
-                "required": 4.5,
-                "fg": "#01194D",
-                "bg": "#FFFFFF",
-                "fgToken": "foreground/basic/heading",
-                "bgToken": null,
-                "size": 12,
-                "weight": 500,
-                "layer": "Flight Number",
-                "assumed": true
-              }
             }
           ],
           "counts": {
-            "pass": 4,
+            "pass": 1,
             "warn": 0,
             "fail": 0,
             "info": 0
@@ -4431,71 +4116,8 @@
                 "required": 4.5,
                 "fg": "#FFFFFF",
                 "bg": "#0A2333",
-                "fgToken": "foreground/basic/inverse",
-                "bgToken": "background/interactive/action",
-                "size": 22,
-                "weight": 600,
-                "layer": "Number of visit",
-                "assumed": false
-              }
-            },
-            {
-              "status": "pass",
-              "brand": "Mastercard",
-              "variant": "Membership / Membership Card",
-              "detail": "4.66:1, needs 4.5:1 · #FFFFFF on #CF4500",
-              "figma": null,
-              "code": null,
-              "image": null,
-              "extra": {
-                "ratio": 4.66,
-                "required": 4.5,
-                "fg": "#FFFFFF",
-                "bg": "#CF4500",
-                "fgToken": "foreground/basic/inverse",
-                "bgToken": "background/interactive/action",
-                "size": 22,
-                "weight": 600,
-                "layer": "Number of visit",
-                "assumed": false
-              }
-            },
-            {
-              "status": "pass",
-              "brand": "Investec",
-              "variant": "Membership / Membership Card",
-              "detail": "10.86:1, needs 4.5:1 · #F8F8F7 on #343946",
-              "figma": null,
-              "code": null,
-              "image": null,
-              "extra": {
-                "ratio": 10.86,
-                "required": 4.5,
-                "fg": "#F8F8F7",
-                "bg": "#343946",
-                "fgToken": "foreground/basic/inverse",
-                "bgToken": "background/interactive/action",
-                "size": 22,
-                "weight": 600,
-                "layer": "Number of visit",
-                "assumed": false
-              }
-            },
-            {
-              "status": "pass",
-              "brand": "Assurant",
-              "variant": "Membership / Membership Card",
-              "detail": "7.3:1, needs 4.5:1 · #FFFFFF on #1A54A8",
-              "figma": null,
-              "code": null,
-              "image": null,
-              "extra": {
-                "ratio": 7.3,
-                "required": 4.5,
-                "fg": "#FFFFFF",
-                "bg": "#1A54A8",
-                "fgToken": "foreground/basic/inverse",
-                "bgToken": "background/interactive/action",
+                "fgToken": null,
+                "bgToken": null,
                 "size": 22,
                 "weight": 600,
                 "layer": "Number of visit",
@@ -4504,7 +4126,7 @@
             }
           ],
           "counts": {
-            "pass": 4,
+            "pass": 1,
             "warn": 0,
             "fail": 0,
             "info": 0
@@ -4675,73 +4297,10 @@
                 "layer": "Detail",
                 "assumed": true
               }
-            },
-            {
-              "status": "pass",
-              "brand": "Mastercard",
-              "variant": "Type=Default",
-              "detail": "17.93:1, needs 4.5:1 · #171717 on #FFFFFF (no background in the component, measured on white)",
-              "figma": null,
-              "code": null,
-              "image": null,
-              "extra": {
-                "ratio": 17.93,
-                "required": 4.5,
-                "fg": "#171717",
-                "bg": "#FFFFFF",
-                "fgToken": "foreground/basic/heading",
-                "bgToken": null,
-                "size": 22,
-                "weight": 600,
-                "layer": "Product Name",
-                "assumed": true
-              }
-            },
-            {
-              "status": "pass",
-              "brand": "Investec",
-              "variant": "Type=Default",
-              "detail": "11.54:1, needs 4.5:1 · #343946 on #FFFFFF (no background in the component, measured on white)",
-              "figma": null,
-              "code": null,
-              "image": null,
-              "extra": {
-                "ratio": 11.54,
-                "required": 4.5,
-                "fg": "#343946",
-                "bg": "#FFFFFF",
-                "fgToken": "foreground/basic/heading",
-                "bgToken": null,
-                "size": 22,
-                "weight": 600,
-                "layer": "Product Name",
-                "assumed": true
-              }
-            },
-            {
-              "status": "pass",
-              "brand": "Assurant",
-              "variant": "Type=Default",
-              "detail": "16.83:1, needs 4.5:1 · #01194D on #FFFFFF (no background in the component, measured on white)",
-              "figma": null,
-              "code": null,
-              "image": null,
-              "extra": {
-                "ratio": 16.83,
-                "required": 4.5,
-                "fg": "#01194D",
-                "bg": "#FFFFFF",
-                "fgToken": "foreground/basic/heading",
-                "bgToken": null,
-                "size": 22,
-                "weight": 600,
-                "layer": "Product Name",
-                "assumed": true
-              }
             }
           ],
           "counts": {
-            "pass": 4,
+            "pass": 1,
             "warn": 0,
             "fail": 0,
             "info": 0
@@ -5460,7 +5019,7 @@
                 "required": 4.5,
                 "fg": "#91908F",
                 "bg": "#FFFFFF",
-                "fgToken": "foreground/interactive/action-disabled",
+                "fgToken": null,
                 "bgToken": null,
                 "size": 12,
                 "weight": 400,
@@ -5481,7 +5040,7 @@
                 "required": 4.5,
                 "fg": "#91908F",
                 "bg": "#FFFFFF",
-                "fgToken": "foreground/interactive/action-disabled",
+                "fgToken": null,
                 "bgToken": null,
                 "size": 12,
                 "weight": 400,
@@ -5502,201 +5061,12 @@
                 "required": 4.5,
                 "fg": "#91908F",
                 "bg": "#FFFFFF",
-                "fgToken": "foreground/interactive/action-disabled",
+                "fgToken": null,
                 "bgToken": null,
                 "size": 14,
                 "weight": 500,
                 "layer": "Promotion name",
                 "assumed": false
-              }
-            },
-            {
-              "status": "warn",
-              "brand": "Mastercard",
-              "variant": "Type=Default",
-              "detail": "1.48:1, needs 4.5:1 · #D4D4D4 on #FFFFFF (no background in the component, measured on white)",
-              "figma": null,
-              "code": null,
-              "image": null,
-              "extra": {
-                "ratio": 1.48,
-                "required": 4.5,
-                "fg": "#D4D4D4",
-                "bg": "#FFFFFF",
-                "fgToken": "foreground/interactive/action-disabled",
-                "bgToken": null,
-                "size": 12,
-                "weight": 400,
-                "layer": "Expiration date",
-                "assumed": true
-              }
-            },
-            {
-              "status": "warn",
-              "brand": "Investec",
-              "variant": "Type=Default",
-              "detail": "3.46:1, needs 4.5:1 · #858A95 on #FFFFFF (no background in the component, measured on white)",
-              "figma": null,
-              "code": null,
-              "image": null,
-              "extra": {
-                "ratio": 3.46,
-                "required": 4.5,
-                "fg": "#858A95",
-                "bg": "#FFFFFF",
-                "fgToken": "foreground/interactive/action-disabled",
-                "bgToken": null,
-                "size": 12,
-                "weight": 400,
-                "layer": "Expiration date",
-                "assumed": true
-              }
-            },
-            {
-              "status": "warn",
-              "brand": "Mastercard",
-              "variant": "Type=Applied",
-              "detail": "1.48:1, needs 4.5:1 · #D4D4D4 on #FFFFFF (no background in the component, measured on white)",
-              "figma": null,
-              "code": null,
-              "image": null,
-              "extra": {
-                "ratio": 1.48,
-                "required": 4.5,
-                "fg": "#D4D4D4",
-                "bg": "#FFFFFF",
-                "fgToken": "foreground/interactive/action-disabled",
-                "bgToken": null,
-                "size": 12,
-                "weight": 400,
-                "layer": "Expiration date",
-                "assumed": true
-              }
-            },
-            {
-              "status": "warn",
-              "brand": "Investec",
-              "variant": "Type=Applied",
-              "detail": "3.46:1, needs 4.5:1 · #858A95 on #FFFFFF (no background in the component, measured on white)",
-              "figma": null,
-              "code": null,
-              "image": null,
-              "extra": {
-                "ratio": 3.46,
-                "required": 4.5,
-                "fg": "#858A95",
-                "bg": "#FFFFFF",
-                "fgToken": "foreground/interactive/action-disabled",
-                "bgToken": null,
-                "size": 12,
-                "weight": 400,
-                "layer": "Expiration date",
-                "assumed": true
-              }
-            },
-            {
-              "status": "warn",
-              "brand": "Mastercard",
-              "variant": "Type=Expired",
-              "detail": "1.48:1, needs 4.5:1 · #D4D4D4 on #FFFFFF (no background in the component, measured on white)",
-              "figma": null,
-              "code": null,
-              "image": null,
-              "extra": {
-                "ratio": 1.48,
-                "required": 4.5,
-                "fg": "#D4D4D4",
-                "bg": "#FFFFFF",
-                "fgToken": "foreground/interactive/action-disabled",
-                "bgToken": null,
-                "size": 14,
-                "weight": 500,
-                "layer": "Promotion name",
-                "assumed": true
-              }
-            },
-            {
-              "status": "warn",
-              "brand": "Investec",
-              "variant": "Type=Expired",
-              "detail": "3.46:1, needs 4.5:1 · #858A95 on #FFFFFF (no background in the component, measured on white)",
-              "figma": null,
-              "code": null,
-              "image": null,
-              "extra": {
-                "ratio": 3.46,
-                "required": 4.5,
-                "fg": "#858A95",
-                "bg": "#FFFFFF",
-                "fgToken": "foreground/interactive/action-disabled",
-                "bgToken": null,
-                "size": 14,
-                "weight": 500,
-                "layer": "Promotion name",
-                "assumed": true
-              }
-            },
-            {
-              "status": "pass",
-              "brand": "Assurant",
-              "variant": "Type=Default",
-              "detail": "7.36:1, needs 4.5:1 · #4D5761 on #FFFFFF (no background in the component, measured on white)",
-              "figma": null,
-              "code": null,
-              "image": null,
-              "extra": {
-                "ratio": 7.36,
-                "required": 4.5,
-                "fg": "#4D5761",
-                "bg": "#FFFFFF",
-                "fgToken": "foreground/interactive/action-disabled",
-                "bgToken": null,
-                "size": 12,
-                "weight": 400,
-                "layer": "Expiration date",
-                "assumed": true
-              }
-            },
-            {
-              "status": "pass",
-              "brand": "Assurant",
-              "variant": "Type=Applied",
-              "detail": "7.36:1, needs 4.5:1 · #4D5761 on #FFFFFF (no background in the component, measured on white)",
-              "figma": null,
-              "code": null,
-              "image": null,
-              "extra": {
-                "ratio": 7.36,
-                "required": 4.5,
-                "fg": "#4D5761",
-                "bg": "#FFFFFF",
-                "fgToken": "foreground/interactive/action-disabled",
-                "bgToken": null,
-                "size": 12,
-                "weight": 400,
-                "layer": "Expiration date",
-                "assumed": true
-              }
-            },
-            {
-              "status": "pass",
-              "brand": "Assurant",
-              "variant": "Type=Expired",
-              "detail": "5.34:1, needs 4.5:1 · #D80303 on #FFFFFF (no background in the component, measured on white)",
-              "figma": null,
-              "code": null,
-              "image": null,
-              "extra": {
-                "ratio": 5.34,
-                "required": 4.5,
-                "fg": "#D80303",
-                "bg": "#FFFFFF",
-                "fgToken": "foreground/interactive/danger",
-                "bgToken": null,
-                "size": 12,
-                "weight": 400,
-                "layer": "Voucher conditions",
-                "assumed": true
               }
             },
             {
@@ -5719,74 +5089,11 @@
                 "layer": "Promotion conditions",
                 "assumed": false
               }
-            },
-            {
-              "status": "pass",
-              "brand": "Mastercard",
-              "variant": "Type=Empty",
-              "detail": "17.93:1, needs 4.5:1 · #171717 on #FFFFFF (no background in the component, measured on white)",
-              "figma": null,
-              "code": null,
-              "image": null,
-              "extra": {
-                "ratio": 17.93,
-                "required": 4.5,
-                "fg": "#171717",
-                "bg": "#FFFFFF",
-                "fgToken": "foreground/basic/heading",
-                "bgToken": null,
-                "size": 14,
-                "weight": 500,
-                "layer": "Promotion name",
-                "assumed": true
-              }
-            },
-            {
-              "status": "pass",
-              "brand": "Investec",
-              "variant": "Type=Empty",
-              "detail": "11.54:1, needs 4.5:1 · #343946 on #FFFFFF (no background in the component, measured on white)",
-              "figma": null,
-              "code": null,
-              "image": null,
-              "extra": {
-                "ratio": 11.54,
-                "required": 4.5,
-                "fg": "#343946",
-                "bg": "#FFFFFF",
-                "fgToken": "foreground/basic/heading",
-                "bgToken": null,
-                "size": 14,
-                "weight": 500,
-                "layer": "Promotion name",
-                "assumed": true
-              }
-            },
-            {
-              "status": "pass",
-              "brand": "Assurant",
-              "variant": "Type=Empty",
-              "detail": "16.83:1, needs 4.5:1 · #01194D on #FFFFFF (no background in the component, measured on white)",
-              "figma": null,
-              "code": null,
-              "image": null,
-              "extra": {
-                "ratio": 16.83,
-                "required": 4.5,
-                "fg": "#01194D",
-                "bg": "#FFFFFF",
-                "fgToken": "foreground/basic/heading",
-                "bgToken": null,
-                "size": 14,
-                "weight": 500,
-                "layer": "Promotion name",
-                "assumed": true
-              }
             }
           ],
           "counts": {
-            "pass": 7,
-            "warn": 6,
+            "pass": 1,
+            "warn": 0,
             "fail": 3,
             "info": 0
           },
@@ -5913,70 +5220,7 @@
                 "required": 4.5,
                 "fg": "#0A2333",
                 "bg": "#FFFFFF",
-                "fgToken": "foreground/basic/heading",
-                "bgToken": null,
-                "size": 22,
-                "weight": 600,
-                "layer": "Title",
-                "assumed": true
-              }
-            },
-            {
-              "status": "pass",
-              "brand": "Mastercard",
-              "variant": "Breakpoint=Mobile",
-              "detail": "17.93:1, needs 4.5:1 · #171717 on #FFFFFF (no background in the component, measured on white)",
-              "figma": null,
-              "code": null,
-              "image": null,
-              "extra": {
-                "ratio": 17.93,
-                "required": 4.5,
-                "fg": "#171717",
-                "bg": "#FFFFFF",
-                "fgToken": "foreground/basic/heading",
-                "bgToken": null,
-                "size": 22,
-                "weight": 600,
-                "layer": "Title",
-                "assumed": true
-              }
-            },
-            {
-              "status": "pass",
-              "brand": "Investec",
-              "variant": "Breakpoint=Mobile",
-              "detail": "11.54:1, needs 4.5:1 · #343946 on #FFFFFF (no background in the component, measured on white)",
-              "figma": null,
-              "code": null,
-              "image": null,
-              "extra": {
-                "ratio": 11.54,
-                "required": 4.5,
-                "fg": "#343946",
-                "bg": "#FFFFFF",
-                "fgToken": "foreground/basic/heading",
-                "bgToken": null,
-                "size": 22,
-                "weight": 600,
-                "layer": "Title",
-                "assumed": true
-              }
-            },
-            {
-              "status": "pass",
-              "brand": "Assurant",
-              "variant": "Breakpoint=Mobile",
-              "detail": "16.83:1, needs 4.5:1 · #01194D on #FFFFFF (no background in the component, measured on white)",
-              "figma": null,
-              "code": null,
-              "image": null,
-              "extra": {
-                "ratio": 16.83,
-                "required": 4.5,
-                "fg": "#01194D",
-                "bg": "#FFFFFF",
-                "fgToken": "foreground/basic/heading",
+                "fgToken": null,
                 "bgToken": null,
                 "size": 22,
                 "weight": 600,
@@ -5997,70 +5241,7 @@
                 "required": 4.5,
                 "fg": "#0A2333",
                 "bg": "#FFFFFF",
-                "fgToken": "foreground/basic/heading",
-                "bgToken": null,
-                "size": 22,
-                "weight": 600,
-                "layer": "title",
-                "assumed": true
-              }
-            },
-            {
-              "status": "pass",
-              "brand": "Mastercard",
-              "variant": "Breakpoint=Tablet",
-              "detail": "17.93:1, needs 4.5:1 · #171717 on #FFFFFF (no background in the component, measured on white)",
-              "figma": null,
-              "code": null,
-              "image": null,
-              "extra": {
-                "ratio": 17.93,
-                "required": 4.5,
-                "fg": "#171717",
-                "bg": "#FFFFFF",
-                "fgToken": "foreground/basic/heading",
-                "bgToken": null,
-                "size": 22,
-                "weight": 600,
-                "layer": "title",
-                "assumed": true
-              }
-            },
-            {
-              "status": "pass",
-              "brand": "Investec",
-              "variant": "Breakpoint=Tablet",
-              "detail": "11.54:1, needs 4.5:1 · #343946 on #FFFFFF (no background in the component, measured on white)",
-              "figma": null,
-              "code": null,
-              "image": null,
-              "extra": {
-                "ratio": 11.54,
-                "required": 4.5,
-                "fg": "#343946",
-                "bg": "#FFFFFF",
-                "fgToken": "foreground/basic/heading",
-                "bgToken": null,
-                "size": 22,
-                "weight": 600,
-                "layer": "title",
-                "assumed": true
-              }
-            },
-            {
-              "status": "pass",
-              "brand": "Assurant",
-              "variant": "Breakpoint=Tablet",
-              "detail": "16.83:1, needs 4.5:1 · #01194D on #FFFFFF (no background in the component, measured on white)",
-              "figma": null,
-              "code": null,
-              "image": null,
-              "extra": {
-                "ratio": 16.83,
-                "required": 4.5,
-                "fg": "#01194D",
-                "bg": "#FFFFFF",
-                "fgToken": "foreground/basic/heading",
+                "fgToken": null,
                 "bgToken": null,
                 "size": 22,
                 "weight": 600,
@@ -6081,70 +5262,7 @@
                 "required": 4.5,
                 "fg": "#0A2333",
                 "bg": "#FFFFFF",
-                "fgToken": "foreground/basic/heading",
-                "bgToken": null,
-                "size": 22,
-                "weight": 600,
-                "layer": "title",
-                "assumed": true
-              }
-            },
-            {
-              "status": "pass",
-              "brand": "Mastercard",
-              "variant": "Breakpoint=Desktop",
-              "detail": "17.93:1, needs 4.5:1 · #171717 on #FFFFFF (no background in the component, measured on white)",
-              "figma": null,
-              "code": null,
-              "image": null,
-              "extra": {
-                "ratio": 17.93,
-                "required": 4.5,
-                "fg": "#171717",
-                "bg": "#FFFFFF",
-                "fgToken": "foreground/basic/heading",
-                "bgToken": null,
-                "size": 22,
-                "weight": 600,
-                "layer": "title",
-                "assumed": true
-              }
-            },
-            {
-              "status": "pass",
-              "brand": "Investec",
-              "variant": "Breakpoint=Desktop",
-              "detail": "11.54:1, needs 4.5:1 · #343946 on #FFFFFF (no background in the component, measured on white)",
-              "figma": null,
-              "code": null,
-              "image": null,
-              "extra": {
-                "ratio": 11.54,
-                "required": 4.5,
-                "fg": "#343946",
-                "bg": "#FFFFFF",
-                "fgToken": "foreground/basic/heading",
-                "bgToken": null,
-                "size": 22,
-                "weight": 600,
-                "layer": "title",
-                "assumed": true
-              }
-            },
-            {
-              "status": "pass",
-              "brand": "Assurant",
-              "variant": "Breakpoint=Desktop",
-              "detail": "16.83:1, needs 4.5:1 · #01194D on #FFFFFF (no background in the component, measured on white)",
-              "figma": null,
-              "code": null,
-              "image": null,
-              "extra": {
-                "ratio": 16.83,
-                "required": 4.5,
-                "fg": "#01194D",
-                "bg": "#FFFFFF",
-                "fgToken": "foreground/basic/heading",
+                "fgToken": null,
                 "bgToken": null,
                 "size": 22,
                 "weight": 600,
@@ -6154,7 +5272,7 @@
             }
           ],
           "counts": {
-            "pass": 12,
+            "pass": 3,
             "warn": 0,
             "fail": 0,
             "info": 0
@@ -7122,7 +6240,7 @@
   "a11y": {
     "ran": true,
     "scans": 3,
-    "designChecks": 65,
+    "designChecks": 23,
     "brands": [
       "Dragonpass",
       "Mastercard",
@@ -7137,9 +6255,7 @@
     "total": 2,
     "components": 3,
     "byBrand": {
-      "Dragonpass": 5,
-      "Mastercard": 4,
-      "Investec": 4
+      "Dragonpass": 5
     },
     "criteria": [
       {
@@ -7562,59 +6678,9 @@
               "required": 4.5,
               "fg": "#91908F",
               "bg": "#FFFFFF",
-              "fgToken": "foreground/interactive/action-disabled",
+              "fgToken": null,
               "bgToken": null,
               "assumed": false,
-              "variant": "State=Expired"
-            },
-            "design": null,
-            "target": null,
-            "size": null
-          },
-          {
-            "checkKey": "Accessibility|design:contrast",
-            "title": "Text contrast is too low in Figma",
-            "component": "Flight Delay / Benefit Card",
-            "componentKey": "17636:37197",
-            "brand": "Mastercard",
-            "variants": [
-              "State=Expired"
-            ],
-            "status": "warn",
-            "detail": "1.48:1, needs 4.5:1 · #D4D4D4 on #FFFFFF (no background in the component, measured on white)",
-            "contrast": {
-              "ratio": 1.48,
-              "required": 4.5,
-              "fg": "#D4D4D4",
-              "bg": "#FFFFFF",
-              "fgToken": "foreground/interactive/action-disabled",
-              "bgToken": null,
-              "assumed": true,
-              "variant": "State=Expired"
-            },
-            "design": null,
-            "target": null,
-            "size": null
-          },
-          {
-            "checkKey": "Accessibility|design:contrast",
-            "title": "Text contrast is too low in Figma",
-            "component": "Flight Delay / Benefit Card",
-            "componentKey": "17636:37197",
-            "brand": "Investec",
-            "variants": [
-              "State=Expired"
-            ],
-            "status": "warn",
-            "detail": "3.46:1, needs 4.5:1 · #858A95 on #FFFFFF (no background in the component, measured on white)",
-            "contrast": {
-              "ratio": 3.46,
-              "required": 4.5,
-              "fg": "#858A95",
-              "bg": "#FFFFFF",
-              "fgToken": "foreground/interactive/action-disabled",
-              "bgToken": null,
-              "assumed": true,
               "variant": "State=Expired"
             },
             "design": null,
@@ -7639,7 +6705,7 @@
               "required": 4.5,
               "fg": "#91908F",
               "bg": "#FFFFFF",
-              "fgToken": "foreground/interactive/action-disabled",
+              "fgToken": null,
               "bgToken": null,
               "assumed": false,
               "variant": "Type=Default"
@@ -7647,63 +6713,9 @@
             "design": null,
             "target": null,
             "size": null
-          },
-          {
-            "checkKey": "Accessibility|design:contrast",
-            "title": "Text contrast is too low in Figma",
-            "component": "Transport / Promotion Panel",
-            "componentKey": "13192:28371",
-            "brand": "Mastercard",
-            "variants": [
-              "Type=Default",
-              "Type=Applied",
-              "Type=Expired"
-            ],
-            "status": "warn",
-            "detail": "1.48:1, needs 4.5:1 · #D4D4D4 on #FFFFFF (no background in the component, measured on white)",
-            "contrast": {
-              "ratio": 1.48,
-              "required": 4.5,
-              "fg": "#D4D4D4",
-              "bg": "#FFFFFF",
-              "fgToken": "foreground/interactive/action-disabled",
-              "bgToken": null,
-              "assumed": true,
-              "variant": "Type=Default"
-            },
-            "design": null,
-            "target": null,
-            "size": null
-          },
-          {
-            "checkKey": "Accessibility|design:contrast",
-            "title": "Text contrast is too low in Figma",
-            "component": "Transport / Promotion Panel",
-            "componentKey": "13192:28371",
-            "brand": "Investec",
-            "variants": [
-              "Type=Default",
-              "Type=Applied",
-              "Type=Expired"
-            ],
-            "status": "warn",
-            "detail": "3.46:1, needs 4.5:1 · #858A95 on #FFFFFF (no background in the component, measured on white)",
-            "contrast": {
-              "ratio": 3.46,
-              "required": 4.5,
-              "fg": "#858A95",
-              "bg": "#FFFFFF",
-              "fgToken": "foreground/interactive/action-disabled",
-              "bgToken": null,
-              "assumed": true,
-              "variant": "Type=Default"
-            },
-            "design": null,
-            "target": null,
-            "size": null
           }
         ],
-        "occurrences": 12
+        "occurrences": 4
       },
       {
         "items": [
@@ -7759,7 +6771,7 @@
     ]
   },
   "delta": {
-    "since": "2026-11-29T09:13:05.915Z",
+    "since": "2026-11-30T11:57:59.667Z",
     "previousScore": 62,
     "newFails": [],
     "fixed": []
