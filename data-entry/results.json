@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-12-03T13:12:15.595Z",
-    "durationMs": 244729,
+    "generatedAt": "2026-12-03T13:12:21.428Z",
+    "durationMs": 175081,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -30,7 +30,7 @@
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
         "lastModified": "2026-12-02T15:30:58Z"
       },
-      "exportedAt": "2026-12-03T13:10:47.899Z",
+      "exportedAt": "2026-12-03T13:11:14.912Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -1432,7 +1432,7 @@
       "key": "360:57017",
       "name": "Checkbox",
       "status": "Broken",
-      "score": 90,
+      "score": 88,
       "match": "exact",
       "figma": {
         "id": "360:57017",
@@ -2706,7 +2706,7 @@
           "category": "Visual",
           "subject": "width",
           "label": "Width",
-          "status": "ignored",
+          "status": "warn",
           "title": "Width differs from design",
           "owner": "Both",
           "detail": "Design 28px · Code 20px",
@@ -2825,14 +2825,7 @@
           "variants": [
             "State=Focus, Checked=False",
             "State=Focus, Checked=True"
-          ],
-          "ignored": {
-            "reason": "Fixed - Checkbox width aligned with design.",
-            "at": "2026-12-03T13:07:00.517Z",
-            "by": "frontenddev.ai",
-            "github": null
-          },
-          "was": "warn"
+          ]
         },
         {
           "key": "Tokens|value:Height",
@@ -13276,7 +13269,7 @@
     }
   ],
   "summary": {
-    "score": 77,
+    "score": 76,
     "headline": "0 of 6 Figma components match Storybook. 4 have drifted and 2 are broken.",
     "components": {
       "total": 9,
@@ -13291,7 +13284,7 @@
     },
     "checks": {
       "pass": 42,
-      "warn": 5,
+      "warn": 6,
       "fail": 11
     },
     "byCategory": {
@@ -13312,7 +13305,7 @@
       },
       "Visual": {
         "pass": 0,
-        "warn": 0,
+        "warn": 1,
         "fail": 1
       },
       "Accessibility": {
@@ -13346,7 +13339,7 @@
         "fail": 7
       },
       "Both": {
-        "warn": 2,
+        "warn": 3,
         "fail": 1
       }
     },
@@ -13499,6 +13492,23 @@
         ]
       },
       {
+        "category": "Visual",
+        "title": "Width differs from design",
+        "status": "warn",
+        "owner": "Both",
+        "components": [
+          "Checkbox"
+        ],
+        "items": [
+          {
+            "component": "360:57017",
+            "key": "Visual|width",
+            "title": "Width differs from design",
+            "componentName": "Checkbox"
+          }
+        ]
+      },
+      {
         "category": "Properties",
         "title": "24 of 24 variants can't be shown in code",
         "status": "warn",
@@ -13605,19 +13615,6 @@
         "owner": "Both",
         "reason": "Fixed - Checkbox height aligned with design.",
         "at": "2026-12-03T13:05:20.982Z",
-        "by": "frontenddev.ai",
-        "github": null
-      },
-      {
-        "component": "Checkbox",
-        "componentKey": "360:57017",
-        "key": "Visual|width",
-        "category": "Visual",
-        "title": "Width differs from design",
-        "was": "warn",
-        "owner": "Both",
-        "reason": "Fixed - Checkbox width aligned with design.",
-        "at": "2026-12-03T13:07:00.517Z",
         "by": "frontenddev.ai",
         "github": null
       },
@@ -14122,6 +14119,21 @@
           "Dragonpass"
         ],
         "variants": 4
+      },
+      {
+        "component": "Checkbox",
+        "componentKey": "360:57017",
+        "key": "Visual|width",
+        "category": "Visual",
+        "subject": "width",
+        "status": "warn",
+        "title": "Width differs from design",
+        "detail": "Design 28px · Code 20px",
+        "owner": "Both",
+        "brands": [
+          "Dragonpass"
+        ],
+        "variants": 2
       },
       {
         "component": "Checkbox",
@@ -15036,22 +15048,6 @@
     ]
   },
   "activity": [
-    {
-      "at": "2026-12-03T13:07:00.517Z",
-      "action": "ignore",
-      "check": "data-entry",
-      "by": "frontenddev.ai",
-      "github": null,
-      "reason": "Fixed - Checkbox width aligned with design.",
-      "items": [
-        {
-          "component": "360:57017",
-          "key": "Visual|width",
-          "title": "Width differs from design",
-          "componentName": "Checkbox"
-        }
-      ]
-    },
     {
       "at": "2026-12-03T13:06:53.429Z",
       "action": "ignore",

@@ -1,4 +1,4 @@
-## Atom parity: 77% match (+23 since last run)
+## Atom parity: 76% match (+22 since last run)
 
 0 of 6 Figma components match Storybook. 4 have drifted and 2 are broken.
 

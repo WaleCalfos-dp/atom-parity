@@ -1,23 +1,6 @@
 {
-  "generatedAt": "2026-12-03T13:12:15.637Z",
+  "generatedAt": "2026-12-03T13:12:21.467Z",
   "log": [
-    {
-      "at": "2026-12-03T13:07:00.517Z",
-      "action": "ignore",
-      "check": "data-entry",
-      "by": "frontenddev.ai",
-      "github": null,
-      "reason": "Fixed - Checkbox width aligned with design.",
-      "items": [
-        {
-          "component": "360:57017",
-          "key": "Visual|width",
-          "title": "Width differs from design",
-          "componentName": "Checkbox"
-        }
-      ],
-      "checkName": "Data entry"
-    },
     {
       "at": "2026-12-03T13:06:53.429Z",
       "action": "ignore",
