@@ -1,18 +1,14 @@
 {
-  "generatedAt": "2026-12-01T19:36:21.945Z",
+  "generatedAt": "2026-12-03T00:50:32.372Z",
   "entries": [
     {
       "id": "actions",
       "name": "Actions",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=12636-10129",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-12-01T19:15:50.915Z",
+      "ranAt": "2026-12-03T00:29:00.088Z",
       "ok": true,
       "history": [
-        {
-          "at": "2026-11-20T11:42:22.802Z",
-          "score": 20
-        },
         {
           "at": "2026-11-20T12:13:25.756Z",
           "score": 21
@@ -128,6 +124,10 @@
         {
           "at": "2026-12-01T19:15:50.915Z",
           "score": 72
+        },
+        {
+          "at": "2026-12-03T00:29:00.088Z",
+          "score": 72
         }
       ],
       "preview": {
@@ -211,7 +211,7 @@
         "Buttons must have discernible text",
         "Not built in Storybook"
       ],
-      "ignored": 53,
+      "ignored": 46,
       "place": {
         "group": "CORE COMPONENTS",
         "section": "ACTIONS",
@@ -228,7 +228,7 @@
         },
         "components": 1,
         "scans": 39,
-        "designChecks": 217,
+        "designChecks": 101,
         "top": [
           {
             "title": "Button has no accessible name",
@@ -243,7 +243,7 @@
       "name": "System feedback",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=12636-15503",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-12-01T19:17:58.904Z",
+      "ranAt": "2026-12-03T00:31:15.970Z",
       "ok": true,
       "history": [
         {
@@ -361,6 +361,10 @@
         {
           "at": "2026-12-01T19:17:58.904Z",
           "score": 77
+        },
+        {
+          "at": "2026-12-03T00:31:15.970Z",
+          "score": 77
         }
       ],
       "preview": null,
@@ -463,7 +467,7 @@
         },
         "components": 0,
         "scans": 0,
-        "designChecks": 195,
+        "designChecks": 96,
         "top": []
       }
     },
@@ -472,13 +476,9 @@
       "name": "Data display",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=12636-15608",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-12-01T19:21:33.068Z",
+      "ranAt": "2026-12-03T00:35:26.026Z",
       "ok": true,
       "history": [
-        {
-          "at": "2026-11-17T15:03:38.782Z",
-          "score": 22
-        },
         {
           "at": "2026-11-17T15:33:38.433Z",
           "score": 22
@@ -594,6 +594,10 @@
         {
           "at": "2026-12-01T19:21:33.068Z",
           "score": 88
+        },
+        {
+          "at": "2026-12-03T00:35:26.026Z",
+          "score": 88
         }
       ],
       "preview": {
@@ -634,7 +638,7 @@
         {
           "name": "Empty State",
           "status": "Broken",
-          "score": 55
+          "score": 57
         },
         {
           "name": "Image Card",
@@ -685,9 +689,9 @@
         "missingInDesign": 0,
         "ignored": 6
       },
-      "previousScore": 80,
-      "newFails": 8,
-      "fixed": 1,
+      "previousScore": 88,
+      "newFails": 0,
+      "fixed": 0,
       "tokenSource": {
         "exportedAt": "2026-11-16T12:49:41.258Z",
         "stale": true
@@ -714,7 +718,7 @@
         },
         "components": 0,
         "scans": 12,
-        "designChecks": 205,
+        "designChecks": 86,
         "top": []
       }
     },
@@ -723,13 +727,9 @@
       "name": "Data entry",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=12636-16156",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-12-01T19:24:21.895Z",
+      "ranAt": "2026-12-03T00:38:21.602Z",
       "ok": true,
       "history": [
-        {
-          "at": "2026-11-17T15:07:31.361Z",
-          "score": 27
-        },
         {
           "at": "2026-11-17T15:37:04.327Z",
           "score": 35
@@ -845,6 +845,10 @@
         {
           "at": "2026-12-01T19:24:21.895Z",
           "score": 54
+        },
+        {
+          "at": "2026-12-03T00:38:21.602Z",
+          "score": 54
         }
       ],
       "preview": {
@@ -945,7 +949,7 @@
         },
         "components": 3,
         "scans": 6,
-        "designChecks": 396,
+        "designChecks": 283,
         "top": [
           {
             "title": "Text contrast is too low in Figma",
@@ -965,7 +969,7 @@
       "name": "Layout",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=12636-16264",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-12-01T19:25:57.950Z",
+      "ranAt": "2026-12-03T00:39:57.828Z",
       "ok": true,
       "history": [
         {
@@ -1075,6 +1079,10 @@
         {
           "at": "2026-12-01T19:25:57.950Z",
           "score": 90
+        },
+        {
+          "at": "2026-12-03T00:39:57.828Z",
+          "score": 90
         }
       ],
       "preview": null,
@@ -1139,13 +1147,9 @@
       "name": "Navigation",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=12636-16455",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-12-01T19:28:32.750Z",
+      "ranAt": "2026-12-03T00:42:09.694Z",
       "ok": true,
       "history": [
-        {
-          "at": "2026-11-17T15:42:21.877Z",
-          "score": 36
-        },
         {
           "at": "2026-11-17T16:44:10.241Z",
           "score": 36
@@ -1261,6 +1265,10 @@
         {
           "at": "2026-12-01T19:28:32.750Z",
           "score": 83
+        },
+        {
+          "at": "2026-12-03T00:42:09.694Z",
+          "score": 83
         }
       ],
       "preview": null,
@@ -1363,13 +1371,9 @@
       "name": "Images",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=15316-29477",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-12-01T19:29:50.186Z",
+      "ranAt": "2026-12-03T00:43:40.487Z",
       "ok": true,
       "history": [
-        {
-          "at": "2026-11-17T15:52:12.296Z",
-          "score": 15
-        },
         {
           "at": "2026-11-17T16:46:08.730Z",
           "score": 15
@@ -1485,6 +1489,10 @@
         {
           "at": "2026-12-01T19:29:50.186Z",
           "score": 100
+        },
+        {
+          "at": "2026-12-03T00:43:40.487Z",
+          "score": 100
         }
       ],
       "preview": null,
@@ -1547,13 +1555,9 @@
       "name": "System and typography",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=12636-16720",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-12-01T19:31:03.600Z",
+      "ranAt": "2026-12-03T00:45:04.659Z",
       "ok": true,
       "history": [
-        {
-          "at": "2026-11-17T15:15:46.265Z",
-          "score": 0
-        },
         {
           "at": "2026-11-17T15:46:21.889Z",
           "score": 15
@@ -1669,6 +1673,10 @@
         {
           "at": "2026-12-01T19:31:03.600Z",
           "score": 95
+        },
+        {
+          "at": "2026-12-03T00:45:04.659Z",
+          "score": 95
         }
       ],
       "preview": null,
@@ -1764,7 +1772,7 @@
       "name": "Patterns",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=12636-9694",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-12-01T19:33:59.500Z",
+      "ranAt": "2026-12-03T00:47:57.490Z",
       "ok": true,
       "history": [
         {
@@ -1861,6 +1869,10 @@
         },
         {
           "at": "2026-12-01T19:33:59.500Z",
+          "score": 0
+        },
+        {
+          "at": "2026-12-03T00:47:57.490Z",
           "score": 0
         }
       ],
@@ -2049,7 +2061,7 @@
       "name": "Product modules",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=15434-31355",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-12-01T19:36:21.264Z",
+      "ranAt": "2026-12-03T00:50:31.921Z",
       "ok": true,
       "history": [
         {
@@ -2146,6 +2158,10 @@
         },
         {
           "at": "2026-12-01T19:36:21.264Z",
+          "score": 62
+        },
+        {
+          "at": "2026-12-03T00:50:31.921Z",
           "score": 62
         }
       ],
