@@ -3849,6 +3849,17 @@
       "by": "frontenddev.ai",
       "github": null,
       "at": "2026-11-29T11:27:12.411Z"
+    },
+    {
+      "check": "actions",
+      "component": "1454:7798",
+      "key": "Tokens|value:Background colour",
+      "title": "Background colour differs from design",
+      "componentName": "Button",
+      "reason": "Fixed - pressed state now uses the design pressed token (#0D3C55).",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-12-03T13:05:04.270Z"
     }
   ]
 }

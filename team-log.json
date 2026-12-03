@@ -4817,6 +4817,22 @@
           "componentName": "Text Link"
         }
       ]
+    },
+    {
+      "at": "2026-12-03T13:05:04.270Z",
+      "action": "ignore",
+      "check": "actions",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Fixed - pressed state now uses the design pressed token (#0D3C55).",
+      "items": [
+        {
+          "component": "1454:7798",
+          "key": "Tokens|value:Background colour",
+          "title": "Background colour differs from design",
+          "componentName": "Button"
+        }
+      ]
     }
   ]
 }
