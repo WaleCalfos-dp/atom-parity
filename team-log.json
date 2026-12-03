@@ -5113,6 +5113,23 @@
       "by": "frontenddev.ai",
       "github": null,
       "items": []
+    },
+    {
+      "at": "2026-12-03T13:16:05.680Z",
+      "action": "comment",
+      "check": "navigation",
+      "by": "frontenddev.ai",
+      "github": null,
+      "text": "Do we really need to rebuild this to follow the Figma variants? Many business categories already ship this Storybook version in production, so aligning all 15 variants would mean reworking pages that are already live. Please confirm whether this alignment is required.",
+      "items": [
+        {
+          "component": "3156:2880",
+          "key": "Properties|coverage",
+          "title": "15 of 15 variants can't be shown in code",
+          "componentName": "App Header"
+        }
+      ],
+      "id": "apphdr01ck"
     }
   ]
 }
