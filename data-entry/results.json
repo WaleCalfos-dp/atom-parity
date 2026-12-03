@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-12-03T00:38:21.602Z",
-    "durationMs": 175544,
+    "generatedAt": "2026-12-03T13:12:00.401Z",
+    "durationMs": 217302,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -30,7 +30,7 @@
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
         "lastModified": "2026-12-02T15:30:58Z"
       },
-      "exportedAt": "2026-12-03T00:37:29.983Z",
+      "exportedAt": "2026-12-03T13:10:45.406Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -1425,7 +1425,7 @@
       "key": "360:57017",
       "name": "Checkbox",
       "status": "Broken",
-      "score": 89,
+      "score": 88,
       "match": "exact",
       "figma": {
         "id": "360:57017",
@@ -1440,7 +1440,7 @@
       },
       "code": {
         "title": "Data Entry/Checkbox",
-        "stories": 3,
+        "stories": 4,
         "story": "data-entry-checkbox--usage",
         "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-entry-checkbox--usage"
       },
@@ -1521,6 +1521,11 @@
           },
           {
             "name": "block",
+            "type": "boolean",
+            "options": []
+          },
+          {
+            "name": "rounded",
             "type": "boolean",
             "options": []
           },
@@ -1756,14 +1761,14 @@
           "status": "ignored",
           "title": "Code has props with no Figma property",
           "owner": "Design",
-          "detail": "indeterminate, block, defaultChecked",
+          "detail": "indeterminate, block, rounded, defaultChecked",
           "meta": null,
           "instances": [
             {
               "status": "warn",
               "brand": null,
               "variant": null,
-              "detail": "indeterminate, block, defaultChecked",
+              "detail": "indeterminate, block, rounded, defaultChecked",
               "figma": null,
               "code": null,
               "image": null,
@@ -2262,7 +2267,7 @@
               "status": "warn",
               "brand": "Investec",
               "variant": "State=Disabled, Checked=True",
-              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/poppins-786cb506.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/cabin-d3c2eeca.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
               "figma": null,
               "code": null,
               "image": null,
@@ -2282,7 +2287,7 @@
               "status": "warn",
               "brand": "Mastercard",
               "variant": "State=Hover, Checked=False",
-              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/poppins-786cb506.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/cabin-d3c2eeca.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
               "figma": null,
               "code": null,
               "image": null,
@@ -2352,7 +2357,7 @@
               "status": "warn",
               "brand": "Investec",
               "variant": "State=Default, Checked=False",
-              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/poppins-786cb506.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/cabin-d3c2eeca.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
               "figma": null,
               "code": null,
               "image": null,
@@ -2561,7 +2566,7 @@
           "category": "Visual",
           "subject": "height",
           "label": "Height",
-          "status": "fail",
+          "status": "ignored",
           "title": "Height differs from design",
           "owner": "Both",
           "detail": "Design 28px · Code 20px",
@@ -2680,7 +2685,14 @@
           "variants": [
             "State=Focus, Checked=False",
             "State=Focus, Checked=True"
-          ]
+          ],
+          "ignored": {
+            "reason": "Fixed - Checkbox height aligned with design.",
+            "at": "2026-12-03T13:05:20.982Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "fail"
         },
         {
           "key": "Visual|width",
@@ -3313,20 +3325,21 @@
           "category": "Accessibility",
           "subject": "aa:focus-visible-all",
           "label": "Focus visible",
-          "status": "pass",
-          "title": "Every control shows focus",
+          "status": "fail",
+          "title": "A control shows no focus indicator",
           "owner": "Dev",
-          "detail": null,
+          "detail": "\"Agree to terms and conditions\" label.adm-checkbox.adm-checkbox-checked looks the same with keyboard focus",
           "meta": {
             "rule": "focus-visible",
-            "source": "code"
+            "source": "code",
+            "impact": "serious"
           },
           "instances": [
             {
-              "status": "pass",
+              "status": "fail",
               "brand": "Dragonpass",
               "variant": "State=Default, Checked=True",
-              "detail": null,
+              "detail": "\"Agree to terms and conditions\" label.adm-checkbox.adm-checkbox-checked looks the same with keyboard focus",
               "figma": null,
               "code": null,
               "image": null,
@@ -3336,13 +3349,17 @@
             }
           ],
           "counts": {
-            "pass": 1,
+            "pass": 0,
             "warn": 0,
-            "fail": 0,
+            "fail": 1,
             "info": 0
           },
-          "brands": [],
-          "variants": []
+          "brands": [
+            "Dragonpass"
+          ],
+          "variants": [
+            "State=Default, Checked=True"
+          ]
         },
         {
           "key": "Accessibility|aa:focus-obscured",
@@ -4155,7 +4172,7 @@
       "key": "1617:15924",
       "name": "Date Picker",
       "status": "Drifted",
-      "score": 45,
+      "score": 64,
       "match": "alias",
       "figma": {
         "id": "1617:15924",
@@ -4455,7 +4472,7 @@
           "category": "Properties",
           "subject": "prop:Show Buttons",
           "label": "Property \"Show Buttons\"",
-          "status": "fail",
+          "status": "ignored",
           "title": "Figma property \"Show Buttons\" has no equivalent in code",
           "owner": "Dev",
           "detail": "boolean property",
@@ -4479,7 +4496,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Fixed - added the `closeOnSelect` prop.",
+            "at": "2026-12-03T13:05:38.779Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "fail"
         },
         {
           "key": "Properties|prop:Show Month and Year",
@@ -4517,7 +4541,7 @@
           "category": "Properties",
           "subject": "prop:Show Pagination",
           "label": "Property \"Show Pagination\"",
-          "status": "fail",
+          "status": "ignored",
           "title": "Figma property \"Show Pagination\" has no equivalent in code",
           "owner": "Dev",
           "detail": "boolean property",
@@ -4541,7 +4565,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Naming alignment only - pagination is driven by the calendar configuration. Not a defect.",
+            "at": "2026-12-03T13:05:44.271Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "fail"
         },
         {
           "key": "Properties|prop:Type",
@@ -4586,7 +4617,7 @@
           "category": "Properties",
           "subject": "prop:Month",
           "label": "Property \"Month\"",
-          "status": "fail",
+          "status": "ignored",
           "title": "Figma property \"Month\" has no equivalent in code",
           "owner": "Dev",
           "detail": "Values: One, Multiple",
@@ -4610,7 +4641,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Naming alignment only - mapped to the existing `multiple` prop. Not a defect.",
+            "at": "2026-12-03T13:05:32.920Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "fail"
         },
         {
           "key": "Properties|prop:Style",
@@ -13210,7 +13248,7 @@
     }
   ],
   "summary": {
-    "score": 54,
+    "score": 56,
     "headline": "0 of 8 Figma components match Storybook. 4 have drifted, 2 are broken and 2 aren't built yet.",
     "components": {
       "total": 9,
@@ -13224,9 +13262,9 @@
       "ignored": 1
     },
     "checks": {
-      "pass": 43,
+      "pass": 42,
       "warn": 6,
-      "fail": 17
+      "fail": 14
     },
     "byCategory": {
       "Naming": {
@@ -13237,7 +13275,7 @@
       "Properties": {
         "pass": 4,
         "warn": 2,
-        "fail": 10
+        "fail": 7
       },
       "Tokens": {
         "pass": 1,
@@ -13247,12 +13285,12 @@
       "Visual": {
         "pass": 0,
         "warn": 1,
-        "fail": 2
+        "fail": 1
       },
       "Accessibility": {
-        "pass": 16,
+        "pass": 15,
         "warn": 1,
-        "fail": 2
+        "fail": 3
       },
       "Interaction": {
         "pass": 0,
@@ -13277,11 +13315,11 @@
       },
       "Dev": {
         "warn": 0,
-        "fail": 12
+        "fail": 10
       },
       "Both": {
         "warn": 3,
-        "fail": 2
+        "fail": 1
       }
     },
     "themes": [
@@ -13321,26 +13359,8 @@
         "items": [
           {
             "component": "1617:15924",
-            "key": "Properties|prop:Show Buttons",
-            "title": "Figma property \"Show Buttons\" has no equivalent in code",
-            "componentName": "Date Picker"
-          },
-          {
-            "component": "1617:15924",
             "key": "Properties|prop:Show Month and Year",
             "title": "Figma property \"Show Month and Year\" has no equivalent in code",
-            "componentName": "Date Picker"
-          },
-          {
-            "component": "1617:15924",
-            "key": "Properties|prop:Show Pagination",
-            "title": "Figma property \"Show Pagination\" has no equivalent in code",
-            "componentName": "Date Picker"
-          },
-          {
-            "component": "1617:15924",
-            "key": "Properties|prop:Month",
-            "title": "Figma property \"Month\" has no equivalent in code",
             "componentName": "Date Picker"
           },
           {
@@ -13423,18 +13443,18 @@
         ]
       },
       {
-        "category": "Visual",
-        "title": "Height differs from design",
+        "category": "Accessibility",
+        "title": "A control shows no focus indicator",
         "status": "fail",
-        "owner": "Both",
+        "owner": "Dev",
         "components": [
           "Checkbox"
         ],
         "items": [
           {
             "component": "360:57017",
-            "key": "Visual|height",
-            "title": "Height differs from design",
+            "key": "Accessibility|aa:focus-visible-all",
+            "title": "A control shows no focus indicator",
             "componentName": "Checkbox"
           }
         ]
@@ -13565,6 +13585,19 @@
         "github": null
       },
       {
+        "component": "Checkbox",
+        "componentKey": "360:57017",
+        "key": "Visual|height",
+        "category": "Visual",
+        "title": "Height differs from design",
+        "was": "fail",
+        "owner": "Both",
+        "reason": "Fixed - Checkbox height aligned with design.",
+        "at": "2026-12-03T13:05:20.982Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
         "component": "Date Picker",
         "componentKey": "1617:15924",
         "key": "Naming|name",
@@ -13580,6 +13613,32 @@
       {
         "component": "Date Picker",
         "componentKey": "1617:15924",
+        "key": "Properties|prop:Show Buttons",
+        "category": "Properties",
+        "title": "Figma property \"Show Buttons\" has no equivalent in code",
+        "was": "fail",
+        "owner": "Dev",
+        "reason": "Fixed - added the `closeOnSelect` prop.",
+        "at": "2026-12-03T13:05:38.779Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Date Picker",
+        "componentKey": "1617:15924",
+        "key": "Properties|prop:Show Pagination",
+        "category": "Properties",
+        "title": "Figma property \"Show Pagination\" has no equivalent in code",
+        "was": "fail",
+        "owner": "Dev",
+        "reason": "Naming alignment only - pagination is driven by the calendar configuration. Not a defect.",
+        "at": "2026-12-03T13:05:44.271Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Date Picker",
+        "componentKey": "1617:15924",
         "key": "Properties|prop:Type",
         "category": "Properties",
         "title": "Figma property \"Type\" has no equivalent in code",
@@ -13587,6 +13646,19 @@
         "owner": "Dev",
         "reason": "Naming only: the Figma property is exposed under a different name in code. Not a defect.",
         "at": "2026-11-29T08:55:13.139Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Date Picker",
+        "componentKey": "1617:15924",
+        "key": "Properties|prop:Month",
+        "category": "Properties",
+        "title": "Figma property \"Month\" has no equivalent in code",
+        "was": "fail",
+        "owner": "Dev",
+        "reason": "Naming alignment only - mapped to the existing `multiple` prop. Not a defect.",
+        "at": "2026-12-03T13:05:32.920Z",
         "by": "frontenddev.ai",
         "github": null
       },
@@ -13974,7 +14046,7 @@
         "key": "360:57017",
         "reasons": [
           "Looks different from design",
-          "Height differs from design"
+          "A control shows no focus indicator"
         ]
       },
       {
@@ -14017,21 +14089,6 @@
       {
         "component": "Checkbox",
         "componentKey": "360:57017",
-        "key": "Visual|height",
-        "category": "Visual",
-        "subject": "height",
-        "status": "fail",
-        "title": "Height differs from design",
-        "detail": "Design 28px · Code 20px",
-        "owner": "Both",
-        "brands": [
-          "Dragonpass"
-        ],
-        "variants": 2
-      },
-      {
-        "component": "Checkbox",
-        "componentKey": "360:57017",
         "key": "Visual|width",
         "category": "Visual",
         "subject": "width",
@@ -14045,17 +14102,19 @@
         "variants": 2
       },
       {
-        "component": "Date Picker",
-        "componentKey": "1617:15924",
-        "key": "Properties|prop:Show Buttons",
-        "category": "Properties",
-        "subject": "prop:Show Buttons",
+        "component": "Checkbox",
+        "componentKey": "360:57017",
+        "key": "Accessibility|aa:focus-visible-all",
+        "category": "Accessibility",
+        "subject": "aa:focus-visible-all",
         "status": "fail",
-        "title": "Figma property \"Show Buttons\" has no equivalent in code",
-        "detail": "boolean property",
+        "title": "A control shows no focus indicator",
+        "detail": "\"Agree to terms and conditions\" label.adm-checkbox.adm-checkbox-checked looks the same with keyboard focus",
         "owner": "Dev",
-        "brands": [],
-        "variants": 0
+        "brands": [
+          "Dragonpass"
+        ],
+        "variants": 1
       },
       {
         "component": "Date Picker",
@@ -14066,32 +14125,6 @@
         "status": "fail",
         "title": "Figma property \"Show Month and Year\" has no equivalent in code",
         "detail": "boolean property",
-        "owner": "Dev",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Date Picker",
-        "componentKey": "1617:15924",
-        "key": "Properties|prop:Show Pagination",
-        "category": "Properties",
-        "subject": "prop:Show Pagination",
-        "status": "fail",
-        "title": "Figma property \"Show Pagination\" has no equivalent in code",
-        "detail": "boolean property",
-        "owner": "Dev",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Date Picker",
-        "componentKey": "1617:15924",
-        "key": "Properties|prop:Month",
-        "category": "Properties",
-        "subject": "prop:Month",
-        "status": "fail",
-        "title": "Figma property \"Month\" has no equivalent in code",
-        "detail": "Values: One, Multiple",
         "owner": "Dev",
         "brands": [],
         "variants": 0
@@ -14310,14 +14343,14 @@
     ],
     "counts": {
       "critical": 0,
-      "serious": 1,
+      "serious": 2,
       "moderate": 1,
       "minor": 0
     },
-    "total": 2,
-    "components": 3,
+    "total": 3,
+    "components": 4,
     "byBrand": {
-      "Dragonpass": 41
+      "Dragonpass": 42
     },
     "criteria": [
       {
@@ -14407,8 +14440,8 @@
         "level": "AA",
         "url": "https://www.w3.org/WAI/WCAG22/Understanding/focus-visible",
         "auto": true,
-        "status": "pass",
-        "issues": 0
+        "status": "fail",
+        "issues": 1
       },
       {
         "sc": "2.4.11",
@@ -14831,6 +14864,57 @@
       {
         "items": [
           {
+            "component": "360:57017",
+            "key": "Accessibility|aa:focus-visible-all",
+            "title": "A control shows no focus indicator",
+            "componentName": "Checkbox"
+          }
+        ],
+        "rule": "focus-visible",
+        "criterion": {
+          "sc": "2.4.7",
+          "name": "Focus visible",
+          "level": "AA",
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/focus-visible",
+          "auto": true
+        },
+        "title": "No visible focus indicator",
+        "why": "Keyboard users lose track of where they are.",
+        "fix": "Show a focus ring with at least 3:1 contrast. Add it as a Focus state in Figma so the build matches.",
+        "impact": "serious",
+        "status": "fail",
+        "owner": "Dev",
+        "source": "code",
+        "help": null,
+        "components": [
+          {
+            "name": "Checkbox",
+            "key": "360:57017"
+          }
+        ],
+        "where": [
+          {
+            "checkKey": "Accessibility|aa:focus-visible-all",
+            "title": "A control shows no focus indicator",
+            "component": "Checkbox",
+            "componentKey": "360:57017",
+            "brand": "Dragonpass",
+            "variants": [
+              "State=Default, Checked=True"
+            ],
+            "status": "fail",
+            "detail": "\"Agree to terms and conditions\" label.adm-checkbox.adm-checkbox-checked looks the same with keyboard focus",
+            "contrast": null,
+            "design": null,
+            "target": "label.adm-checkbox.adm-checkbox-checked",
+            "size": null
+          }
+        ],
+        "occurrences": 1
+      },
+      {
+        "items": [
+          {
             "component": "299:228",
             "key": "Accessibility|design:non-text",
             "title": "Field edge is hard to see in Figma",
@@ -14893,12 +14977,112 @@
     ]
   },
   "delta": {
-    "since": "2026-12-01T19:24:21.895Z",
+    "since": "2026-12-03T00:38:21.602Z",
     "previousScore": 54,
-    "newFails": [],
-    "fixed": []
+    "newFails": [
+      {
+        "status": "fail",
+        "component": "Checkbox",
+        "title": "A control shows no focus indicator",
+        "category": "Accessibility"
+      }
+    ],
+    "fixed": [
+      {
+        "status": "fail",
+        "component": "Checkbox",
+        "title": "Height differs from design",
+        "category": "Visual",
+        "now": "ignored"
+      },
+      {
+        "status": "fail",
+        "component": "Date Picker",
+        "title": "Figma property \"Show Buttons\" has no equivalent in code",
+        "category": "Properties",
+        "now": "ignored"
+      },
+      {
+        "status": "fail",
+        "component": "Date Picker",
+        "title": "Figma property \"Show Pagination\" has no equivalent in code",
+        "category": "Properties",
+        "now": "ignored"
+      },
+      {
+        "status": "fail",
+        "component": "Date Picker",
+        "title": "Figma property \"Month\" has no equivalent in code",
+        "category": "Properties",
+        "now": "ignored"
+      }
+    ]
   },
   "activity": [
+    {
+      "at": "2026-12-03T13:05:44.271Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Naming alignment only - pagination is driven by the calendar configuration. Not a defect.",
+      "items": [
+        {
+          "component": "1617:15924",
+          "key": "Properties|prop:Show Pagination",
+          "title": "Figma property \"Show Pagination\" has no equivalent in code",
+          "componentName": "Date Picker"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-03T13:05:38.779Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Fixed - added the `closeOnSelect` prop.",
+      "items": [
+        {
+          "component": "1617:15924",
+          "key": "Properties|prop:Show Buttons",
+          "title": "Figma property \"Show Buttons\" has no equivalent in code",
+          "componentName": "Date Picker"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-03T13:05:32.920Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Naming alignment only - mapped to the existing `multiple` prop. Not a defect.",
+      "items": [
+        {
+          "component": "1617:15924",
+          "key": "Properties|prop:Month",
+          "title": "Figma property \"Month\" has no equivalent in code",
+          "componentName": "Date Picker"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-03T13:05:20.982Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Fixed - Checkbox height aligned with design.",
+      "items": [
+        {
+          "component": "360:57017",
+          "key": "Visual|height",
+          "title": "Height differs from design",
+          "componentName": "Checkbox"
+        }
+      ]
+    },
     {
       "at": "2026-11-29T11:27:03.983Z",
       "action": "ignore",

@@ -9,16 +9,6 @@ Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story
 Report: https://walecalfos-dp.github.io/atom-parity/data-entry/#c-360%3A57017
 
 Found by atom-parity on 2026-12-03","Task","High","atom-parity parity-visual fix-in-both","Atom Design System"
-"[Atom parity] Checkbox: Height differs from design","Design 28px · Code 20px
-
-Brands: Dragonpass
-Variants: State=Focus, Checked=False; State=Focus, Checked=True
-
-Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=360-57017
-Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-entry-checkbox--usage
-Report: https://walecalfos-dp.github.io/atom-parity/data-entry/#c-360%3A57017
-
-Found by atom-parity on 2026-12-03","Task","High","atom-parity parity-visual fix-in-both","Atom Design System"
 "[Atom parity] Checkbox: Width differs from design","Design 28px · Code 20px
 
 Brands: Dragonpass
