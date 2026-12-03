@@ -1,6 +1,40 @@
 {
-  "generatedAt": "2026-12-03T13:08:36.765Z",
+  "generatedAt": "2026-12-03T13:08:40.938Z",
   "log": [
+    {
+      "at": "2026-12-03T13:06:15.622Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Out of scope - not planned for the Atom component library for now.",
+      "items": [
+        {
+          "component": "443:14487",
+          "key": "Naming|name",
+          "title": "Not found in Storybook",
+          "componentName": "Password Criteria"
+        }
+      ],
+      "checkName": "Data entry"
+    },
+    {
+      "at": "2026-12-03T13:06:06.779Z",
+      "action": "ignore",
+      "check": "layout",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Naming alignment only - expressed via `variant` + `borderStyle`. Not a defect.",
+      "items": [
+        {
+          "component": "3058:1805",
+          "key": "Properties|coverage",
+          "title": "4 of 4 variants can't be shown in code",
+          "componentName": "Divider"
+        }
+      ],
+      "checkName": "Layout"
+    },
     {
       "at": "2026-12-03T13:05:57.261Z",
       "action": "ignore",
