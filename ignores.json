@@ -3926,6 +3926,17 @@
       "by": "frontenddev.ai",
       "github": null,
       "at": "2026-12-03T13:05:38.779Z"
+    },
+    {
+      "check": "data-entry",
+      "component": "1617:15924",
+      "key": "Properties|prop:Show Pagination",
+      "title": "Figma property \"Show Pagination\" has no equivalent in code",
+      "componentName": "Date Picker",
+      "reason": "Naming alignment only - pagination is driven by the calendar configuration. Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-12-03T13:05:44.271Z"
     }
   ]
 }
