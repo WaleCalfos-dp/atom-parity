@@ -1,6 +1,40 @@
 {
-  "generatedAt": "2026-12-03T13:07:24.723Z",
+  "generatedAt": "2026-12-03T13:07:56.975Z",
   "log": [
+    {
+      "at": "2026-12-03T13:05:38.779Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Fixed - added the `closeOnSelect` prop.",
+      "items": [
+        {
+          "component": "1617:15924",
+          "key": "Properties|prop:Show Buttons",
+          "title": "Figma property \"Show Buttons\" has no equivalent in code",
+          "componentName": "Date Picker"
+        }
+      ],
+      "checkName": "Data entry"
+    },
+    {
+      "at": "2026-12-03T13:05:32.920Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Naming alignment only - mapped to the existing `multiple` prop. Not a defect.",
+      "items": [
+        {
+          "component": "1617:15924",
+          "key": "Properties|prop:Month",
+          "title": "Figma property \"Month\" has no equivalent in code",
+          "componentName": "Date Picker"
+        }
+      ],
+      "checkName": "Data entry"
+    },
     {
       "at": "2026-12-03T13:05:28.077Z",
       "action": "ignore",
