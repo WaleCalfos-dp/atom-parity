@@ -5009,6 +5009,22 @@
           "componentName": "Password Criteria"
         }
       ]
+    },
+    {
+      "at": "2026-12-03T13:06:53.429Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Same component - implemented as Checkbox with the `rounded` prop.",
+      "items": [
+        {
+          "component": "13003:7342",
+          "key": "Naming|name",
+          "title": "Not found in Storybook",
+          "componentName": "Check Indicator"
+        }
+      ]
     }
   ]
 }

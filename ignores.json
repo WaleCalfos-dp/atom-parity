@@ -3981,6 +3981,17 @@
       "by": "frontenddev.ai",
       "github": null,
       "at": "2026-12-03T13:06:15.622Z"
+    },
+    {
+      "check": "data-entry",
+      "component": "13003:7342",
+      "key": "Naming|name",
+      "title": "Not found in Storybook",
+      "componentName": "Check Indicator",
+      "reason": "Same component - implemented as Checkbox with the `rounded` prop.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-12-03T13:06:53.429Z"
     }
   ]
 }
