@@ -4993,6 +4993,22 @@
           "componentName": "Divider"
         }
       ]
+    },
+    {
+      "at": "2026-12-03T13:06:15.622Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Out of scope - not planned for the Atom component library for now.",
+      "items": [
+        {
+          "component": "443:14487",
+          "key": "Naming|name",
+          "title": "Not found in Storybook",
+          "componentName": "Password Criteria"
+        }
+      ]
     }
   ]
 }

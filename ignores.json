@@ -3970,6 +3970,17 @@
       "by": "frontenddev.ai",
       "github": null,
       "at": "2026-12-03T13:06:06.779Z"
+    },
+    {
+      "check": "data-entry",
+      "component": "443:14487",
+      "key": "Naming|name",
+      "title": "Not found in Storybook",
+      "componentName": "Password Criteria",
+      "reason": "Out of scope - not planned for the Atom component library for now.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-12-03T13:06:15.622Z"
     }
   ]
 }
