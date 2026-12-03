@@ -9,16 +9,6 @@ Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story
 Report: https://walecalfos-dp.github.io/atom-parity/data-entry/#c-360%3A57017
 
 Found by atom-parity on 2026-12-03","Task","High","atom-parity parity-visual fix-in-both","Atom Design System"
-"[Atom parity] Checkbox: Width differs from design","Design 28px · Code 20px
-
-Brands: Dragonpass
-Variants: State=Focus, Checked=False; State=Focus, Checked=True
-
-Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=360-57017
-Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-entry-checkbox--usage
-Report: https://walecalfos-dp.github.io/atom-parity/data-entry/#c-360%3A57017
-
-Found by atom-parity on 2026-12-03","Task","Medium","atom-parity parity-visual fix-in-both","Atom Design System"
 "[Atom parity] Checkbox: A control shows no focus indicator","""Agree to terms and conditions"" label.adm-checkbox.adm-checkbox-checked looks the same with keyboard focus
 
 Brands: Dragonpass
@@ -29,20 +19,6 @@ Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story
 Report: https://walecalfos-dp.github.io/atom-parity/data-entry/#c-360%3A57017
 
 Found by atom-parity on 2026-12-03","Task","High","atom-parity parity-accessibility fix-in-code","Atom Design System"
-"[Atom parity] Date Picker: Figma property ""Style"" has no equivalent in code","Values: Filled Background, No Background, No Stroke
-
-Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=1617-15924
-Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-entry-calendarpicker--usage
-Report: https://walecalfos-dp.github.io/atom-parity/data-entry/#c-1617%3A15924
-
-Found by atom-parity on 2026-12-03","Task","High","atom-parity parity-properties fix-in-code","Atom Design System"
-"[Atom parity] Date Picker: 24 of 24 variants can't be shown in code","Type=Default, Month=Multiple, Style=Filled Background, Type=Today Selected, Type=Day Selected, Type=Date Range, Type=Selecting Range, Month=One, Style=No Background, Style=No Stroke
-
-Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=1617-15924
-Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-entry-calendarpicker--usage
-Report: https://walecalfos-dp.github.io/atom-parity/data-entry/#c-1617%3A15924
-
-Found by atom-parity on 2026-12-03","Task","Medium","atom-parity parity-properties fix-in-both","Atom Design System"
 "[Atom parity] Time Picker: Figma property ""Show Buttons"" has no equivalent in code","boolean property
 
 Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=15113-67057
