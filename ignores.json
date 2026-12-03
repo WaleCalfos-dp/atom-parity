@@ -3904,6 +3904,17 @@
       "by": "frontenddev.ai",
       "github": null,
       "at": "2026-12-03T13:05:28.077Z"
+    },
+    {
+      "check": "data-entry",
+      "component": "1617:15924",
+      "key": "Properties|prop:Month",
+      "title": "Figma property \"Month\" has no equivalent in code",
+      "componentName": "Date Picker",
+      "reason": "Naming alignment only - mapped to the existing `multiple` prop. Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-12-03T13:05:32.920Z"
     }
   ]
 }

@@ -4897,6 +4897,22 @@
           "componentName": "CTA with Content"
         }
       ]
+    },
+    {
+      "at": "2026-12-03T13:05:32.920Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Naming alignment only - mapped to the existing `multiple` prop. Not a defect.",
+      "items": [
+        {
+          "component": "1617:15924",
+          "key": "Properties|prop:Month",
+          "title": "Figma property \"Month\" has no equivalent in code",
+          "componentName": "Date Picker"
+        }
+      ]
     }
   ]
 }
