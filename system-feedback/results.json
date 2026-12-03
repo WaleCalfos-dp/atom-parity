@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-12-03T13:09:23.308Z",
-    "durationMs": 181360,
+    "generatedAt": "2026-12-03T13:13:07.665Z",
+    "durationMs": 138101,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -30,7 +30,7 @@
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
         "lastModified": "2026-12-02T15:30:58Z"
       },
-      "exportedAt": "2026-12-03T13:08:28.253Z",
+      "exportedAt": "2026-12-03T13:12:11.679Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -8735,27 +8735,20 @@
     "issues": []
   },
   "delta": {
-    "since": "2026-12-03T00:31:15.970Z",
-    "previousScore": 77,
+    "since": "2026-12-03T13:09:23.308Z",
+    "previousScore": 95,
     "newFails": [],
-    "fixed": [
-      {
-        "status": "fail",
-        "component": "Alert",
-        "title": "Figma property \"Show Button\" has no equivalent in code",
-        "category": "Properties",
-        "now": "ignored"
-      },
-      {
-        "status": "fail",
-        "component": "Journey Wizard",
-        "title": "Not found in Storybook",
-        "category": "Naming",
-        "now": "ignored"
-      }
-    ]
+    "fixed": []
   },
   "activity": [
+    {
+      "at": "2026-12-03T13:10:29.250Z",
+      "action": "run",
+      "check": "system-feedback",
+      "by": "frontenddev.ai",
+      "github": null,
+      "items": []
+    },
     {
       "at": "2026-12-03T13:05:57.261Z",
       "action": "ignore",
