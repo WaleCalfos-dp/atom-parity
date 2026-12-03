@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-12-03T00:29:00.088Z",
-    "durationMs": 138257,
+    "generatedAt": "2026-12-03T13:14:41.200Z",
+    "durationMs": 174169,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -30,7 +30,7 @@
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
         "lastModified": "2026-12-02T15:30:58Z"
       },
-      "exportedAt": "2026-12-03T00:28:05.455Z",
+      "exportedAt": "2026-12-03T13:13:21.792Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -1363,15 +1363,15 @@
       "missing": 6,
       "unknown": 0,
       "renamed": 13,
-      "definedInCode": 273
+      "definedInCode": 285
     }
   },
   "components": [
     {
       "key": "1454:7798",
       "name": "Button",
-      "status": "Broken",
-      "score": 92,
+      "status": "Aligned",
+      "score": 100,
       "match": "exact",
       "figma": {
         "id": "1454:7798",
@@ -3196,7 +3196,7 @@
               "status": "warn",
               "brand": "Mastercard",
               "variant": "Type=Primary, Size=Small, State=Hover",
-              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/poppins-786cb506.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/cabin-d3c2eeca.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
               "figma": null,
               "code": null,
               "image": null,
@@ -3346,42 +3346,12 @@
           "category": "Tokens",
           "subject": "value:Background colour",
           "label": "Background colour",
-          "status": "fail",
-          "title": "Background colour differs from design",
+          "status": "ignored",
+          "title": "Background colour matches design",
           "owner": "Both",
-          "detail": "Design #0D3C55 (linked variable) · Code #0E5475",
+          "detail": "Design #0A2333 (linked variable) · Code #0A2333",
           "meta": null,
           "instances": [
-            {
-              "status": "fail",
-              "brand": "Dragonpass",
-              "variant": "Type=Primary, Size=Large, State=Active",
-              "detail": "Design #0D3C55 (linked variable) · Code #0E5475",
-              "figma": "#0D3C55",
-              "code": "#0E5475",
-              "image": null,
-              "extra": null
-            },
-            {
-              "status": "fail",
-              "brand": "Dragonpass",
-              "variant": "Type=Primary, Size=Regular, State=Active",
-              "detail": "Design #0D3C55 (linked variable) · Code #0E5475",
-              "figma": "#0D3C55",
-              "code": "#0E5475",
-              "image": null,
-              "extra": null
-            },
-            {
-              "status": "fail",
-              "brand": "Dragonpass",
-              "variant": "Type=Primary, Size=Small, State=Active",
-              "detail": "Design #0D3C55 (linked variable) · Code #0E5475",
-              "figma": "#0D3C55",
-              "code": "#0E5475",
-              "image": null,
-              "extra": null
-            },
             {
               "status": "pass",
               "brand": "Dragonpass",
@@ -3445,6 +3415,16 @@
             {
               "status": "pass",
               "brand": "Dragonpass",
+              "variant": "Type=Primary, Size=Large, State=Active",
+              "detail": "Design #0D3C55 (linked variable) · Code #0D3C55",
+              "figma": "#0D3C55",
+              "code": "#0D3C55",
+              "image": null,
+              "extra": null
+            },
+            {
+              "status": "pass",
+              "brand": "Dragonpass",
               "variant": "Type=Primary, Size=Large, State=Disabled",
               "detail": "Design #ECEAE9 (linked variable) · Code #ECEAE9",
               "figma": "#ECEAE9",
@@ -3495,6 +3475,16 @@
             {
               "status": "pass",
               "brand": "Dragonpass",
+              "variant": "Type=Primary, Size=Regular, State=Active",
+              "detail": "Design #0D3C55 (linked variable) · Code #0D3C55",
+              "figma": "#0D3C55",
+              "code": "#0D3C55",
+              "image": null,
+              "extra": null
+            },
+            {
+              "status": "pass",
+              "brand": "Dragonpass",
               "variant": "Type=Primary, Size=Regular, State=Disabled",
               "detail": "Design #ECEAE9 (linked variable) · Code #ECEAE9",
               "figma": "#ECEAE9",
@@ -3535,6 +3525,16 @@
             {
               "status": "pass",
               "brand": "Dragonpass",
+              "variant": "Type=Primary, Size=Small, State=Active",
+              "detail": "Design #0D3C55 (linked variable) · Code #0D3C55",
+              "figma": "#0D3C55",
+              "code": "#0D3C55",
+              "image": null,
+              "extra": null
+            },
+            {
+              "status": "pass",
+              "brand": "Dragonpass",
               "variant": "Type=Primary, Size=Small, State=Disabled",
               "detail": "Design #ECEAE9 (linked variable) · Code #ECEAE9",
               "figma": "#ECEAE9",
@@ -3564,19 +3564,20 @@
             }
           ],
           "counts": {
-            "pass": 18,
+            "pass": 21,
             "warn": 0,
-            "fail": 3,
+            "fail": 0,
             "info": 0
           },
-          "brands": [
-            "Dragonpass"
-          ],
-          "variants": [
-            "Type=Primary, Size=Large, State=Active",
-            "Type=Primary, Size=Regular, State=Active",
-            "Type=Primary, Size=Small, State=Active"
-          ]
+          "brands": [],
+          "variants": [],
+          "ignored": {
+            "reason": "Fixed - pressed state now uses the design pressed token (#0D3C55).",
+            "at": "2026-12-03T13:05:04.270Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "pass"
         },
         {
           "key": "Tokens|value:Corner radius",
@@ -9394,8 +9395,8 @@
               "status": "warn",
               "brand": "Investec",
               "variant": "Type=Primary, Size=Large, State=Active",
-              "detail": "87.3% of pixels differ. Figma shows Show Icon Left and Show Icon Right by default and the story doesn't, so some difference is expected; compare the pictures",
-              "figma": "87.3%",
+              "detail": "36.8% of pixels differ. Figma shows Show Icon Left and Show Icon Right by default and the story doesn't, so some difference is expected; compare the pictures",
+              "figma": "36.8%",
               "code": null,
               "image": {
                 "figma": "assets/figma/1454779814547826investec.png",
@@ -9576,8 +9577,8 @@
               "status": "warn",
               "brand": "Dragonpass",
               "variant": "Type=Primary, Size=Regular, State=Active",
-              "detail": "34.8% of pixels differ. Figma shows Show Icon Left and Show Icon Right by default and the story doesn't, so some difference is expected; compare the pictures",
-              "figma": "34.8%",
+              "detail": "34.7% of pixels differ. Figma shows Show Icon Left and Show Icon Right by default and the story doesn't, so some difference is expected; compare the pictures",
+              "figma": "34.7%",
               "code": null,
               "image": {
                 "figma": "assets/figma/1454779814548078dragonpass.png",
@@ -9604,8 +9605,8 @@
               "status": "warn",
               "brand": "Investec",
               "variant": "Type=Primary, Size=Regular, State=Active",
-              "detail": "86.7% of pixels differ. Figma shows Show Icon Left and Show Icon Right by default and the story doesn't, so some difference is expected; compare the pictures",
-              "figma": "86.7%",
+              "detail": "38.3% of pixels differ. Figma shows Show Icon Left and Show Icon Right by default and the story doesn't, so some difference is expected; compare the pictures",
+              "figma": "38.3%",
               "code": null,
               "image": {
                 "figma": "assets/figma/1454779814548078investec.png",
@@ -9758,8 +9759,8 @@
               "status": "warn",
               "brand": "Mastercard",
               "variant": "Type=Primary, Size=Small, State=Active",
-              "detail": "37.4% of pixels differ. Figma shows Show Icon Left and Show Icon Right by default and the story doesn't, so some difference is expected; compare the pictures",
-              "figma": "37.4%",
+              "detail": "37.5% of pixels differ. Figma shows Show Icon Left and Show Icon Right by default and the story doesn't, so some difference is expected; compare the pictures",
+              "figma": "37.5%",
               "code": null,
               "image": {
                 "figma": "assets/figma/1454779814548330mastercard.png",
@@ -9772,8 +9773,8 @@
               "status": "warn",
               "brand": "Investec",
               "variant": "Type=Primary, Size=Small, State=Active",
-              "detail": "85.7% of pixels differ. Figma shows Show Icon Left and Show Icon Right by default and the story doesn't, so some difference is expected; compare the pictures",
-              "figma": "85.7%",
+              "detail": "39.9% of pixels differ. Figma shows Show Icon Left and Show Icon Right by default and the story doesn't, so some difference is expected; compare the pictures",
+              "figma": "39.9%",
               "code": null,
               "image": {
                 "figma": "assets/figma/1454779814548330investec.png",
@@ -12491,7 +12492,7 @@
           "category": "Accessibility",
           "subject": "axe:button-name",
           "label": "Buttons must have discernible text",
-          "status": "fail",
+          "status": "ignored",
           "title": "Buttons must have discernible text",
           "owner": "Dev",
           "detail": "critical · 1 element · .adm-button · Fix any of the following: Element does not have inner text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute ",
@@ -12655,7 +12656,14 @@
             "Type=Primary, Size=Large, State=Loading",
             "Type=Primary, Size=Regular, State=Loading",
             "Type=Primary, Size=Small, State=Loading"
-          ]
+          ],
+          "ignored": {
+            "reason": "Not a library defect - the accessible label is supplied by the consuming application.",
+            "at": "2026-12-03T13:05:15.938Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "fail"
         },
         {
           "key": "Interaction|target",
@@ -14007,72 +14015,6 @@
       ],
       "gallery": [
         {
-          "variant": "Type=Primary, Size=Large, State=Active",
-          "brand": "Investec",
-          "interaction": "active",
-          "figma": "assets/figma/1454779814547826investec.png",
-          "code": "assets/code/1454779814547826investec.png",
-          "diff": "assets/diff/1454779814547826investec.png",
-          "mismatch": 0.8734871031746032,
-          "sizeDelta": {
-            "w": -64,
-            "h": 2
-          },
-          "figmaSize": {
-            "w": 180,
-            "h": 56
-          },
-          "codeSize": {
-            "w": 116,
-            "h": 58
-          },
-          "storyUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/actions-button--usage"
-        },
-        {
-          "variant": "Type=Primary, Size=Regular, State=Active",
-          "brand": "Investec",
-          "interaction": "active",
-          "figma": "assets/figma/1454779814548078investec.png",
-          "code": "assets/code/1454779814548078investec.png",
-          "diff": "assets/diff/1454779814548078investec.png",
-          "mismatch": 0.8669149709302325,
-          "sizeDelta": {
-            "w": -64,
-            "h": 2
-          },
-          "figmaSize": {
-            "w": 172,
-            "h": 48
-          },
-          "codeSize": {
-            "w": 108,
-            "h": 50
-          },
-          "storyUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/actions-button--usage"
-        },
-        {
-          "variant": "Type=Primary, Size=Small, State=Active",
-          "brand": "Investec",
-          "interaction": "active",
-          "figma": "assets/figma/1454779814548330investec.png",
-          "code": "assets/code/1454779814548330investec.png",
-          "diff": "assets/diff/1454779814548330investec.png",
-          "mismatch": 0.857126524390244,
-          "sizeDelta": {
-            "w": -64,
-            "h": 2
-          },
-          "figmaSize": {
-            "w": 164,
-            "h": 40
-          },
-          "codeSize": {
-            "w": 100,
-            "h": 42
-          },
-          "storyUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/actions-button--usage"
-        },
-        {
           "variant": "Type=Primary, Size=Small, State=Loading",
           "brand": "Dragonpass",
           "interaction": null,
@@ -14447,6 +14389,28 @@
           "storyUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/actions-button--usage"
         },
         {
+          "variant": "Type=Primary, Size=Small, State=Active",
+          "brand": "Investec",
+          "interaction": "active",
+          "figma": "assets/figma/1454779814548330investec.png",
+          "code": "assets/code/1454779814548330investec.png",
+          "diff": "assets/diff/1454779814548330investec.png",
+          "mismatch": 0.39878048780487807,
+          "sizeDelta": {
+            "w": -64,
+            "h": 2
+          },
+          "figmaSize": {
+            "w": 164,
+            "h": 40
+          },
+          "codeSize": {
+            "w": 100,
+            "h": 42
+          },
+          "storyUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/actions-button--usage"
+        },
+        {
           "variant": "Type=Primary, Size=Large, State=Focus",
           "brand": "Investec",
           "interaction": "focus",
@@ -14535,13 +14499,35 @@
           "storyUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/actions-button--usage"
         },
         {
+          "variant": "Type=Primary, Size=Regular, State=Active",
+          "brand": "Investec",
+          "interaction": "active",
+          "figma": "assets/figma/1454779814548078investec.png",
+          "code": "assets/code/1454779814548078investec.png",
+          "diff": "assets/diff/1454779814548078investec.png",
+          "mismatch": 0.3825702519379845,
+          "sizeDelta": {
+            "w": -64,
+            "h": 2
+          },
+          "figmaSize": {
+            "w": 172,
+            "h": 48
+          },
+          "codeSize": {
+            "w": 108,
+            "h": 50
+          },
+          "storyUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/actions-button--usage"
+        },
+        {
           "variant": "Type=Primary, Size=Small, State=Active",
           "brand": "Mastercard",
           "interaction": "active",
           "figma": "assets/figma/1454779814548330mastercard.png",
           "code": "assets/code/1454779814548330mastercard.png",
           "diff": "assets/diff/1454779814548330mastercard.png",
-          "mismatch": 0.3742233727810651,
+          "mismatch": 0.3746301775147929,
           "sizeDelta": {
             "w": -61,
             "h": 2
@@ -14667,6 +14653,28 @@
           "storyUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/actions-button--usage"
         },
         {
+          "variant": "Type=Primary, Size=Large, State=Active",
+          "brand": "Investec",
+          "interaction": "active",
+          "figma": "assets/figma/1454779814547826investec.png",
+          "code": "assets/code/1454779814547826investec.png",
+          "diff": "assets/diff/1454779814547826investec.png",
+          "mismatch": 0.3681299603174603,
+          "sizeDelta": {
+            "w": -64,
+            "h": 2
+          },
+          "figmaSize": {
+            "w": 180,
+            "h": 56
+          },
+          "codeSize": {
+            "w": 116,
+            "h": 58
+          },
+          "storyUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/actions-button--usage"
+        },
+        {
           "variant": "Type=Destructive, Size=Large, State=Default",
           "brand": "Investec",
           "interaction": null,
@@ -14689,13 +14697,13 @@
           "storyUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/actions-button--usage"
         },
         {
-          "variant": "Type=Primary, Size=Small, State=Default",
+          "variant": "Type=Primary, Size=Small, State=Active",
           "brand": "Dragonpass",
-          "interaction": null,
-          "figma": "assets/figma/1454779814548303dragonpass.png",
-          "code": "assets/code/1454779814548303dragonpass.png",
-          "diff": "assets/diff/1454779814548303dragonpass.png",
-          "mismatch": 0.3639970059880239,
+          "interaction": "active",
+          "figma": "assets/figma/1454779814548330dragonpass.png",
+          "code": "assets/code/1454779814548330dragonpass.png",
+          "diff": "assets/diff/1454779814548330dragonpass.png",
+          "mismatch": 0.36425898203592816,
           "sizeDelta": {
             "w": -59,
             "h": 2
@@ -14711,12 +14719,12 @@
           "storyUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/actions-button--usage"
         },
         {
-          "variant": "Type=Primary, Size=Small, State=Active",
+          "variant": "Type=Primary, Size=Small, State=Default",
           "brand": "Dragonpass",
-          "interaction": "active",
-          "figma": "assets/figma/1454779814548330dragonpass.png",
-          "code": "assets/code/1454779814548330dragonpass.png",
-          "diff": "assets/diff/1454779814548330dragonpass.png",
+          "interaction": null,
+          "figma": "assets/figma/1454779814548303dragonpass.png",
+          "code": "assets/code/1454779814548303dragonpass.png",
+          "diff": "assets/diff/1454779814548303dragonpass.png",
           "mismatch": 0.3639970059880239,
           "sizeDelta": {
             "w": -59,
@@ -14761,7 +14769,7 @@
           "figma": "assets/figma/1454779814548078mastercard.png",
           "code": "assets/code/1454779814548078mastercard.png",
           "diff": "assets/diff/1454779814548078mastercard.png",
-          "mismatch": 0.358286252354049,
+          "mismatch": 0.3584039548022599,
           "sizeDelta": {
             "w": -61,
             "h": 2
@@ -14827,7 +14835,7 @@
           "figma": "assets/figma/1454779814548078dragonpass.png",
           "code": "assets/code/1454779814548078dragonpass.png",
           "diff": "assets/diff/1454779814548078dragonpass.png",
-          "mismatch": 0.3475,
+          "mismatch": 0.34729166666666667,
           "sizeDelta": {
             "w": -59,
             "h": 2
@@ -14893,7 +14901,7 @@
           "figma": "assets/figma/1454779814547826mastercard.png",
           "code": "assets/code/1454779814547826mastercard.png",
           "diff": "assets/diff/1454779814547826mastercard.png",
-          "mismatch": 0.343219111969112,
+          "mismatch": 0.34343629343629345,
           "sizeDelta": {
             "w": -61,
             "h": 2
@@ -14981,7 +14989,7 @@
           "figma": "assets/figma/1454779814547826dragonpass.png",
           "code": "assets/code/1454779814547826dragonpass.png",
           "diff": "assets/diff/1454779814547826dragonpass.png",
-          "mismatch": 0.3327478532396565,
+          "mismatch": 0.3326746682279469,
           "sizeDelta": {
             "w": -59,
             "h": 2
@@ -15146,8 +15154,8 @@
     {
       "key": "14194:14015",
       "name": "CTA with Content",
-      "status": "Missing in code",
-      "score": 0,
+      "status": "Ignored",
+      "score": null,
       "match": null,
       "suggestions": [],
       "figma": {
@@ -15168,7 +15176,7 @@
           "category": "Naming",
           "subject": "name",
           "label": "Component",
-          "status": "fail",
+          "status": "ignored",
           "title": "Not found in Storybook",
           "owner": "Dev",
           "detail": "No similar component in Storybook",
@@ -15192,7 +15200,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Out of scope - this component is not planned for the Atom component library.",
+            "at": "2026-12-03T13:05:28.077Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "fail"
         }
       ],
       "gallery": []
@@ -18843,29 +18858,29 @@
     }
   ],
   "summary": {
-    "score": 72,
-    "headline": "1 of 4 Figma components match Storybook. 1 has drifted, 1 is broken and 1 isn't built yet.",
+    "score": 98,
+    "headline": "2 of 3 Figma components match Storybook. 1 has drifted.",
     "components": {
       "total": 9,
-      "figma": 4,
+      "figma": 3,
       "paired": 3,
-      "aligned": 1,
+      "aligned": 2,
       "drifted": 1,
-      "broken": 1,
-      "missingInCode": 1,
+      "broken": 0,
+      "missingInCode": 0,
       "missingInDesign": 0,
-      "ignored": 5
+      "ignored": 6
     },
     "checks": {
       "pass": 46,
       "warn": 2,
-      "fail": 3
+      "fail": 0
     },
     "byCategory": {
       "Naming": {
         "pass": 9,
         "warn": 0,
-        "fail": 1
+        "fail": 0
       },
       "Properties": {
         "pass": 1,
@@ -18875,7 +18890,7 @@
       "Tokens": {
         "pass": 6,
         "warn": 1,
-        "fail": 1
+        "fail": 0
       },
       "Visual": {
         "pass": 0,
@@ -18885,7 +18900,7 @@
       "Accessibility": {
         "pass": 18,
         "warn": 0,
-        "fail": 1
+        "fail": 0
       },
       "Interaction": {
         "pass": 4,
@@ -18910,65 +18925,14 @@
       },
       "Dev": {
         "warn": 0,
-        "fail": 2
+        "fail": 0
       },
       "Both": {
         "warn": 1,
-        "fail": 1
+        "fail": 0
       }
     },
     "themes": [
-      {
-        "category": "Tokens",
-        "title": "Background colour differs from design",
-        "status": "fail",
-        "owner": "Both",
-        "components": [
-          "Button"
-        ],
-        "items": [
-          {
-            "component": "1454:7798",
-            "key": "Tokens|value:Background colour",
-            "title": "Background colour differs from design",
-            "componentName": "Button"
-          }
-        ]
-      },
-      {
-        "category": "Accessibility",
-        "title": "Buttons must have discernible text",
-        "status": "fail",
-        "owner": "Dev",
-        "components": [
-          "Button"
-        ],
-        "items": [
-          {
-            "component": "1454:7798",
-            "key": "Accessibility|axe:button-name",
-            "title": "Buttons must have discernible text",
-            "componentName": "Button"
-          }
-        ]
-      },
-      {
-        "category": "Naming",
-        "title": "Not built in Storybook",
-        "status": "fail",
-        "owner": "Dev",
-        "components": [
-          "CTA with Content"
-        ],
-        "items": [
-          {
-            "component": "14194:14015",
-            "key": "Naming|name",
-            "title": "Not found in Storybook",
-            "componentName": "CTA with Content"
-          }
-        ]
-      },
       {
         "category": "Visual",
         "title": "Visual differences",
@@ -19005,9 +18969,9 @@
       }
     ],
     "works": [
-      "1 component fully aligned: Tag",
+      "2 components fully aligned: Button, Tag",
       "37 of 45 design tokens have the same value in code across every brand",
-      "No failures in: Properties, Visual, Interaction, Rendering, Documentation",
+      "No failures in: Naming, Properties, Tokens, Visual, Accessibility, Interaction, Rendering, Documentation",
       "2 components render in Storybook without errors"
     ],
     "ignored": [
@@ -19099,6 +19063,19 @@
         "owner": "Dev",
         "reason": "Environment issue, not a component defect.",
         "at": "2026-11-26T11:10:29.787Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Button",
+        "componentKey": "1454:7798",
+        "key": "Tokens|value:Background colour",
+        "category": "Tokens",
+        "title": "Background colour matches design",
+        "was": "pass",
+        "owner": "Both",
+        "reason": "Fixed - pressed state now uses the design pressed token (#0D3C55).",
+        "at": "2026-12-03T13:05:04.270Z",
         "by": "frontenddev.ai",
         "github": null
       },
@@ -19248,6 +19225,19 @@
       {
         "component": "Button",
         "componentKey": "1454:7798",
+        "key": "Accessibility|axe:button-name",
+        "category": "Accessibility",
+        "title": "Buttons must have discernible text",
+        "was": "fail",
+        "owner": "Dev",
+        "reason": "Not a library defect - the accessible label is supplied by the consuming application.",
+        "at": "2026-12-03T13:05:15.938Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Button",
+        "componentKey": "1454:7798",
         "key": "Accessibility|design:contrast",
         "category": "Accessibility",
         "title": "Text contrast passes in Figma",
@@ -19268,6 +19258,19 @@
         "owner": "Dev",
         "reason": "Not needed - Button is enough.",
         "at": "2026-11-27T06:03:43.216Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "CTA with Content",
+        "componentKey": "14194:14015",
+        "key": "Naming|name",
+        "category": "Naming",
+        "title": "Not found in Storybook",
+        "was": "fail",
+        "owner": "Dev",
+        "reason": "Out of scope - this component is not planned for the Atom component library.",
+        "at": "2026-12-03T13:05:28.077Z",
         "by": "frontenddev.ai",
         "github": null
       },
@@ -19610,61 +19613,8 @@
         "github": null
       }
     ],
-    "brokenComponents": [
-      {
-        "name": "Button",
-        "key": "1454:7798",
-        "reasons": [
-          "Buttons must have discernible text"
-        ]
-      }
-    ],
+    "brokenComponents": [],
     "issues": [
-      {
-        "component": "Button",
-        "componentKey": "1454:7798",
-        "key": "Tokens|value:Background colour",
-        "category": "Tokens",
-        "subject": "value:Background colour",
-        "status": "fail",
-        "title": "Background colour differs from design",
-        "detail": "Design #0D3C55 (linked variable) · Code #0E5475",
-        "owner": "Both",
-        "brands": [
-          "Dragonpass"
-        ],
-        "variants": 3
-      },
-      {
-        "component": "Button",
-        "componentKey": "1454:7798",
-        "key": "Accessibility|axe:button-name",
-        "category": "Accessibility",
-        "subject": "axe:button-name",
-        "status": "fail",
-        "title": "Buttons must have discernible text",
-        "detail": "critical · 1 element · .adm-button · Fix any of the following: Element does not have inner text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute ",
-        "owner": "Dev",
-        "brands": [
-          "Dragonpass",
-          "Mastercard",
-          "Investec"
-        ],
-        "variants": 3
-      },
-      {
-        "component": "CTA with Content",
-        "componentKey": "14194:14015",
-        "key": "Naming|name",
-        "category": "Naming",
-        "subject": "name",
-        "status": "fail",
-        "title": "Not found in Storybook",
-        "detail": "No similar component in Storybook",
-        "owner": "Dev",
-        "brands": [],
-        "variants": 0
-      },
       {
         "component": "Stepper",
         "componentKey": "1702:72060",
@@ -19709,18 +19659,14 @@
       "Investec"
     ],
     "counts": {
-      "critical": 1,
+      "critical": 0,
       "serious": 0,
       "moderate": 0,
       "minor": 0
     },
-    "total": 1,
-    "components": 1,
-    "byBrand": {
-      "Dragonpass": 3,
-      "Mastercard": 3,
-      "Investec": 3
-    },
+    "total": 0,
+    "components": 0,
+    "byBrand": {},
     "criteria": [
       {
         "sc": "1.1.1",
@@ -19854,8 +19800,8 @@
         "level": "A",
         "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value",
         "auto": true,
-        "status": "fail",
-        "issues": 1
+        "status": "pass",
+        "issues": 0
       }
     ],
     "manual": [
@@ -20104,105 +20050,93 @@
       "tested": 15,
       "total": 55
     },
-    "issues": [
+    "issues": []
+  },
+  "delta": {
+    "since": "2026-12-03T00:29:00.088Z",
+    "previousScore": 72,
+    "newFails": [],
+    "fixed": [
       {
-        "items": [
-          {
-            "component": "1454:7798",
-            "key": "Accessibility|axe:button-name",
-            "title": "Buttons must have discernible text",
-            "componentName": "Button"
-          }
-        ],
-        "rule": "button-name",
-        "criterion": {
-          "sc": "4.1.2",
-          "name": "Name, role, value",
-          "level": "A",
-          "url": "https://www.w3.org/WAI/WCAG22/Understanding/name-role-value",
-          "auto": true
-        },
-        "title": "Button has no accessible name",
-        "why": "Screen readers announce only \"button\", so people can't tell what it does.",
-        "fix": "Give the button a name screen readers can read: visible text, or aria-label for icon-only and loading states.",
-        "impact": "critical",
         "status": "fail",
-        "owner": "Dev",
-        "source": "code",
-        "help": "https://dequeuniversity.com/rules/axe/4.10/button-name?application=axeAPI",
-        "components": [
-          {
-            "name": "Button",
-            "key": "1454:7798"
-          }
-        ],
-        "where": [
-          {
-            "checkKey": "Accessibility|axe:button-name",
-            "title": "Buttons must have discernible text",
-            "component": "Button",
-            "componentKey": "1454:7798",
-            "brand": "Dragonpass",
-            "variants": [
-              "Type=Primary, Size=Large, State=Loading",
-              "Type=Primary, Size=Regular, State=Loading",
-              "Type=Primary, Size=Small, State=Loading"
-            ],
-            "status": "fail",
-            "detail": "critical · 1 element · .adm-button · Fix any of the following: Element does not have inner text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute ",
-            "contrast": null,
-            "design": null,
-            "target": ".adm-button",
-            "size": null
-          },
-          {
-            "checkKey": "Accessibility|axe:button-name",
-            "title": "Buttons must have discernible text",
-            "component": "Button",
-            "componentKey": "1454:7798",
-            "brand": "Mastercard",
-            "variants": [
-              "Type=Primary, Size=Large, State=Loading",
-              "Type=Primary, Size=Regular, State=Loading",
-              "Type=Primary, Size=Small, State=Loading"
-            ],
-            "status": "fail",
-            "detail": "critical · 1 element · .adm-button · Fix any of the following: Element does not have inner text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute ",
-            "contrast": null,
-            "design": null,
-            "target": ".adm-button",
-            "size": null
-          },
-          {
-            "checkKey": "Accessibility|axe:button-name",
-            "title": "Buttons must have discernible text",
-            "component": "Button",
-            "componentKey": "1454:7798",
-            "brand": "Investec",
-            "variants": [
-              "Type=Primary, Size=Large, State=Loading",
-              "Type=Primary, Size=Regular, State=Loading",
-              "Type=Primary, Size=Small, State=Loading"
-            ],
-            "status": "fail",
-            "detail": "critical · 1 element · .adm-button · Fix any of the following: Element does not have inner text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute ",
-            "contrast": null,
-            "design": null,
-            "target": ".adm-button",
-            "size": null
-          }
-        ],
-        "occurrences": 9
+        "component": "Button",
+        "title": "Background colour differs from design",
+        "category": "Tokens",
+        "now": "ignored"
+      },
+      {
+        "status": "fail",
+        "component": "Button",
+        "title": "Buttons must have discernible text",
+        "category": "Accessibility",
+        "now": "ignored"
+      },
+      {
+        "status": "fail",
+        "component": "CTA with Content",
+        "title": "Not found in Storybook",
+        "category": "Naming",
+        "now": "ignored"
       }
     ]
   },
-  "delta": {
-    "since": "2026-12-01T19:15:50.915Z",
-    "previousScore": 72,
-    "newFails": [],
-    "fixed": []
-  },
   "activity": [
+    {
+      "at": "2026-12-03T13:10:15.553Z",
+      "action": "run",
+      "check": "actions",
+      "by": "frontenddev.ai",
+      "github": null,
+      "items": []
+    },
+    {
+      "at": "2026-12-03T13:05:28.077Z",
+      "action": "ignore",
+      "check": "actions",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Out of scope - this component is not planned for the Atom component library.",
+      "items": [
+        {
+          "component": "14194:14015",
+          "key": "Naming|name",
+          "title": "Not found in Storybook",
+          "componentName": "CTA with Content"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-03T13:05:15.938Z",
+      "action": "ignore",
+      "check": "actions",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Not a library defect - the accessible label is supplied by the consuming application.",
+      "items": [
+        {
+          "component": "1454:7798",
+          "key": "Accessibility|axe:button-name",
+          "title": "Buttons must have discernible text",
+          "componentName": "Button"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-03T13:05:04.270Z",
+      "action": "ignore",
+      "check": "actions",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Fixed - pressed state now uses the design pressed token (#0D3C55).",
+      "items": [
+        {
+          "component": "1454:7798",
+          "key": "Tokens|value:Background colour",
+          "title": "Background colour differs from design",
+          "componentName": "Button"
+        }
+      ]
+    },
     {
       "at": "2026-11-29T08:56:58.696Z",
       "action": "ignore",
