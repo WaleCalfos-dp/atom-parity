@@ -1,6 +1,244 @@
 {
-  "generatedAt": "2026-12-03T13:08:41.866Z",
+  "generatedAt": "2026-12-03T13:08:52.928Z",
   "log": [
+    {
+      "at": "2026-12-03T13:07:20.461Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Not implemented on purpose - not required by any current use case.",
+      "items": [
+        {
+          "component": "1617:15924",
+          "key": "Properties|prop:Style",
+          "title": "Figma property \"Style\" has no equivalent in code",
+          "componentName": "Date Picker"
+        }
+      ],
+      "checkName": "Data entry"
+    },
+    {
+      "at": "2026-12-03T13:07:10.688Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Naming alignment only - same variants under different prop names. Not a defect.",
+      "items": [
+        {
+          "component": "1617:15924",
+          "key": "Properties|coverage",
+          "title": "24 of 24 variants can't be shown in code",
+          "componentName": "Date Picker"
+        }
+      ],
+      "checkName": "Data entry"
+    },
+    {
+      "at": "2026-12-03T13:07:00.517Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Fixed - Checkbox width aligned with design.",
+      "items": [
+        {
+          "component": "360:57017",
+          "key": "Visual|width",
+          "title": "Width differs from design",
+          "componentName": "Checkbox"
+        }
+      ],
+      "checkName": "Data entry"
+    },
+    {
+      "at": "2026-12-03T13:06:53.429Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Same component - implemented as Checkbox with the `rounded` prop.",
+      "items": [
+        {
+          "component": "13003:7342",
+          "key": "Naming|name",
+          "title": "Not found in Storybook",
+          "componentName": "Check Indicator"
+        }
+      ],
+      "checkName": "Data entry"
+    },
+    {
+      "at": "2026-12-03T13:06:15.622Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Out of scope - not planned for the Atom component library for now.",
+      "items": [
+        {
+          "component": "443:14487",
+          "key": "Naming|name",
+          "title": "Not found in Storybook",
+          "componentName": "Password Criteria"
+        }
+      ],
+      "checkName": "Data entry"
+    },
+    {
+      "at": "2026-12-03T13:06:06.779Z",
+      "action": "ignore",
+      "check": "layout",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Naming alignment only - expressed via `variant` + `borderStyle`. Not a defect.",
+      "items": [
+        {
+          "component": "3058:1805",
+          "key": "Properties|coverage",
+          "title": "4 of 4 variants can't be shown in code",
+          "componentName": "Divider"
+        }
+      ],
+      "checkName": "Layout"
+    },
+    {
+      "at": "2026-12-03T13:05:57.261Z",
+      "action": "ignore",
+      "check": "system-feedback",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Out of scope - template-level component, intentionally kept outside the Atom component library.",
+      "items": [
+        {
+          "component": "16012:24876",
+          "key": "Naming|name",
+          "title": "Not found in Storybook",
+          "componentName": "Journey Wizard"
+        }
+      ],
+      "checkName": "System feedback"
+    },
+    {
+      "at": "2026-12-03T13:05:50.865Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Not implemented on purpose - not required by any current use case.",
+      "items": [
+        {
+          "component": "1617:15924",
+          "key": "Properties|prop:Show Month and Year",
+          "title": "Figma property \"Show Month and Year\" has no equivalent in code",
+          "componentName": "Date Picker"
+        }
+      ],
+      "checkName": "Data entry"
+    },
+    {
+      "at": "2026-12-03T13:05:44.271Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Naming alignment only - pagination is driven by the calendar configuration. Not a defect.",
+      "items": [
+        {
+          "component": "1617:15924",
+          "key": "Properties|prop:Show Pagination",
+          "title": "Figma property \"Show Pagination\" has no equivalent in code",
+          "componentName": "Date Picker"
+        }
+      ],
+      "checkName": "Data entry"
+    },
+    {
+      "at": "2026-12-03T13:05:38.779Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Fixed - added the `closeOnSelect` prop.",
+      "items": [
+        {
+          "component": "1617:15924",
+          "key": "Properties|prop:Show Buttons",
+          "title": "Figma property \"Show Buttons\" has no equivalent in code",
+          "componentName": "Date Picker"
+        }
+      ],
+      "checkName": "Data entry"
+    },
+    {
+      "at": "2026-12-03T13:05:32.920Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Naming alignment only - mapped to the existing `multiple` prop. Not a defect.",
+      "items": [
+        {
+          "component": "1617:15924",
+          "key": "Properties|prop:Month",
+          "title": "Figma property \"Month\" has no equivalent in code",
+          "componentName": "Date Picker"
+        }
+      ],
+      "checkName": "Data entry"
+    },
+    {
+      "at": "2026-12-03T13:05:28.077Z",
+      "action": "ignore",
+      "check": "actions",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Out of scope - this component is not planned for the Atom component library.",
+      "items": [
+        {
+          "component": "14194:14015",
+          "key": "Naming|name",
+          "title": "Not found in Storybook",
+          "componentName": "CTA with Content"
+        }
+      ],
+      "checkName": "Actions"
+    },
+    {
+      "at": "2026-12-03T13:05:20.982Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Fixed - Checkbox height aligned with design.",
+      "items": [
+        {
+          "component": "360:57017",
+          "key": "Visual|height",
+          "title": "Height differs from design",
+          "componentName": "Checkbox"
+        }
+      ],
+      "checkName": "Data entry"
+    },
+    {
+      "at": "2026-12-03T13:05:15.938Z",
+      "action": "ignore",
+      "check": "actions",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Not a library defect - the accessible label is supplied by the consuming application.",
+      "items": [
+        {
+          "component": "1454:7798",
+          "key": "Accessibility|axe:button-name",
+          "title": "Buttons must have discernible text",
+          "componentName": "Button"
+        }
+      ],
+      "checkName": "Actions"
+    },
     {
       "at": "2026-12-03T13:05:10.290Z",
       "action": "ignore",
