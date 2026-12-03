@@ -4849,6 +4849,22 @@
           "componentName": "Alert"
         }
       ]
+    },
+    {
+      "at": "2026-12-03T13:05:15.938Z",
+      "action": "ignore",
+      "check": "actions",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Not a library defect - the accessible label is supplied by the consuming application.",
+      "items": [
+        {
+          "component": "1454:7798",
+          "key": "Accessibility|axe:button-name",
+          "title": "Buttons must have discernible text",
+          "componentName": "Button"
+        }
+      ]
     }
   ]
 }
