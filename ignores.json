@@ -4014,6 +4014,17 @@
       "by": "frontenddev.ai",
       "github": null,
       "at": "2026-12-03T13:07:10.688Z"
+    },
+    {
+      "check": "data-entry",
+      "component": "1617:15924",
+      "key": "Properties|prop:Style",
+      "title": "Figma property \"Style\" has no equivalent in code",
+      "componentName": "Date Picker",
+      "reason": "Not implemented on purpose - not required by any current use case.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-12-03T13:07:20.461Z"
     }
   ]
 }
