@@ -4977,6 +4977,22 @@
           "componentName": "Journey Wizard"
         }
       ]
+    },
+    {
+      "at": "2026-12-03T13:06:06.779Z",
+      "action": "ignore",
+      "check": "layout",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Naming alignment only - expressed via `variant` + `borderStyle`. Not a defect.",
+      "items": [
+        {
+          "component": "3058:1805",
+          "key": "Properties|coverage",
+          "title": "4 of 4 variants can't be shown in code",
+          "componentName": "Divider"
+        }
+      ]
     }
   ]
 }

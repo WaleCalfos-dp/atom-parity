@@ -3959,6 +3959,17 @@
       "by": "frontenddev.ai",
       "github": null,
       "at": "2026-12-03T13:05:57.261Z"
+    },
+    {
+      "check": "layout",
+      "component": "3058:1805",
+      "key": "Properties|coverage",
+      "title": "4 of 4 variants can't be shown in code",
+      "componentName": "Divider",
+      "reason": "Naming alignment only - expressed via `variant` + `borderStyle`. Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-12-03T13:06:06.779Z"
     }
   ]
 }
