@@ -3893,6 +3893,17 @@
       "by": "frontenddev.ai",
       "github": null,
       "at": "2026-12-03T13:05:20.982Z"
+    },
+    {
+      "check": "actions",
+      "component": "14194:14015",
+      "key": "Naming|name",
+      "title": "Not found in Storybook",
+      "componentName": "CTA with Content",
+      "reason": "Out of scope - this component is not planned for the Atom component library.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-12-03T13:05:28.077Z"
     }
   ]
 }

@@ -4881,6 +4881,22 @@
           "componentName": "Checkbox"
         }
       ]
+    },
+    {
+      "at": "2026-12-03T13:05:28.077Z",
+      "action": "ignore",
+      "check": "actions",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Out of scope - this component is not planned for the Atom component library.",
+      "items": [
+        {
+          "component": "14194:14015",
+          "key": "Naming|name",
+          "title": "Not found in Storybook",
+          "componentName": "CTA with Content"
+        }
+      ]
     }
   ]
 }
