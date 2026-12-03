@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T13:16:17.899Z",
+  "generatedAt": "2026-12-03T13:16:53.781Z",
   "entries": [
     {
       "id": "actions",
@@ -467,13 +467,9 @@
       "name": "Data display",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=12636-15608",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-12-03T00:35:26.026Z",
+      "ranAt": "2026-12-03T13:16:47.144Z",
       "ok": true,
       "history": [
-        {
-          "at": "2026-11-17T15:33:38.433Z",
-          "score": 22
-        },
         {
           "at": "2026-11-17T16:36:01.866Z",
           "score": 22
@@ -588,6 +584,10 @@
         },
         {
           "at": "2026-12-03T00:35:26.026Z",
+          "score": 88
+        },
+        {
+          "at": "2026-12-03T13:16:47.144Z",
           "score": 88
         }
       ],
