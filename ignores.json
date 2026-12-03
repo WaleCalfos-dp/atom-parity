@@ -3882,6 +3882,17 @@
       "by": "frontenddev.ai",
       "github": null,
       "at": "2026-12-03T13:05:15.938Z"
+    },
+    {
+      "check": "data-entry",
+      "component": "360:57017",
+      "key": "Visual|height",
+      "title": "Height differs from design",
+      "componentName": "Checkbox",
+      "reason": "Fixed - Checkbox height aligned with design.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-12-03T13:05:20.982Z"
     }
   ]
 }
