@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-12-03T13:08:41.835Z",
-    "durationMs": 182407,
+    "generatedAt": "2026-12-03T13:09:23.308Z",
+    "durationMs": 181360,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -30,7 +30,7 @@
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
         "lastModified": "2026-12-02T15:30:58Z"
       },
-      "exportedAt": "2026-12-03T13:07:35.308Z",
+      "exportedAt": "2026-12-03T13:08:28.253Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -3637,8 +3637,8 @@
     {
       "key": "16012:24876",
       "name": "Journey Wizard",
-      "status": "Missing in code",
-      "score": 0,
+      "status": "Ignored",
+      "score": null,
       "match": null,
       "suggestions": [
         {
@@ -3732,7 +3732,7 @@
           "category": "Naming",
           "subject": "name",
           "label": "Component",
-          "status": "fail",
+          "status": "ignored",
           "title": "Not found in Storybook",
           "owner": "Dev",
           "detail": "Possible matches: Business Components/Journey. Rename it, or add it to components.aliases.",
@@ -3756,7 +3756,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Out of scope - template-level component, intentionally kept outside the Atom component library.",
+            "at": "2026-12-03T13:05:57.261Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "fail"
         }
       ],
       "gallery": []
@@ -7492,29 +7499,29 @@
     }
   ],
   "summary": {
-    "score": 79,
-    "headline": "3 of 6 Figma components match Storybook. 2 have drifted and 1 isn't built yet.",
+    "score": 95,
+    "headline": "3 of 5 Figma components match Storybook. 2 have drifted.",
     "components": {
       "total": 11,
-      "figma": 6,
+      "figma": 5,
       "paired": 5,
       "aligned": 3,
       "drifted": 2,
       "broken": 0,
-      "missingInCode": 1,
+      "missingInCode": 0,
       "missingInDesign": 0,
-      "ignored": 5
+      "ignored": 6
     },
     "checks": {
       "pass": 29,
       "warn": 2,
-      "fail": 1
+      "fail": 0
     },
     "byCategory": {
       "Naming": {
         "pass": 13,
         "warn": 0,
-        "fail": 1
+        "fail": 0
       },
       "Properties": {
         "pass": 0,
@@ -7559,7 +7566,7 @@
       },
       "Dev": {
         "warn": 0,
-        "fail": 1
+        "fail": 0
       },
       "Both": {
         "warn": 0,
@@ -7567,23 +7574,6 @@
       }
     },
     "themes": [
-      {
-        "category": "Naming",
-        "title": "Not built in Storybook",
-        "status": "fail",
-        "owner": "Dev",
-        "components": [
-          "Journey Wizard"
-        ],
-        "items": [
-          {
-            "component": "16012:24876",
-            "key": "Naming|name",
-            "title": "Not found in Storybook",
-            "componentName": "Journey Wizard"
-          }
-        ]
-      },
       {
         "category": "Documentation",
         "title": "No description in Figma",
@@ -7612,7 +7602,7 @@
     "works": [
       "3 components fully aligned: Alert, Dialog, Tooltip",
       "37 of 45 design tokens have the same value in code across every brand",
-      "No failures in: Accessibility, Documentation"
+      "No failures in: Naming, Accessibility, Documentation"
     ],
     "ignored": [
       {
@@ -7976,6 +7966,19 @@
         "owner": "Both",
         "reason": "Reproducible on the code side via props or slots. Not a defect.",
         "at": "2026-11-29T08:55:23.714Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Journey Wizard",
+        "componentKey": "16012:24876",
+        "key": "Naming|name",
+        "category": "Naming",
+        "title": "Not found in Storybook",
+        "was": "fail",
+        "owner": "Dev",
+        "reason": "Out of scope - template-level component, intentionally kept outside the Atom component library.",
+        "at": "2026-12-03T13:05:57.261Z",
         "by": "frontenddev.ai",
         "github": null
       },
@@ -8346,19 +8349,6 @@
     ],
     "brokenComponents": [],
     "issues": [
-      {
-        "component": "Journey Wizard",
-        "componentKey": "16012:24876",
-        "key": "Naming|name",
-        "category": "Naming",
-        "subject": "name",
-        "status": "fail",
-        "title": "Not found in Storybook",
-        "detail": "Possible matches: Business Components/Journey. Rename it, or add it to components.aliases.",
-        "owner": "Dev",
-        "brands": [],
-        "variants": 0
-      },
       {
         "component": "Loading Indicator",
         "componentKey": "15577:80832",
@@ -8755,10 +8745,33 @@
         "title": "Figma property \"Show Button\" has no equivalent in code",
         "category": "Properties",
         "now": "ignored"
+      },
+      {
+        "status": "fail",
+        "component": "Journey Wizard",
+        "title": "Not found in Storybook",
+        "category": "Naming",
+        "now": "ignored"
       }
     ]
   },
   "activity": [
+    {
+      "at": "2026-12-03T13:05:57.261Z",
+      "action": "ignore",
+      "check": "system-feedback",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Out of scope - template-level component, intentionally kept outside the Atom component library.",
+      "items": [
+        {
+          "component": "16012:24876",
+          "key": "Naming|name",
+          "title": "Not found in Storybook",
+          "componentName": "Journey Wizard"
+        }
+      ]
+    },
     {
       "at": "2026-12-03T13:05:10.290Z",
       "action": "ignore",
