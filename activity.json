@@ -1,40 +1,6 @@
 {
-  "generatedAt": "2026-12-03T13:08:08.637Z",
+  "generatedAt": "2026-12-03T13:08:08.964Z",
   "log": [
-    {
-      "at": "2026-12-03T13:06:06.779Z",
-      "action": "ignore",
-      "check": "layout",
-      "by": "frontenddev.ai",
-      "github": null,
-      "reason": "Naming alignment only - expressed via `variant` + `borderStyle`. Not a defect.",
-      "items": [
-        {
-          "component": "3058:1805",
-          "key": "Properties|coverage",
-          "title": "4 of 4 variants can't be shown in code",
-          "componentName": "Divider"
-        }
-      ],
-      "checkName": "Layout"
-    },
-    {
-      "at": "2026-12-03T13:05:57.261Z",
-      "action": "ignore",
-      "check": "system-feedback",
-      "by": "frontenddev.ai",
-      "github": null,
-      "reason": "Out of scope - template-level component, intentionally kept outside the Atom component library.",
-      "items": [
-        {
-          "component": "16012:24876",
-          "key": "Naming|name",
-          "title": "Not found in Storybook",
-          "componentName": "Journey Wizard"
-        }
-      ],
-      "checkName": "System feedback"
-    },
     {
       "at": "2026-12-03T13:05:50.865Z",
       "action": "ignore",
