@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-12-03T00:39:57.828Z",
-    "durationMs": 96194,
+    "generatedAt": "2026-12-03T13:13:15.724Z",
+    "durationMs": 121637,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -30,7 +30,7 @@
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
         "lastModified": "2026-12-02T15:30:58Z"
       },
-      "exportedAt": "2026-12-03T00:39:02.715Z",
+      "exportedAt": "2026-12-03T13:12:23.820Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -1370,8 +1370,8 @@
     {
       "key": "3058:1805",
       "name": "Divider",
-      "status": "Drifted",
-      "score": 90,
+      "status": "Aligned",
+      "score": 100,
       "match": "exact",
       "figma": {
         "id": "3058:1805",
@@ -1689,7 +1689,7 @@
           "category": "Properties",
           "subject": "coverage",
           "label": "Variant coverage",
-          "status": "warn",
+          "status": "ignored",
           "title": "4 of 4 variants can't be shown in code",
           "owner": "Both",
           "detail": "Style=Solid, Subtle=No, Subtle=Yes, Style=Dashed",
@@ -1713,7 +1713,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Naming alignment only - expressed via `variant` + `borderStyle`. Not a defect.",
+            "at": "2026-12-03T13:06:06.779Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         }
       ],
       "gallery": [],
@@ -1783,22 +1790,22 @@
     }
   ],
   "summary": {
-    "score": 90,
-    "headline": "0 of 1 Figma components match Storybook. 1 has drifted.",
+    "score": 100,
+    "headline": "1 of 1 Figma components match Storybook.",
     "components": {
       "total": 2,
       "figma": 1,
       "paired": 1,
-      "aligned": 0,
-      "drifted": 1,
+      "aligned": 1,
+      "drifted": 0,
       "broken": 0,
       "missingInCode": 0,
       "missingInDesign": 0,
       "ignored": 1
     },
     "checks": {
-      "pass": 4,
-      "warn": 1,
+      "pass": 9,
+      "warn": 0,
       "fail": 0
     },
     "byCategory": {
@@ -1809,7 +1816,7 @@
       },
       "Properties": {
         "pass": 0,
-        "warn": 1,
+        "warn": 0,
         "fail": 0
       },
       "Tokens": {
@@ -1853,32 +1860,15 @@
         "fail": 0
       },
       "Both": {
-        "warn": 1,
+        "warn": 0,
         "fail": 0
       }
     },
-    "themes": [
-      {
-        "category": "Properties",
-        "title": "4 of 4 variants can't be shown in code",
-        "status": "warn",
-        "owner": "Both",
-        "components": [
-          "Divider"
-        ],
-        "items": [
-          {
-            "component": "3058:1805",
-            "key": "Properties|coverage",
-            "title": "4 of 4 variants can't be shown in code",
-            "componentName": "Divider"
-          }
-        ]
-      }
-    ],
+    "themes": [],
     "works": [
+      "1 component fully aligned: Divider",
       "37 of 45 design tokens have the same value in code across every brand",
-      "No failures in: Naming, Properties, Documentation"
+      "No failures in: Naming, Documentation"
     ],
     "ignored": [
       {
@@ -1921,6 +1911,19 @@
         "github": null
       },
       {
+        "component": "Divider",
+        "componentKey": "3058:1805",
+        "key": "Properties|coverage",
+        "category": "Properties",
+        "title": "4 of 4 variants can't be shown in code",
+        "was": "warn",
+        "owner": "Both",
+        "reason": "Naming alignment only - expressed via `variant` + `borderStyle`. Not a defect.",
+        "at": "2026-12-03T13:06:06.779Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
         "component": "Overlay",
         "componentKey": "3211:21394",
         "key": "Naming|name",
@@ -1935,21 +1938,7 @@
       }
     ],
     "brokenComponents": [],
-    "issues": [
-      {
-        "component": "Divider",
-        "componentKey": "3058:1805",
-        "key": "Properties|coverage",
-        "category": "Properties",
-        "subject": "coverage",
-        "status": "warn",
-        "title": "4 of 4 variants can't be shown in code",
-        "detail": "Style=Solid, Subtle=No, Subtle=Yes, Style=Dashed",
-        "owner": "Both",
-        "brands": [],
-        "variants": 0
-      }
-    ]
+    "issues": []
   },
   "a11y": {
     "ran": false,
@@ -2305,12 +2294,36 @@
     "issues": []
   },
   "delta": {
-    "since": "2026-12-01T19:25:57.950Z",
+    "since": "2026-12-03T00:39:57.828Z",
     "previousScore": 90,
     "newFails": [],
     "fixed": []
   },
   "activity": [
+    {
+      "at": "2026-12-03T13:10:53.156Z",
+      "action": "run",
+      "check": "layout",
+      "by": "frontenddev.ai",
+      "github": null,
+      "items": []
+    },
+    {
+      "at": "2026-12-03T13:06:06.779Z",
+      "action": "ignore",
+      "check": "layout",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Naming alignment only - expressed via `variant` + `borderStyle`. Not a defect.",
+      "items": [
+        {
+          "component": "3058:1805",
+          "key": "Properties|coverage",
+          "title": "4 of 4 variants can't be shown in code",
+          "componentName": "Divider"
+        }
+      ]
+    },
     {
       "at": "2026-11-29T08:48:40.284Z",
       "action": "ignore",

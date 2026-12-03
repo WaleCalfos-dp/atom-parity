@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T13:13:15.115Z",
+  "generatedAt": "2026-12-03T13:13:23.018Z",
   "entries": [
     {
       "id": "actions",
@@ -976,7 +976,7 @@
       "name": "Layout",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=12636-16264",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-12-03T00:39:57.828Z",
+      "ranAt": "2026-12-03T13:13:15.724Z",
       "ok": true,
       "history": [
         {
@@ -1090,14 +1090,18 @@
         {
           "at": "2026-12-03T00:39:57.828Z",
           "score": 90
+        },
+        {
+          "at": "2026-12-03T13:13:15.724Z",
+          "score": 100
         }
       ],
       "preview": null,
       "components": [
         {
           "name": "Divider",
-          "status": "Drifted",
-          "score": 90
+          "status": "Aligned",
+          "score": 100
         },
         {
           "name": "Overlay",
@@ -1105,14 +1109,14 @@
           "score": null
         }
       ],
-      "score": 90,
-      "headline": "0 of 1 Figma components match Storybook. 1 has drifted.",
+      "score": 100,
+      "headline": "1 of 1 Figma components match Storybook.",
       "counts": {
         "total": 2,
         "figma": 1,
         "paired": 1,
-        "aligned": 0,
-        "drifted": 1,
+        "aligned": 1,
+        "drifted": 0,
         "broken": 0,
         "missingInCode": 0,
         "missingInDesign": 0,
@@ -1125,10 +1129,8 @@
         "exportedAt": "2026-11-16T12:49:41.258Z",
         "stale": true
       },
-      "themes": [
-        "4 of 4 variants can't be shown in code"
-      ],
-      "ignored": 4,
+      "themes": [],
+      "ignored": 5,
       "place": {
         "group": "CORE COMPONENTS",
         "section": "LAYOUT",
@@ -1147,10 +1149,6 @@
         "scans": 0,
         "designChecks": 0,
         "top": []
-      },
-      "stale": {
-        "at": "2026-12-03T13:08:08.635Z",
-        "error": "Figma API 429: {\"status\":429,\"err\":\"Rate limit exceeded\"}"
       }
     },
     {
