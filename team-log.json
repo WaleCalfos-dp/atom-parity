@@ -4945,6 +4945,22 @@
           "componentName": "Date Picker"
         }
       ]
+    },
+    {
+      "at": "2026-12-03T13:05:50.865Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Not implemented on purpose - not required by any current use case.",
+      "items": [
+        {
+          "component": "1617:15924",
+          "key": "Properties|prop:Show Month and Year",
+          "title": "Figma property \"Show Month and Year\" has no equivalent in code",
+          "componentName": "Date Picker"
+        }
+      ]
     }
   ]
 }
