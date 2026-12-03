@@ -1,13 +1,15 @@
-## Atom parity: 77% match (+0 since last run)
+## Atom parity: 79% match (+2 since last run)
 
-2 of 6 Figma components match Storybook. 3 have drifted and 1 isn't built yet.
+3 of 6 Figma components match Storybook. 2 have drifted and 1 isn't built yet.
 
 | Aligned | Drifted | Broken | Not built | Not in Figma |
 |---|---|---|---|---|
-| 2 | 3 | 0 | 1 | 0 |
+| 3 | 2 | 0 | 1 | 0 |
+
+### 1 fixed
+- Alert: Figma property "Show Button" has no equivalent in code
 
 ### Biggest themes
-- 🔴 Figma property missing in code: 1 component (Dev)
 - 🔴 Not built in Storybook: 1 component (Dev)
 - 🟠 No description in Figma: 2 components (Design)
 

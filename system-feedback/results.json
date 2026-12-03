@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-12-03T00:31:15.970Z",
-    "durationMs": 135850,
+    "generatedAt": "2026-12-03T13:08:41.835Z",
+    "durationMs": 182407,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -30,7 +30,7 @@
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
         "lastModified": "2026-12-02T15:30:58Z"
       },
-      "exportedAt": "2026-12-03T00:30:31.600Z",
+      "exportedAt": "2026-12-03T13:07:35.308Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -1370,8 +1370,8 @@
     {
       "key": "1151:40938",
       "name": "Alert",
-      "status": "Drifted",
-      "score": 86,
+      "status": "Aligned",
+      "score": 100,
       "match": "exact",
       "figma": {
         "id": "1151:40938",
@@ -1386,7 +1386,7 @@
       },
       "code": {
         "title": "System Feedback/Alert",
-        "stories": 5,
+        "stories": 6,
         "story": "system-feedback-alert--usage",
         "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/system-feedback-alert--usage"
       },
@@ -1568,6 +1568,11 @@
             "name": "customIcon",
             "type": "other",
             "options": []
+          },
+          {
+            "name": "buttonText",
+            "type": "other",
+            "options": []
           }
         ]
       },
@@ -1739,7 +1744,7 @@
           "category": "Properties",
           "subject": "prop:Show Button",
           "label": "Property \"Show Button\"",
-          "status": "fail",
+          "status": "ignored",
           "title": "Figma property \"Show Button\" has no equivalent in code",
           "owner": "Dev",
           "detail": "boolean property",
@@ -1763,7 +1768,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Fixed - added the `buttonText` prop.",
+            "at": "2026-12-03T13:05:10.290Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "fail"
         },
         {
           "key": "Naming|prop:Show Title",
@@ -2146,14 +2158,14 @@
           "status": "ignored",
           "title": "Code has props with no Figma property",
           "owner": "Design",
-          "detail": "content, variant, showClose, showIcon, showShadow, duration, alertId, customIcon",
+          "detail": "content, variant, showClose, showIcon, showShadow, duration, alertId, customIcon, buttonText",
           "meta": null,
           "instances": [
             {
               "status": "warn",
               "brand": null,
               "variant": null,
-              "detail": "content, variant, showClose, showIcon, showShadow, duration, alertId, customIcon",
+              "detail": "content, variant, showClose, showIcon, showShadow, duration, alertId, customIcon, buttonText",
               "figma": null,
               "code": null,
               "image": null,
@@ -7480,14 +7492,14 @@
     }
   ],
   "summary": {
-    "score": 77,
-    "headline": "2 of 6 Figma components match Storybook. 3 have drifted and 1 isn't built yet.",
+    "score": 79,
+    "headline": "3 of 6 Figma components match Storybook. 2 have drifted and 1 isn't built yet.",
     "components": {
       "total": 11,
       "figma": 6,
       "paired": 5,
-      "aligned": 2,
-      "drifted": 3,
+      "aligned": 3,
+      "drifted": 2,
       "broken": 0,
       "missingInCode": 1,
       "missingInDesign": 0,
@@ -7496,7 +7508,7 @@
     "checks": {
       "pass": 29,
       "warn": 2,
-      "fail": 2
+      "fail": 1
     },
     "byCategory": {
       "Naming": {
@@ -7507,7 +7519,7 @@
       "Properties": {
         "pass": 0,
         "warn": 0,
-        "fail": 1
+        "fail": 0
       },
       "Tokens": {
         "pass": 0,
@@ -7547,7 +7559,7 @@
       },
       "Dev": {
         "warn": 0,
-        "fail": 2
+        "fail": 1
       },
       "Both": {
         "warn": 0,
@@ -7555,23 +7567,6 @@
       }
     },
     "themes": [
-      {
-        "category": "Properties",
-        "title": "Figma property missing in code",
-        "status": "fail",
-        "owner": "Dev",
-        "components": [
-          "Alert"
-        ],
-        "items": [
-          {
-            "component": "1151:40938",
-            "key": "Properties|prop:Show Button",
-            "title": "Figma property \"Show Button\" has no equivalent in code",
-            "componentName": "Alert"
-          }
-        ]
-      },
       {
         "category": "Naming",
         "title": "Not built in Storybook",
@@ -7615,7 +7610,7 @@
       }
     ],
     "works": [
-      "2 components fully aligned: Dialog, Tooltip",
+      "3 components fully aligned: Alert, Dialog, Tooltip",
       "37 of 45 design tokens have the same value in code across every brand",
       "No failures in: Accessibility, Documentation"
     ],
@@ -7630,6 +7625,19 @@
         "owner": "Dev",
         "reason": "Show/hide is driven by slots/children in code, not a boolean prop. Not a defect.",
         "at": "2026-11-25T14:59:43.593Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Alert",
+        "componentKey": "1151:40938",
+        "key": "Properties|prop:Show Button",
+        "category": "Properties",
+        "title": "Figma property \"Show Button\" has no equivalent in code",
+        "was": "fail",
+        "owner": "Dev",
+        "reason": "Fixed - added the `buttonText` prop.",
+        "at": "2026-12-03T13:05:10.290Z",
         "by": "frontenddev.ai",
         "github": null
       },
@@ -8339,19 +8347,6 @@
     "brokenComponents": [],
     "issues": [
       {
-        "component": "Alert",
-        "componentKey": "1151:40938",
-        "key": "Properties|prop:Show Button",
-        "category": "Properties",
-        "subject": "prop:Show Button",
-        "status": "fail",
-        "title": "Figma property \"Show Button\" has no equivalent in code",
-        "detail": "boolean property",
-        "owner": "Dev",
-        "brands": [],
-        "variants": 0
-      },
-      {
         "component": "Journey Wizard",
         "componentKey": "16012:24876",
         "key": "Naming|name",
@@ -8750,12 +8745,36 @@
     "issues": []
   },
   "delta": {
-    "since": "2026-12-01T19:17:58.904Z",
+    "since": "2026-12-03T00:31:15.970Z",
     "previousScore": 77,
     "newFails": [],
-    "fixed": []
+    "fixed": [
+      {
+        "status": "fail",
+        "component": "Alert",
+        "title": "Figma property \"Show Button\" has no equivalent in code",
+        "category": "Properties",
+        "now": "ignored"
+      }
+    ]
   },
   "activity": [
+    {
+      "at": "2026-12-03T13:05:10.290Z",
+      "action": "ignore",
+      "check": "system-feedback",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Fixed - added the `buttonText` prop.",
+      "items": [
+        {
+          "component": "1151:40938",
+          "key": "Properties|prop:Show Button",
+          "title": "Figma property \"Show Button\" has no equivalent in code",
+          "componentName": "Alert"
+        }
+      ]
+    },
     {
       "at": "2026-11-29T09:09:45.659Z",
       "action": "run",

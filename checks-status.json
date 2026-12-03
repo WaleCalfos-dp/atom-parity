@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T13:08:47.599Z",
+  "generatedAt": "2026-12-03T13:08:59.812Z",
   "entries": [
     {
       "id": "actions",
@@ -247,13 +247,9 @@
       "name": "System feedback",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=12636-15503",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-12-03T00:31:15.970Z",
+      "ranAt": "2026-12-03T13:08:41.835Z",
       "ok": true,
       "history": [
-        {
-          "at": "2026-11-17T14:59:07.108Z",
-          "score": 14
-        },
         {
           "at": "2026-11-17T15:29:06.038Z",
           "score": 19
@@ -369,14 +365,18 @@
         {
           "at": "2026-12-03T00:31:15.970Z",
           "score": 77
+        },
+        {
+          "at": "2026-12-03T13:08:41.835Z",
+          "score": 79
         }
       ],
       "preview": null,
       "components": [
         {
           "name": "Alert",
-          "status": "Drifted",
-          "score": 86
+          "status": "Aligned",
+          "score": 100
         },
         {
           "name": "Dialog",
@@ -429,14 +429,14 @@
           "score": 100
         }
       ],
-      "score": 77,
-      "headline": "2 of 6 Figma components match Storybook. 3 have drifted and 1 isn't built yet.",
+      "score": 79,
+      "headline": "3 of 6 Figma components match Storybook. 2 have drifted and 1 isn't built yet.",
       "counts": {
         "total": 11,
         "figma": 6,
         "paired": 5,
-        "aligned": 2,
-        "drifted": 3,
+        "aligned": 3,
+        "drifted": 2,
         "broken": 0,
         "missingInCode": 1,
         "missingInDesign": 0,
@@ -444,17 +444,16 @@
       },
       "previousScore": 77,
       "newFails": 0,
-      "fixed": 0,
+      "fixed": 1,
       "tokenSource": {
         "exportedAt": "2026-11-16T12:49:41.258Z",
         "stale": true
       },
       "themes": [
-        "Figma property missing in code",
         "Not built in Storybook",
         "No description in Figma"
       ],
-      "ignored": 55,
+      "ignored": 56,
       "place": {
         "group": "CORE COMPONENTS",
         "section": "SYSTEM FEEDBACK",
