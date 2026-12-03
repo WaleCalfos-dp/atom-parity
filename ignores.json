@@ -3992,6 +3992,17 @@
       "by": "frontenddev.ai",
       "github": null,
       "at": "2026-12-03T13:06:53.429Z"
+    },
+    {
+      "check": "data-entry",
+      "component": "360:57017",
+      "key": "Visual|width",
+      "title": "Width differs from design",
+      "componentName": "Checkbox",
+      "reason": "Fixed - Checkbox width aligned with design.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-12-03T13:07:00.517Z"
     }
   ]
 }
