@@ -1,6 +1,23 @@
 {
-  "generatedAt": "2026-12-03T13:07:24.216Z",
+  "generatedAt": "2026-12-03T13:07:24.911Z",
   "log": [
+    {
+      "at": "2026-12-03T13:05:20.982Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Fixed - Checkbox height aligned with design.",
+      "items": [
+        {
+          "component": "360:57017",
+          "key": "Visual|height",
+          "title": "Height differs from design",
+          "componentName": "Checkbox"
+        }
+      ],
+      "checkName": "Data entry"
+    },
     {
       "at": "2026-12-03T13:05:15.938Z",
       "action": "ignore",
