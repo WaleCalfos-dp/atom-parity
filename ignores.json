@@ -3860,6 +3860,17 @@
       "by": "frontenddev.ai",
       "github": null,
       "at": "2026-12-03T13:05:04.270Z"
+    },
+    {
+      "check": "system-feedback",
+      "component": "1151:40938",
+      "key": "Properties|prop:Show Button",
+      "title": "Figma property \"Show Button\" has no equivalent in code",
+      "componentName": "Alert",
+      "reason": "Fixed - added the `buttonText` prop.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-12-03T13:05:10.290Z"
     }
   ]
 }
