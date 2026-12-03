@@ -1,23 +1,6 @@
 {
-  "generatedAt": "2026-12-03T13:12:07.542Z",
+  "generatedAt": "2026-12-03T13:12:15.637Z",
   "log": [
-    {
-      "at": "2026-12-03T13:07:10.688Z",
-      "action": "ignore",
-      "check": "data-entry",
-      "by": "frontenddev.ai",
-      "github": null,
-      "reason": "Naming alignment only - same variants under different prop names. Not a defect.",
-      "items": [
-        {
-          "component": "1617:15924",
-          "key": "Properties|coverage",
-          "title": "24 of 24 variants can't be shown in code",
-          "componentName": "Date Picker"
-        }
-      ],
-      "checkName": "Data entry"
-    },
     {
       "at": "2026-12-03T13:07:00.517Z",
       "action": "ignore",

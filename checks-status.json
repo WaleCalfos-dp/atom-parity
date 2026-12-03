@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-03T13:12:14.394Z",
+  "generatedAt": "2026-12-03T13:12:22.238Z",
   "entries": [
     {
       "id": "actions",
@@ -729,7 +729,7 @@
       "name": "Data entry",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=12636-16156",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-12-03T13:12:07.500Z",
+      "ranAt": "2026-12-03T13:12:15.595Z",
       "ok": true,
       "history": [
         {
@@ -849,7 +849,7 @@
           "score": 54
         },
         {
-          "at": "2026-12-03T13:12:07.500Z",
+          "at": "2026-12-03T13:12:15.595Z",
           "score": 77
         }
       ],
@@ -876,7 +876,7 @@
         {
           "name": "Date Picker",
           "status": "Drifted",
-          "score": 80
+          "score": 75
         },
         {
           "name": "Input",
@@ -934,7 +934,7 @@
         "Text contrast is too low in Figma",
         "Looks different from design"
       ],
-      "ignored": 42,
+      "ignored": 41,
       "place": {
         "group": "CORE COMPONENTS",
         "section": "DATA ENTRY",

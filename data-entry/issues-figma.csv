@@ -9,6 +9,13 @@ Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story
 Report: https://walecalfos-dp.github.io/atom-parity/data-entry/#c-360%3A57017
 
 Found by atom-parity on 2026-12-03","Task","High","atom-parity parity-visual fix-in-both","Atom Design System"
+"[Atom parity] Date Picker: 24 of 24 variants can't be shown in code","Type=Default, Month=Multiple, Style=Filled Background, Type=Today Selected, Type=Day Selected, Type=Date Range, Type=Selecting Range, Month=One, Style=No Background, Style=No Stroke
+
+Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=1617-15924
+Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-entry-calendarpicker--usage
+Report: https://walecalfos-dp.github.io/atom-parity/data-entry/#c-1617%3A15924
+
+Found by atom-parity on 2026-12-03","Task","Medium","atom-parity parity-properties fix-in-both","Atom Design System"
 "[Atom parity] Input: Text contrast is too low in Figma","3.19:1, needs 4.5:1 · #91908F on #FFFFFF
 
 Brands: Dragonpass

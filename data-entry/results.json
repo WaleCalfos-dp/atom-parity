@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-12-03T13:12:07.500Z",
-    "durationMs": 272253,
+    "generatedAt": "2026-12-03T13:12:15.595Z",
+    "durationMs": 244729,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -30,7 +30,7 @@
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
         "lastModified": "2026-12-02T15:30:58Z"
       },
-      "exportedAt": "2026-12-03T13:10:41.735Z",
+      "exportedAt": "2026-12-03T13:10:47.899Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -2314,7 +2314,7 @@
               "status": "warn",
               "brand": "Dragonpass",
               "variant": "State=Hover, Checked=True",
-              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/poppins-786cb506.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/cabin-d3c2eeca.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
               "figma": null,
               "code": null,
               "image": null,
@@ -4186,7 +4186,7 @@
       "key": "1617:15924",
       "name": "Date Picker",
       "status": "Drifted",
-      "score": 80,
+      "score": 75,
       "match": "alias",
       "figma": {
         "id": "1617:15924",
@@ -4745,7 +4745,7 @@
           "category": "Properties",
           "subject": "coverage",
           "label": "Variant coverage",
-          "status": "ignored",
+          "status": "warn",
           "title": "24 of 24 variants can't be shown in code",
           "owner": "Both",
           "detail": "Type=Default, Month=Multiple, Style=Filled Background, Type=Today Selected, Type=Day Selected, Type=Date Range, Type=Selecting Range, Month=One, Style=No Background, Style=No Stroke",
@@ -4769,14 +4769,7 @@
             "info": 0
           },
           "brands": [],
-          "variants": [],
-          "ignored": {
-            "reason": "Naming alignment only - same variants under different prop names. Not a defect.",
-            "at": "2026-12-03T13:07:10.688Z",
-            "by": "frontenddev.ai",
-            "github": null
-          },
-          "was": "warn"
+          "variants": []
         },
         {
           "key": "Accessibility|design:contrast",
@@ -13298,7 +13291,7 @@
     },
     "checks": {
       "pass": 42,
-      "warn": 4,
+      "warn": 5,
       "fail": 11
     },
     "byCategory": {
@@ -13309,7 +13302,7 @@
       },
       "Properties": {
         "pass": 4,
-        "warn": 1,
+        "warn": 2,
         "fail": 6
       },
       "Tokens": {
@@ -13353,7 +13346,7 @@
         "fail": 7
       },
       "Both": {
-        "warn": 1,
+        "warn": 2,
         "fail": 1
       }
     },
@@ -13502,6 +13495,23 @@
             "key": "Documentation|docs-figma",
             "title": "No description in Figma",
             "componentName": "Time Picker"
+          }
+        ]
+      },
+      {
+        "category": "Properties",
+        "title": "24 of 24 variants can't be shown in code",
+        "status": "warn",
+        "owner": "Both",
+        "components": [
+          "Date Picker"
+        ],
+        "items": [
+          {
+            "component": "1617:15924",
+            "key": "Properties|coverage",
+            "title": "24 of 24 variants can't be shown in code",
+            "componentName": "Date Picker"
           }
         ]
       },
@@ -13699,19 +13709,6 @@
         "owner": "Design",
         "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
         "at": "2026-11-29T08:53:54.400Z",
-        "by": "frontenddev.ai",
-        "github": null
-      },
-      {
-        "component": "Date Picker",
-        "componentKey": "1617:15924",
-        "key": "Properties|coverage",
-        "category": "Properties",
-        "title": "24 of 24 variants can't be shown in code",
-        "was": "warn",
-        "owner": "Both",
-        "reason": "Naming alignment only - same variants under different prop names. Not a defect.",
-        "at": "2026-12-03T13:07:10.688Z",
         "by": "frontenddev.ai",
         "github": null
       },
@@ -14151,6 +14148,19 @@
         "title": "Figma property \"Style\" has no equivalent in code",
         "detail": "Values: Filled Background, No Background, No Stroke",
         "owner": "Dev",
+        "brands": [],
+        "variants": 0
+      },
+      {
+        "component": "Date Picker",
+        "componentKey": "1617:15924",
+        "key": "Properties|coverage",
+        "category": "Properties",
+        "subject": "coverage",
+        "status": "warn",
+        "title": "24 of 24 variants can't be shown in code",
+        "detail": "Type=Default, Month=Multiple, Style=Filled Background, Type=Today Selected, Type=Day Selected, Type=Date Range, Type=Selecting Range, Month=One, Style=No Background, Style=No Stroke",
+        "owner": "Both",
         "brands": [],
         "variants": 0
       },
@@ -15026,22 +15036,6 @@
     ]
   },
   "activity": [
-    {
-      "at": "2026-12-03T13:07:10.688Z",
-      "action": "ignore",
-      "check": "data-entry",
-      "by": "frontenddev.ai",
-      "github": null,
-      "reason": "Naming alignment only - same variants under different prop names. Not a defect.",
-      "items": [
-        {
-          "component": "1617:15924",
-          "key": "Properties|coverage",
-          "title": "24 of 24 variants can't be shown in code",
-          "componentName": "Date Picker"
-        }
-      ]
-    },
     {
       "at": "2026-12-03T13:07:00.517Z",
       "action": "ignore",
