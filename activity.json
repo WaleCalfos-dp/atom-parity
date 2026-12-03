@@ -1,6 +1,23 @@
 {
-  "generatedAt": "2026-12-03T13:08:08.964Z",
+  "generatedAt": "2026-12-03T13:08:36.765Z",
   "log": [
+    {
+      "at": "2026-12-03T13:05:57.261Z",
+      "action": "ignore",
+      "check": "system-feedback",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Out of scope - template-level component, intentionally kept outside the Atom component library.",
+      "items": [
+        {
+          "component": "16012:24876",
+          "key": "Naming|name",
+          "title": "Not found in Storybook",
+          "componentName": "Journey Wizard"
+        }
+      ],
+      "checkName": "System feedback"
+    },
     {
       "at": "2026-12-03T13:05:50.865Z",
       "action": "ignore",
