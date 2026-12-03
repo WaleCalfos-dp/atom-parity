@@ -3948,6 +3948,17 @@
       "by": "frontenddev.ai",
       "github": null,
       "at": "2026-12-03T13:05:50.865Z"
+    },
+    {
+      "check": "system-feedback",
+      "component": "16012:24876",
+      "key": "Naming|name",
+      "title": "Not found in Storybook",
+      "componentName": "Journey Wizard",
+      "reason": "Out of scope - template-level component, intentionally kept outside the Atom component library.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-12-03T13:05:57.261Z"
     }
   ]
 }
