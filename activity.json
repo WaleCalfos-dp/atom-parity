@@ -1,6 +1,57 @@
 {
-  "generatedAt": "2026-12-03T13:07:36.659Z",
+  "generatedAt": "2026-12-03T13:07:24.618Z",
   "log": [
+    {
+      "at": "2026-12-03T13:05:50.865Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Not implemented on purpose - not required by any current use case.",
+      "items": [
+        {
+          "component": "1617:15924",
+          "key": "Properties|prop:Show Month and Year",
+          "title": "Figma property \"Show Month and Year\" has no equivalent in code",
+          "componentName": "Date Picker"
+        }
+      ],
+      "checkName": "Data entry"
+    },
+    {
+      "at": "2026-12-03T13:05:44.271Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Naming alignment only - pagination is driven by the calendar configuration. Not a defect.",
+      "items": [
+        {
+          "component": "1617:15924",
+          "key": "Properties|prop:Show Pagination",
+          "title": "Figma property \"Show Pagination\" has no equivalent in code",
+          "componentName": "Date Picker"
+        }
+      ],
+      "checkName": "Data entry"
+    },
+    {
+      "at": "2026-12-03T13:05:38.779Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Fixed - added the `closeOnSelect` prop.",
+      "items": [
+        {
+          "component": "1617:15924",
+          "key": "Properties|prop:Show Buttons",
+          "title": "Figma property \"Show Buttons\" has no equivalent in code",
+          "componentName": "Date Picker"
+        }
+      ],
+      "checkName": "Data entry"
+    },
     {
       "at": "2026-12-03T13:05:32.920Z",
       "action": "ignore",
