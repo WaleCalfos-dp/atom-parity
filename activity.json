@@ -1,6 +1,60 @@
 {
-  "generatedAt": "2026-12-03T13:14:41.245Z",
+  "generatedAt": "2026-12-03T13:16:07.383Z",
   "log": [
+    {
+      "at": "2026-12-03T13:16:05.680Z",
+      "action": "comment",
+      "check": "navigation",
+      "by": "frontenddev.ai",
+      "github": null,
+      "text": "Do we really need to rebuild this to follow the Figma variants? Many business categories already ship this Storybook version in production, so aligning all 15 variants would mean reworking pages that are already live. Please confirm whether this alignment is required.",
+      "items": [
+        {
+          "component": "3156:2880",
+          "key": "Properties|coverage",
+          "title": "15 of 15 variants can't be shown in code",
+          "componentName": "App Header"
+        }
+      ],
+      "id": "apphdr01ck",
+      "checkName": "Navigation"
+    },
+    {
+      "at": "2026-12-03T13:10:53.156Z",
+      "action": "run",
+      "check": "layout",
+      "by": "frontenddev.ai",
+      "github": null,
+      "items": [],
+      "checkName": "Layout"
+    },
+    {
+      "at": "2026-12-03T13:10:40.675Z",
+      "action": "run",
+      "check": "data-display",
+      "by": "frontenddev.ai",
+      "github": null,
+      "items": [],
+      "checkName": "Data display"
+    },
+    {
+      "at": "2026-12-03T13:10:29.250Z",
+      "action": "run",
+      "check": "system-feedback",
+      "by": "frontenddev.ai",
+      "github": null,
+      "items": [],
+      "checkName": "System feedback"
+    },
+    {
+      "at": "2026-12-03T13:10:23.004Z",
+      "action": "run",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "items": [],
+      "checkName": "Data entry"
+    },
     {
       "at": "2026-12-03T13:10:15.553Z",
       "action": "run",
