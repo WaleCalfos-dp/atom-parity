@@ -1,6 +1,57 @@
 {
-  "generatedAt": "2026-12-03T00:50:31.949Z",
+  "generatedAt": "2026-12-03T13:07:24.216Z",
   "log": [
+    {
+      "at": "2026-12-03T13:05:15.938Z",
+      "action": "ignore",
+      "check": "actions",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Not a library defect - the accessible label is supplied by the consuming application.",
+      "items": [
+        {
+          "component": "1454:7798",
+          "key": "Accessibility|axe:button-name",
+          "title": "Buttons must have discernible text",
+          "componentName": "Button"
+        }
+      ],
+      "checkName": "Actions"
+    },
+    {
+      "at": "2026-12-03T13:05:10.290Z",
+      "action": "ignore",
+      "check": "system-feedback",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Fixed - added the `buttonText` prop.",
+      "items": [
+        {
+          "component": "1151:40938",
+          "key": "Properties|prop:Show Button",
+          "title": "Figma property \"Show Button\" has no equivalent in code",
+          "componentName": "Alert"
+        }
+      ],
+      "checkName": "System feedback"
+    },
+    {
+      "at": "2026-12-03T13:05:04.270Z",
+      "action": "ignore",
+      "check": "actions",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Fixed - pressed state now uses the design pressed token (#0D3C55).",
+      "items": [
+        {
+          "component": "1454:7798",
+          "key": "Tokens|value:Background colour",
+          "title": "Background colour differs from design",
+          "componentName": "Button"
+        }
+      ],
+      "checkName": "Actions"
+    },
     {
       "at": "2026-11-29T11:27:12.411Z",
       "action": "ignore",
