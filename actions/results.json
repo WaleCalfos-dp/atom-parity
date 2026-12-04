@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-12-03T13:14:41.200Z",
-    "durationMs": 174169,
+    "generatedAt": "2026-12-04T03:12:08.093Z",
+    "durationMs": 147573,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -30,7 +30,7 @@
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
         "lastModified": "2026-12-02T15:30:58Z"
       },
-      "exportedAt": "2026-12-03T13:13:21.792Z",
+      "exportedAt": "2026-12-04T03:11:07.899Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -3116,7 +3116,7 @@
               "status": "warn",
               "brand": "Investec",
               "variant": "Type=Primary, Size=Regular, State=Default",
-              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/cabin-d3c2eeca.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/poppins-786cb506.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
               "figma": null,
               "code": null,
               "image": null,
@@ -20053,32 +20053,10 @@
     "issues": []
   },
   "delta": {
-    "since": "2026-12-03T00:29:00.088Z",
-    "previousScore": 72,
+    "since": "2026-12-03T13:14:41.200Z",
+    "previousScore": 98,
     "newFails": [],
-    "fixed": [
-      {
-        "status": "fail",
-        "component": "Button",
-        "title": "Background colour differs from design",
-        "category": "Tokens",
-        "now": "ignored"
-      },
-      {
-        "status": "fail",
-        "component": "Button",
-        "title": "Buttons must have discernible text",
-        "category": "Accessibility",
-        "now": "ignored"
-      },
-      {
-        "status": "fail",
-        "component": "CTA with Content",
-        "title": "Not found in Storybook",
-        "category": "Naming",
-        "now": "ignored"
-      }
-    ]
+    "fixed": []
   },
   "activity": [
     {

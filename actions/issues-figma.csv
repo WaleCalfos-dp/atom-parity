@@ -8,7 +8,7 @@ Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=1702-72060
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/actions-stepper--usage
 Report: https://walecalfos-dp.github.io/atom-parity/actions/#c-1702%3A72060
 
-Found by atom-parity on 2026-12-03","Task","Medium","atom-parity parity-visual fix-in-both","Atom Design System"
+Found by atom-parity on 2026-12-04","Task","Medium","atom-parity parity-visual fix-in-both","Atom Design System"
 "[Atom parity] Stepper: Corner radius isn't linked to a variable in Figma","Figma layer ""Style=Card"" uses a raw 8px · Code uses --aum-stepper-border-radius
 
 Brands: Dragonpass, Mastercard, Investec
@@ -18,4 +18,4 @@ Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=1702-72060
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/actions-stepper--usage
 Report: https://walecalfos-dp.github.io/atom-parity/actions/#c-1702%3A72060
 
-Found by atom-parity on 2026-12-03","Task","Medium","atom-parity parity-tokens fix-in-figma","Atom Design System"
+Found by atom-parity on 2026-12-04","Task","Medium","atom-parity parity-tokens fix-in-figma","Atom Design System"

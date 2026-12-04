@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-12-03T13:14:03.017Z",
-    "durationMs": 196941,
+    "generatedAt": "2026-12-04T03:21:34.628Z",
+    "durationMs": 183092,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -30,7 +30,7 @@
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
         "lastModified": "2026-12-02T15:30:58Z"
       },
-      "exportedAt": "2026-12-03T13:12:48.662Z",
+      "exportedAt": "2026-12-04T03:20:37.126Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -14964,74 +14964,10 @@
     ]
   },
   "delta": {
-    "since": "2026-12-03T00:38:21.602Z",
-    "previousScore": 54,
-    "newFails": [
-      {
-        "status": "fail",
-        "component": "Checkbox",
-        "title": "A control shows no focus indicator",
-        "category": "Accessibility"
-      }
-    ],
-    "fixed": [
-      {
-        "status": "fail",
-        "component": "Check Indicator",
-        "title": "Not found in Storybook",
-        "category": "Naming",
-        "now": "ignored"
-      },
-      {
-        "status": "fail",
-        "component": "Checkbox",
-        "title": "Height differs from design",
-        "category": "Visual",
-        "now": "ignored"
-      },
-      {
-        "status": "fail",
-        "component": "Date Picker",
-        "title": "Figma property \"Show Buttons\" has no equivalent in code",
-        "category": "Properties",
-        "now": "ignored"
-      },
-      {
-        "status": "fail",
-        "component": "Date Picker",
-        "title": "Figma property \"Show Month and Year\" has no equivalent in code",
-        "category": "Properties",
-        "now": "ignored"
-      },
-      {
-        "status": "fail",
-        "component": "Date Picker",
-        "title": "Figma property \"Show Pagination\" has no equivalent in code",
-        "category": "Properties",
-        "now": "ignored"
-      },
-      {
-        "status": "fail",
-        "component": "Date Picker",
-        "title": "Figma property \"Month\" has no equivalent in code",
-        "category": "Properties",
-        "now": "ignored"
-      },
-      {
-        "status": "fail",
-        "component": "Date Picker",
-        "title": "Figma property \"Style\" has no equivalent in code",
-        "category": "Properties",
-        "now": "ignored"
-      },
-      {
-        "status": "fail",
-        "component": "Password Criteria",
-        "title": "Not found in Storybook",
-        "category": "Naming",
-        "now": "ignored"
-      }
-    ]
+    "since": "2026-12-03T13:14:03.017Z",
+    "previousScore": 81,
+    "newFails": [],
+    "fixed": []
   },
   "activity": [
     {
