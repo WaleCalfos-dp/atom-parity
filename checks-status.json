@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T10:41:52.118Z",
+  "generatedAt": "2026-12-06T10:41:58.073Z",
   "entries": [
     {
       "id": "actions",
@@ -718,7 +718,7 @@
       "name": "Data entry",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=12636-16156",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-12-06T10:41:16.665Z",
+      "ranAt": "2026-12-06T10:41:51.178Z",
       "ok": true,
       "history": [
         {
@@ -838,8 +838,8 @@
           "score": 81
         },
         {
-          "at": "2026-12-06T10:41:16.665Z",
-          "score": 84
+          "at": "2026-12-06T10:41:51.178Z",
+          "score": 86
         }
       ],
       "preview": {
@@ -895,10 +895,10 @@
         {
           "name": "Time Picker",
           "status": "Drifted",
-          "score": 58
+          "score": 70
         }
       ],
-      "score": 84,
+      "score": 86,
       "headline": "1 of 6 Figma components match Storybook. 3 have drifted and 2 are broken.",
       "counts": {
         "total": 9,
@@ -913,7 +913,7 @@
       },
       "previousScore": 81,
       "newFails": 0,
-      "fixed": 3,
+      "fixed": 4,
       "tokenSource": {
         "exportedAt": "2026-11-16T12:49:41.258Z",
         "stale": true
@@ -923,7 +923,7 @@
         "Looks different from design",
         "A control shows no focus indicator"
       ],
-      "ignored": 47,
+      "ignored": 48,
       "place": {
         "group": "CORE COMPONENTS",
         "section": "DATA ENTRY",
