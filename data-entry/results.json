@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-12-04T03:21:34.628Z",
-    "durationMs": 183092,
+    "generatedAt": "2026-12-06T10:41:07.896Z",
+    "durationMs": 181026,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -28,9 +28,9 @@
       "file": {
         "name": "Component Library",
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
-        "lastModified": "2026-12-02T15:30:58Z"
+        "lastModified": "2026-12-04T13:02:19Z"
       },
-      "exportedAt": "2026-12-04T03:20:37.126Z",
+      "exportedAt": "2026-12-06T10:40:05.748Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -2174,7 +2174,7 @@
               "status": "warn",
               "brand": "Mastercard",
               "variant": "State=Focus, Checked=True",
-              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/cabin-d3c2eeca.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/poppins-786cb506.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
               "figma": null,
               "code": null,
               "image": null,
@@ -12786,7 +12786,7 @@
       "key": "15113:67057",
       "name": "Time Picker",
       "status": "Drifted",
-      "score": 40,
+      "score": 50,
       "match": "exact",
       "figma": {
         "id": "15113:67057",
@@ -13064,7 +13064,7 @@
           "category": "Properties",
           "subject": "prop:Show Buttons",
           "label": "Property \"Show Buttons\"",
-          "status": "fail",
+          "status": "ignored",
           "title": "Figma property \"Show Buttons\" has no equivalent in code",
           "owner": "Dev",
           "detail": "boolean property",
@@ -13088,7 +13088,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Confirm/cancel buttons are always rendered in both TimePicker and TimeSelect, so no show/hide prop is needed. Not a defect.",
+            "at": "2026-12-06T10:37:41.956Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "fail"
         },
         {
           "key": "Properties|prop:Show Before Time",
@@ -13157,7 +13164,7 @@
           "category": "Properties",
           "subject": "prop:Show After Time",
           "label": "Property \"Show After Time\"",
-          "status": "fail",
+          "status": "ignored",
           "title": "Figma property \"Show After Time\" has no equivalent in code",
           "owner": "Dev",
           "detail": "boolean property",
@@ -13181,7 +13188,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Same behaviour, different naming: \"Show After Time\" maps to the min prop in TimePicker; in TimeSelect the range comes from the options list. Not a defect.",
+            "at": "2026-12-06T10:37:36.149Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "fail"
         },
         {
           "key": "Properties|prop:Type",
@@ -13257,7 +13271,7 @@
           "category": "Properties",
           "subject": "coverage",
           "label": "Variant coverage",
-          "status": "warn",
+          "status": "ignored",
           "title": "2 of 2 variants can't be shown in code",
           "owner": "Both",
           "detail": "Type=Specific Time, Type=Time Slots",
@@ -13281,7 +13295,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "The design Type variants map to two separate code components, not one: Time Slots = TimeSelect (Storybook \"TimeSelect\"), Specific Time = TimePicker (Storybook \"TimePicker\"). Both are covered in code, so they can't appear as variants of a single entry. Not a defect.",
+            "at": "2026-12-06T10:37:23.671Z",
+            "by": "frontenddev.ai",
+            "github": null
+          },
+          "was": "warn"
         }
       ],
       "gallery": [],
@@ -13290,7 +13311,7 @@
     }
   ],
   "summary": {
-    "score": 81,
+    "score": 82,
     "headline": "1 of 6 Figma components match Storybook. 3 have drifted and 2 are broken.",
     "components": {
       "total": 9,
@@ -13305,8 +13326,8 @@
     },
     "checks": {
       "pass": 42,
-      "warn": 4,
-      "fail": 10
+      "warn": 3,
+      "fail": 8
     },
     "byCategory": {
       "Naming": {
@@ -13316,8 +13337,8 @@
       },
       "Properties": {
         "pass": 4,
-        "warn": 1,
-        "fail": 5
+        "warn": 0,
+        "fail": 3
       },
       "Tokens": {
         "pass": 1,
@@ -13357,10 +13378,10 @@
       },
       "Dev": {
         "warn": 0,
-        "fail": 6
+        "fail": 4
       },
       "Both": {
-        "warn": 1,
+        "warn": 0,
         "fail": 1
       }
     },
@@ -13451,12 +13472,6 @@
         "items": [
           {
             "component": "15113:67057",
-            "key": "Properties|prop:Show Buttons",
-            "title": "Figma property \"Show Buttons\" has no equivalent in code",
-            "componentName": "Time Picker"
-          },
-          {
-            "component": "15113:67057",
             "key": "Properties|prop:Show Before Time",
             "title": "Figma property \"Show Before Time\" has no equivalent in code",
             "componentName": "Time Picker"
@@ -13465,12 +13480,6 @@
             "component": "15113:67057",
             "key": "Properties|prop:Show Current Time",
             "title": "Figma property \"Show Current Time\" has no equivalent in code",
-            "componentName": "Time Picker"
-          },
-          {
-            "component": "15113:67057",
-            "key": "Properties|prop:Show After Time",
-            "title": "Figma property \"Show After Time\" has no equivalent in code",
             "componentName": "Time Picker"
           },
           {
@@ -13519,23 +13528,6 @@
             "key": "Accessibility|design:non-text",
             "title": "Field edge is hard to see in Figma",
             "componentName": "Switch"
-          }
-        ]
-      },
-      {
-        "category": "Properties",
-        "title": "2 of 2 variants can't be shown in code",
-        "status": "warn",
-        "owner": "Both",
-        "components": [
-          "Time Picker"
-        ],
-        "items": [
-          {
-            "component": "15113:67057",
-            "key": "Properties|coverage",
-            "title": "2 of 2 variants can't be shown in code",
-            "componentName": "Time Picker"
           }
         ]
       }
@@ -14096,6 +14088,32 @@
       {
         "component": "Time Picker",
         "componentKey": "15113:67057",
+        "key": "Properties|prop:Show Buttons",
+        "category": "Properties",
+        "title": "Figma property \"Show Buttons\" has no equivalent in code",
+        "was": "fail",
+        "owner": "Dev",
+        "reason": "Confirm/cancel buttons are always rendered in both TimePicker and TimeSelect, so no show/hide prop is needed. Not a defect.",
+        "at": "2026-12-06T10:37:41.956Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Time Picker",
+        "componentKey": "15113:67057",
+        "key": "Properties|prop:Show After Time",
+        "category": "Properties",
+        "title": "Figma property \"Show After Time\" has no equivalent in code",
+        "was": "fail",
+        "owner": "Dev",
+        "reason": "Same behaviour, different naming: \"Show After Time\" maps to the min prop in TimePicker; in TimeSelect the range comes from the options list. Not a defect.",
+        "at": "2026-12-06T10:37:36.149Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Time Picker",
+        "componentKey": "15113:67057",
         "key": "Properties|code-only",
         "category": "Properties",
         "title": "Code has props with no Figma property",
@@ -14103,6 +14121,19 @@
         "owner": "Design",
         "reason": "Props required by the code implementation (behaviour/state/config), not design props. Not a defect.",
         "at": "2026-11-29T08:53:54.400Z",
+        "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Time Picker",
+        "componentKey": "15113:67057",
+        "key": "Properties|coverage",
+        "category": "Properties",
+        "title": "2 of 2 variants can't be shown in code",
+        "was": "warn",
+        "owner": "Both",
+        "reason": "The design Type variants map to two separate code components, not one: Time Slots = TimeSelect (Storybook \"TimeSelect\"), Specific Time = TimePicker (Storybook \"TimePicker\"). Both are covered in code, so they can't appear as variants of a single entry. Not a defect.",
+        "at": "2026-12-06T10:37:23.671Z",
         "by": "frontenddev.ai",
         "github": null
       }
@@ -14242,19 +14273,6 @@
       {
         "component": "Time Picker",
         "componentKey": "15113:67057",
-        "key": "Properties|prop:Show Buttons",
-        "category": "Properties",
-        "subject": "prop:Show Buttons",
-        "status": "fail",
-        "title": "Figma property \"Show Buttons\" has no equivalent in code",
-        "detail": "boolean property",
-        "owner": "Dev",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Time Picker",
-        "componentKey": "15113:67057",
         "key": "Properties|prop:Show Before Time",
         "category": "Properties",
         "subject": "prop:Show Before Time",
@@ -14281,19 +14299,6 @@
       {
         "component": "Time Picker",
         "componentKey": "15113:67057",
-        "key": "Properties|prop:Show After Time",
-        "category": "Properties",
-        "subject": "prop:Show After Time",
-        "status": "fail",
-        "title": "Figma property \"Show After Time\" has no equivalent in code",
-        "detail": "boolean property",
-        "owner": "Dev",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Time Picker",
-        "componentKey": "15113:67057",
         "key": "Properties|prop:Type",
         "category": "Properties",
         "subject": "prop:Type",
@@ -14301,19 +14306,6 @@
         "title": "Figma property \"Type\" has no equivalent in code",
         "detail": "Values: Time Slots, Specific Time",
         "owner": "Dev",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Time Picker",
-        "componentKey": "15113:67057",
-        "key": "Properties|coverage",
-        "category": "Properties",
-        "subject": "coverage",
-        "status": "warn",
-        "title": "2 of 2 variants can't be shown in code",
-        "detail": "Type=Specific Time, Type=Time Slots",
-        "owner": "Both",
         "brands": [],
         "variants": 0
       }
@@ -14964,12 +14956,75 @@
     ]
   },
   "delta": {
-    "since": "2026-12-03T13:14:03.017Z",
+    "since": "2026-12-04T03:21:34.628Z",
     "previousScore": 81,
     "newFails": [],
-    "fixed": []
+    "fixed": [
+      {
+        "status": "fail",
+        "component": "Time Picker",
+        "title": "Figma property \"Show Buttons\" has no equivalent in code",
+        "category": "Properties",
+        "now": "ignored"
+      },
+      {
+        "status": "fail",
+        "component": "Time Picker",
+        "title": "Figma property \"Show After Time\" has no equivalent in code",
+        "category": "Properties",
+        "now": "ignored"
+      }
+    ]
   },
   "activity": [
+    {
+      "at": "2026-12-06T10:37:41.956Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Confirm/cancel buttons are always rendered in both TimePicker and TimeSelect, so no show/hide prop is needed. Not a defect.",
+      "items": [
+        {
+          "component": "15113:67057",
+          "key": "Properties|prop:Show Buttons",
+          "title": "Figma property \"Show Buttons\" has no equivalent in code",
+          "componentName": "Time Picker"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-06T10:37:36.149Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Same behaviour, different naming: \"Show After Time\" maps to the min prop in TimePicker; in TimeSelect the range comes from the options list. Not a defect.",
+      "items": [
+        {
+          "component": "15113:67057",
+          "key": "Properties|prop:Show After Time",
+          "title": "Figma property \"Show After Time\" has no equivalent in code",
+          "componentName": "Time Picker"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-06T10:37:23.671Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "The design Type variants map to two separate code components, not one: Time Slots = TimeSelect (Storybook \"TimeSelect\"), Specific Time = TimePicker (Storybook \"TimePicker\"). Both are covered in code, so they can't appear as variants of a single entry. Not a defect.",
+      "items": [
+        {
+          "component": "15113:67057",
+          "key": "Properties|coverage",
+          "title": "2 of 2 variants can't be shown in code",
+          "componentName": "Time Picker"
+        }
+      ]
+    },
     {
       "at": "2026-12-03T13:10:23.004Z",
       "action": "run",

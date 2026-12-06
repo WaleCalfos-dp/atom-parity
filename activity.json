@@ -1,6 +1,57 @@
 {
-  "generatedAt": "2026-12-04T03:33:54.276Z",
+  "generatedAt": "2026-12-06T10:41:07.940Z",
   "log": [
+    {
+      "at": "2026-12-06T10:37:41.956Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Confirm/cancel buttons are always rendered in both TimePicker and TimeSelect, so no show/hide prop is needed. Not a defect.",
+      "items": [
+        {
+          "component": "15113:67057",
+          "key": "Properties|prop:Show Buttons",
+          "title": "Figma property \"Show Buttons\" has no equivalent in code",
+          "componentName": "Time Picker"
+        }
+      ],
+      "checkName": "Data entry"
+    },
+    {
+      "at": "2026-12-06T10:37:36.149Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Same behaviour, different naming: \"Show After Time\" maps to the min prop in TimePicker; in TimeSelect the range comes from the options list. Not a defect.",
+      "items": [
+        {
+          "component": "15113:67057",
+          "key": "Properties|prop:Show After Time",
+          "title": "Figma property \"Show After Time\" has no equivalent in code",
+          "componentName": "Time Picker"
+        }
+      ],
+      "checkName": "Data entry"
+    },
+    {
+      "at": "2026-12-06T10:37:23.671Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "The design Type variants map to two separate code components, not one: Time Slots = TimeSelect (Storybook \"TimeSelect\"), Specific Time = TimePicker (Storybook \"TimePicker\"). Both are covered in code, so they can't appear as variants of a single entry. Not a defect.",
+      "items": [
+        {
+          "component": "15113:67057",
+          "key": "Properties|coverage",
+          "title": "2 of 2 variants can't be shown in code",
+          "componentName": "Time Picker"
+        }
+      ],
+      "checkName": "Data entry"
+    },
     {
       "at": "2026-12-03T13:21:06.183Z",
       "action": "run",
