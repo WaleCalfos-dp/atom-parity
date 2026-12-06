@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-12-06T10:41:07.896Z",
-    "durationMs": 181026,
+    "generatedAt": "2026-12-06T10:41:14.877Z",
+    "durationMs": 199006,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -30,7 +30,7 @@
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
         "lastModified": "2026-12-04T13:02:19Z"
       },
-      "exportedAt": "2026-12-06T10:40:05.748Z",
+      "exportedAt": "2026-12-06T10:40:02.900Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -2174,7 +2174,7 @@
               "status": "warn",
               "brand": "Mastercard",
               "variant": "State=Focus, Checked=True",
-              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/poppins-786cb506.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/cabin-d3c2eeca.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
               "figma": null,
               "code": null,
               "image": null,
@@ -12786,7 +12786,7 @@
       "key": "15113:67057",
       "name": "Time Picker",
       "status": "Drifted",
-      "score": 50,
+      "score": 44,
       "match": "exact",
       "figma": {
         "id": "15113:67057",
@@ -13064,7 +13064,7 @@
           "category": "Properties",
           "subject": "prop:Show Buttons",
           "label": "Property \"Show Buttons\"",
-          "status": "ignored",
+          "status": "fail",
           "title": "Figma property \"Show Buttons\" has no equivalent in code",
           "owner": "Dev",
           "detail": "boolean property",
@@ -13088,14 +13088,7 @@
             "info": 0
           },
           "brands": [],
-          "variants": [],
-          "ignored": {
-            "reason": "Confirm/cancel buttons are always rendered in both TimePicker and TimeSelect, so no show/hide prop is needed. Not a defect.",
-            "at": "2026-12-06T10:37:41.956Z",
-            "by": "frontenddev.ai",
-            "github": null
-          },
-          "was": "fail"
+          "variants": []
         },
         {
           "key": "Properties|prop:Show Before Time",
@@ -13311,7 +13304,7 @@
     }
   ],
   "summary": {
-    "score": 82,
+    "score": 81,
     "headline": "1 of 6 Figma components match Storybook. 3 have drifted and 2 are broken.",
     "components": {
       "total": 9,
@@ -13327,7 +13320,7 @@
     "checks": {
       "pass": 42,
       "warn": 3,
-      "fail": 8
+      "fail": 9
     },
     "byCategory": {
       "Naming": {
@@ -13338,7 +13331,7 @@
       "Properties": {
         "pass": 4,
         "warn": 0,
-        "fail": 3
+        "fail": 4
       },
       "Tokens": {
         "pass": 1,
@@ -13378,7 +13371,7 @@
       },
       "Dev": {
         "warn": 0,
-        "fail": 4
+        "fail": 5
       },
       "Both": {
         "warn": 0,
@@ -13470,6 +13463,12 @@
           "Time Picker"
         ],
         "items": [
+          {
+            "component": "15113:67057",
+            "key": "Properties|prop:Show Buttons",
+            "title": "Figma property \"Show Buttons\" has no equivalent in code",
+            "componentName": "Time Picker"
+          },
           {
             "component": "15113:67057",
             "key": "Properties|prop:Show Before Time",
@@ -14088,19 +14087,6 @@
       {
         "component": "Time Picker",
         "componentKey": "15113:67057",
-        "key": "Properties|prop:Show Buttons",
-        "category": "Properties",
-        "title": "Figma property \"Show Buttons\" has no equivalent in code",
-        "was": "fail",
-        "owner": "Dev",
-        "reason": "Confirm/cancel buttons are always rendered in both TimePicker and TimeSelect, so no show/hide prop is needed. Not a defect.",
-        "at": "2026-12-06T10:37:41.956Z",
-        "by": "frontenddev.ai",
-        "github": null
-      },
-      {
-        "component": "Time Picker",
-        "componentKey": "15113:67057",
         "key": "Properties|prop:Show After Time",
         "category": "Properties",
         "title": "Figma property \"Show After Time\" has no equivalent in code",
@@ -14267,6 +14253,19 @@
         "title": "No description in Figma",
         "detail": null,
         "owner": "Design",
+        "brands": [],
+        "variants": 0
+      },
+      {
+        "component": "Time Picker",
+        "componentKey": "15113:67057",
+        "key": "Properties|prop:Show Buttons",
+        "category": "Properties",
+        "subject": "prop:Show Buttons",
+        "status": "fail",
+        "title": "Figma property \"Show Buttons\" has no equivalent in code",
+        "detail": "boolean property",
+        "owner": "Dev",
         "brands": [],
         "variants": 0
       },
@@ -14963,13 +14962,6 @@
       {
         "status": "fail",
         "component": "Time Picker",
-        "title": "Figma property \"Show Buttons\" has no equivalent in code",
-        "category": "Properties",
-        "now": "ignored"
-      },
-      {
-        "status": "fail",
-        "component": "Time Picker",
         "title": "Figma property \"Show After Time\" has no equivalent in code",
         "category": "Properties",
         "now": "ignored"
@@ -14977,22 +14969,6 @@
     ]
   },
   "activity": [
-    {
-      "at": "2026-12-06T10:37:41.956Z",
-      "action": "ignore",
-      "check": "data-entry",
-      "by": "frontenddev.ai",
-      "github": null,
-      "reason": "Confirm/cancel buttons are always rendered in both TimePicker and TimeSelect, so no show/hide prop is needed. Not a defect.",
-      "items": [
-        {
-          "component": "15113:67057",
-          "key": "Properties|prop:Show Buttons",
-          "title": "Figma property \"Show Buttons\" has no equivalent in code",
-          "componentName": "Time Picker"
-        }
-      ]
-    },
     {
       "at": "2026-12-06T10:37:36.149Z",
       "action": "ignore",

@@ -1,4 +1,4 @@
-## Atom parity: 82% match (+1 since last run)
+## Atom parity: 81% match (+0 since last run)
 
 1 of 6 Figma components match Storybook. 3 have drifted and 2 are broken.
 
@@ -6,8 +6,7 @@
 |---|---|---|---|---|
 | 1 | 3 | 2 | 0 | 0 |
 
-### 2 fixed
-- Time Picker: Figma property "Show Buttons" has no equivalent in code
+### 1 fixed
 - Time Picker: Figma property "Show After Time" has no equivalent in code
 
 ### Biggest themes

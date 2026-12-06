@@ -65,6 +65,13 @@ Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story
 Report: https://walecalfos-dp.github.io/atom-parity/data-entry/#c-15113%3A67057
 
 Found by atom-parity on 2026-12-06","Task","Medium","atom-parity parity-documentation fix-in-figma","Atom Design System"
+"[Atom parity] Time Picker: Figma property ""Show Buttons"" has no equivalent in code","boolean property
+
+Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=15113-67057
+Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-entry-timepicker--usage
+Report: https://walecalfos-dp.github.io/atom-parity/data-entry/#c-15113%3A67057
+
+Found by atom-parity on 2026-12-06","Task","High","atom-parity parity-properties fix-in-code","Atom Design System"
 "[Atom parity] Time Picker: Figma property ""Show Before Time"" has no equivalent in code","boolean property
 
 Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=15113-67057
