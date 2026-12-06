@@ -5154,6 +5154,22 @@
           "componentName": "Time Picker"
         }
       ]
+    },
+    {
+      "at": "2026-12-06T10:37:36.149Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Same behaviour, different naming: \"Show After Time\" maps to the min prop in TimePicker; in TimeSelect the range comes from the options list. Not a defect.",
+      "items": [
+        {
+          "component": "15113:67057",
+          "key": "Properties|prop:Show After Time",
+          "title": "Figma property \"Show After Time\" has no equivalent in code",
+          "componentName": "Time Picker"
+        }
+      ]
     }
   ]
 }
