@@ -1,5 +1,5 @@
 "Summary","Description","Issue Type","Priority","Labels","Component/s"
-"[Atom parity] Checkbox: Looks different from design","26.1% of pixels differ
+"[Atom parity] Checkbox: Looks different from design","68.6% of pixels differ
 
 Brands: Dragonpass
 Variants: State=Focus, Checked=False; State=Focus, Checked=True; State=Hover, Checked=True; State=Pressed, Checked=True

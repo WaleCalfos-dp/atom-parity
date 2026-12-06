@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-12-06T10:41:51.178Z",
-    "durationMs": 139927,
+    "generatedAt": "2026-12-06T10:42:34.569Z",
+    "durationMs": 163213,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -30,7 +30,7 @@
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
         "lastModified": "2026-12-04T13:02:19Z"
       },
-      "exportedAt": "2026-12-06T10:40:44.702Z",
+      "exportedAt": "2026-12-06T10:41:12.578Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -2127,14 +2127,14 @@
           "status": "ignored",
           "title": "Console errors while rendering",
           "owner": "Dev",
-          "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/cabin-d3c2eeca.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+          "detail": "No args known for data-entry-checkbox--usage -- has it been rendered yet?",
           "meta": null,
           "instances": [
             {
               "status": "warn",
               "brand": "Dragonpass",
               "variant": "State=Focus, Checked=False",
-              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/cabin-d3c2eeca.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "detail": "No args known for data-entry-checkbox--usage -- has it been rendered yet?",
               "figma": null,
               "code": null,
               "image": null,
@@ -2144,7 +2144,7 @@
               "status": "warn",
               "brand": "Mastercard",
               "variant": "State=Focus, Checked=False",
-              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/cabin-d3c2eeca.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "detail": "No args known for data-entry-checkbox--usage -- has it been rendered yet?",
               "figma": null,
               "code": null,
               "image": null,
@@ -2154,7 +2154,7 @@
               "status": "warn",
               "brand": "Investec",
               "variant": "State=Focus, Checked=False",
-              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/cabin-d3c2eeca.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "detail": "No args known for data-entry-checkbox--usage -- has it been rendered yet?",
               "figma": null,
               "code": null,
               "image": null,
@@ -2194,7 +2194,7 @@
               "status": "warn",
               "brand": "Dragonpass",
               "variant": "State=Disabled, Checked=False",
-              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/cabin-d3c2eeca.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/poppins-786cb506.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
               "figma": null,
               "code": null,
               "image": null,
@@ -2408,15 +2408,15 @@
           "status": "fail",
           "title": "Looks different from design",
           "owner": "Both",
-          "detail": "26.1% of pixels differ",
+          "detail": "68.6% of pixels differ",
           "meta": null,
           "instances": [
             {
               "status": "fail",
               "brand": "Dragonpass",
               "variant": "State=Focus, Checked=False",
-              "detail": "26.1% of pixels differ",
-              "figma": "26.1%",
+              "detail": "68.6% of pixels differ",
+              "figma": "68.6%",
               "code": null,
               "image": {
                 "figma": "assets/figma/36057017130039126dragonpass.png",
@@ -3743,13 +3743,13 @@
           "storyUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-entry-checkbox--usage"
         },
         {
-          "variant": "State=Focus, Checked=True",
+          "variant": "State=Focus, Checked=False",
           "brand": "Dragonpass",
           "interaction": "focus",
-          "figma": "assets/figma/36057017130039129dragonpass.png",
-          "code": "assets/code/36057017130039129dragonpass.png",
-          "diff": "assets/diff/36057017130039129dragonpass.png",
-          "mismatch": 0.28029336734693877,
+          "figma": "assets/figma/36057017130039126dragonpass.png",
+          "code": "assets/code/36057017130039126dragonpass.png",
+          "diff": "assets/diff/36057017130039126dragonpass.png",
+          "mismatch": 0.6855867346938775,
           "sizeDelta": {
             "w": -8,
             "h": -8
@@ -3765,13 +3765,13 @@
           "storyUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-entry-checkbox--usage"
         },
         {
-          "variant": "State=Focus, Checked=False",
+          "variant": "State=Focus, Checked=True",
           "brand": "Dragonpass",
           "interaction": "focus",
-          "figma": "assets/figma/36057017130039126dragonpass.png",
-          "code": "assets/code/36057017130039126dragonpass.png",
-          "diff": "assets/diff/36057017130039126dragonpass.png",
-          "mismatch": 0.26052295918367346,
+          "figma": "assets/figma/36057017130039129dragonpass.png",
+          "code": "assets/code/36057017130039129dragonpass.png",
+          "diff": "assets/diff/36057017130039129dragonpass.png",
+          "mismatch": 0.28029336734693877,
           "sizeDelta": {
             "w": -8,
             "h": -8
@@ -14192,7 +14192,7 @@
         "subject": "pixels",
         "status": "fail",
         "title": "Looks different from design",
-        "detail": "26.1% of pixels differ",
+        "detail": "68.6% of pixels differ",
         "owner": "Both",
         "brands": [
           "Dragonpass"
