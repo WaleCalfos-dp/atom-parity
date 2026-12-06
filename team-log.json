@@ -5138,6 +5138,22 @@
       "by": "frontenddev.ai",
       "github": null,
       "items": []
+    },
+    {
+      "at": "2026-12-06T10:37:23.671Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "The design Type variants map to two separate code components, not one: Time Slots = TimeSelect (Storybook \"TimeSelect\"), Specific Time = TimePicker (Storybook \"TimePicker\"). Both are covered in code, so they can't appear as variants of a single entry. Not a defect.",
+      "items": [
+        {
+          "component": "15113:67057",
+          "key": "Properties|coverage",
+          "title": "2 of 2 variants can't be shown in code",
+          "componentName": "Time Picker"
+        }
+      ]
     }
   ]
 }
