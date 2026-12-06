@@ -4047,6 +4047,17 @@
       "by": "frontenddev.ai",
       "github": null,
       "at": "2026-12-06T10:37:36.149Z"
+    },
+    {
+      "check": "data-entry",
+      "component": "15113:67057",
+      "key": "Properties|prop:Show Buttons",
+      "title": "Figma property \"Show Buttons\" has no equivalent in code",
+      "componentName": "Time Picker",
+      "reason": "Confirm/cancel buttons are always rendered in both TimePicker and TimeSelect, so no show/hide prop is needed. Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-12-06T10:37:41.956Z"
     }
   ]
 }
