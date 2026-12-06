@@ -4069,6 +4069,17 @@
       "by": "frontenddev.ai",
       "github": null,
       "at": "2026-12-06T10:37:51.912Z"
+    },
+    {
+      "check": "data-entry",
+      "component": "15113:67057",
+      "key": "Properties|prop:Type",
+      "title": "Figma property \"Type\" has no equivalent in code",
+      "componentName": "Time Picker",
+      "reason": "Same intent, different structure: the design Type switch is expressed by choosing a component in code - TimeSelect for Time Slots, TimePicker for Specific Time. Not a defect.",
+      "by": "frontenddev.ai",
+      "github": null,
+      "at": "2026-12-06T10:38:08.379Z"
     }
   ]
 }
