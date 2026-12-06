@@ -5186,6 +5186,22 @@
           "componentName": "Time Picker"
         }
       ]
+    },
+    {
+      "at": "2026-12-06T10:37:51.912Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Design-only display toggle: the code components render the time options without a separate \"current time\" row. Not a defect.",
+      "items": [
+        {
+          "component": "15113:67057",
+          "key": "Properties|prop:Show Current Time",
+          "title": "Figma property \"Show Current Time\" has no equivalent in code",
+          "componentName": "Time Picker"
+        }
+      ]
     }
   ]
 }
