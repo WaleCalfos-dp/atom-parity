@@ -1,6 +1,23 @@
 {
-  "generatedAt": "2026-12-06T10:42:34.610Z",
+  "generatedAt": "2026-12-06T10:42:43.081Z",
   "log": [
+    {
+      "at": "2026-12-06T10:39:52.763Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "frontenddev.ai",
+      "github": null,
+      "reason": "Same behaviour, different naming: \"Show Before Time\" maps to the max prop in TimePicker; in TimeSelect the range comes from the options list. Not a defect.",
+      "items": [
+        {
+          "component": "15113:67057",
+          "key": "Properties|prop:Show Before Time",
+          "title": "Figma property \"Show Before Time\" has no equivalent in code",
+          "componentName": "Time Picker"
+        }
+      ],
+      "checkName": "Data entry"
+    },
     {
       "at": "2026-12-06T10:38:08.379Z",
       "action": "ignore",
