@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-12-06T10:41:14.877Z",
-    "durationMs": 199006,
+    "generatedAt": "2026-12-06T10:41:15.134Z",
+    "durationMs": 215911,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -30,7 +30,7 @@
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
         "lastModified": "2026-12-04T13:02:19Z"
       },
-      "exportedAt": "2026-12-06T10:40:02.900Z",
+      "exportedAt": "2026-12-06T10:40:02.927Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -12786,7 +12786,7 @@
       "key": "15113:67057",
       "name": "Time Picker",
       "status": "Drifted",
-      "score": 44,
+      "score": 39,
       "match": "exact",
       "figma": {
         "id": "15113:67057",
@@ -13157,7 +13157,7 @@
           "category": "Properties",
           "subject": "prop:Show After Time",
           "label": "Property \"Show After Time\"",
-          "status": "ignored",
+          "status": "fail",
           "title": "Figma property \"Show After Time\" has no equivalent in code",
           "owner": "Dev",
           "detail": "boolean property",
@@ -13181,14 +13181,7 @@
             "info": 0
           },
           "brands": [],
-          "variants": [],
-          "ignored": {
-            "reason": "Same behaviour, different naming: \"Show After Time\" maps to the min prop in TimePicker; in TimeSelect the range comes from the options list. Not a defect.",
-            "at": "2026-12-06T10:37:36.149Z",
-            "by": "frontenddev.ai",
-            "github": null
-          },
-          "was": "fail"
+          "variants": []
         },
         {
           "key": "Properties|prop:Type",
@@ -13320,7 +13313,7 @@
     "checks": {
       "pass": 42,
       "warn": 3,
-      "fail": 9
+      "fail": 10
     },
     "byCategory": {
       "Naming": {
@@ -13331,7 +13324,7 @@
       "Properties": {
         "pass": 4,
         "warn": 0,
-        "fail": 4
+        "fail": 5
       },
       "Tokens": {
         "pass": 1,
@@ -13371,7 +13364,7 @@
       },
       "Dev": {
         "warn": 0,
-        "fail": 5
+        "fail": 6
       },
       "Both": {
         "warn": 0,
@@ -13479,6 +13472,12 @@
             "component": "15113:67057",
             "key": "Properties|prop:Show Current Time",
             "title": "Figma property \"Show Current Time\" has no equivalent in code",
+            "componentName": "Time Picker"
+          },
+          {
+            "component": "15113:67057",
+            "key": "Properties|prop:Show After Time",
+            "title": "Figma property \"Show After Time\" has no equivalent in code",
             "componentName": "Time Picker"
           },
           {
@@ -14087,19 +14086,6 @@
       {
         "component": "Time Picker",
         "componentKey": "15113:67057",
-        "key": "Properties|prop:Show After Time",
-        "category": "Properties",
-        "title": "Figma property \"Show After Time\" has no equivalent in code",
-        "was": "fail",
-        "owner": "Dev",
-        "reason": "Same behaviour, different naming: \"Show After Time\" maps to the min prop in TimePicker; in TimeSelect the range comes from the options list. Not a defect.",
-        "at": "2026-12-06T10:37:36.149Z",
-        "by": "frontenddev.ai",
-        "github": null
-      },
-      {
-        "component": "Time Picker",
-        "componentKey": "15113:67057",
         "key": "Properties|code-only",
         "category": "Properties",
         "title": "Code has props with no Figma property",
@@ -14290,6 +14276,19 @@
         "subject": "prop:Show Current Time",
         "status": "fail",
         "title": "Figma property \"Show Current Time\" has no equivalent in code",
+        "detail": "boolean property",
+        "owner": "Dev",
+        "brands": [],
+        "variants": 0
+      },
+      {
+        "component": "Time Picker",
+        "componentKey": "15113:67057",
+        "key": "Properties|prop:Show After Time",
+        "category": "Properties",
+        "subject": "prop:Show After Time",
+        "status": "fail",
+        "title": "Figma property \"Show After Time\" has no equivalent in code",
         "detail": "boolean property",
         "owner": "Dev",
         "brands": [],
@@ -14958,33 +14957,9 @@
     "since": "2026-12-04T03:21:34.628Z",
     "previousScore": 81,
     "newFails": [],
-    "fixed": [
-      {
-        "status": "fail",
-        "component": "Time Picker",
-        "title": "Figma property \"Show After Time\" has no equivalent in code",
-        "category": "Properties",
-        "now": "ignored"
-      }
-    ]
+    "fixed": []
   },
   "activity": [
-    {
-      "at": "2026-12-06T10:37:36.149Z",
-      "action": "ignore",
-      "check": "data-entry",
-      "by": "frontenddev.ai",
-      "github": null,
-      "reason": "Same behaviour, different naming: \"Show After Time\" maps to the min prop in TimePicker; in TimeSelect the range comes from the options list. Not a defect.",
-      "items": [
-        {
-          "component": "15113:67057",
-          "key": "Properties|prop:Show After Time",
-          "title": "Figma property \"Show After Time\" has no equivalent in code",
-          "componentName": "Time Picker"
-        }
-      ]
-    },
     {
       "at": "2026-12-06T10:37:23.671Z",
       "action": "ignore",

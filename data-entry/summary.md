@@ -6,9 +6,6 @@
 |---|---|---|---|---|
 | 1 | 3 | 2 | 0 | 0 |
 
-### 1 fixed
-- Time Picker: Figma property "Show After Time" has no equivalent in code
-
 ### Biggest themes
 - 🔴 Text contrast is too low in Figma: 2 components (Design)
 - 🔴 Looks different from design: 1 component (Both)

@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-06T10:41:21.829Z",
+  "generatedAt": "2026-12-06T10:41:33.893Z",
   "entries": [
     {
       "id": "actions",
@@ -718,7 +718,7 @@
       "name": "Data entry",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=12636-16156",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-12-06T10:41:14.877Z",
+      "ranAt": "2026-12-06T10:41:15.134Z",
       "ok": true,
       "history": [
         {
@@ -838,7 +838,7 @@
           "score": 81
         },
         {
-          "at": "2026-12-06T10:41:14.877Z",
+          "at": "2026-12-06T10:41:15.134Z",
           "score": 81
         }
       ],
@@ -895,7 +895,7 @@
         {
           "name": "Time Picker",
           "status": "Drifted",
-          "score": 44
+          "score": 39
         }
       ],
       "score": 81,
@@ -913,7 +913,7 @@
       },
       "previousScore": 81,
       "newFails": 0,
-      "fixed": 1,
+      "fixed": 0,
       "tokenSource": {
         "exportedAt": "2026-11-16T12:49:41.258Z",
         "stale": true
@@ -923,7 +923,7 @@
         "Looks different from design",
         "A control shows no focus indicator"
       ],
-      "ignored": 45,
+      "ignored": 44,
       "place": {
         "group": "CORE COMPONENTS",
         "section": "DATA ENTRY",
