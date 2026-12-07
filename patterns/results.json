@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-12-04T03:31:14.553Z",
-    "durationMs": 178856,
+    "generatedAt": "2026-12-07T12:14:09.692Z",
+    "durationMs": 224148,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -28,9 +28,9 @@
       "file": {
         "name": "Component Library",
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
-        "lastModified": "2026-12-02T15:30:58Z"
+        "lastModified": "2026-12-07T09:42:30Z"
       },
-      "exportedAt": "2026-12-04T03:30:26.865Z",
+      "exportedAt": "2026-12-07T12:12:34.739Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -2665,6 +2665,140 @@
       "code": null,
       "checks": [
         {
+          "key": "Accessibility|design:contrast",
+          "category": "Accessibility",
+          "subject": "design:contrast",
+          "label": "Text contrast in Figma",
+          "status": "fail",
+          "title": "Text contrast is too low in Figma",
+          "owner": "Design",
+          "detail": "1.55:1, needs 4.5:1 · #FFFFFF on #CDD0D2",
+          "meta": {
+            "rule": "design-contrast",
+            "source": "design",
+            "impact": "serious"
+          },
+          "instances": [
+            {
+              "status": "fail",
+              "brand": "Dragonpass",
+              "variant": "Breakpoint=Desktop, Gradient=Dark",
+              "detail": "1.55:1, needs 4.5:1 · #FFFFFF on #CDD0D2",
+              "figma": null,
+              "code": null,
+              "image": null,
+              "extra": {
+                "ratio": 1.55,
+                "required": 4.5,
+                "fg": "#FFFFFF",
+                "bg": "#CDD0D2",
+                "fgToken": null,
+                "bgToken": null,
+                "size": 18,
+                "weight": 400,
+                "layer": "Subtitle",
+                "assumed": false
+              }
+            },
+            {
+              "status": "pass",
+              "brand": "Dragonpass",
+              "variant": "Breakpoint=Mobile Web, Gradient=Light",
+              "detail": "7.79:1, needs 4.5:1 · #535252 on #FFFFFF (no background in the component, measured on white)",
+              "figma": null,
+              "code": null,
+              "image": null,
+              "extra": {
+                "ratio": 7.79,
+                "required": 4.5,
+                "fg": "#535252",
+                "bg": "#FFFFFF",
+                "fgToken": null,
+                "bgToken": null,
+                "size": 16,
+                "weight": 400,
+                "layer": "Subtitle",
+                "assumed": true
+              }
+            },
+            {
+              "status": "pass",
+              "brand": "Dragonpass",
+              "variant": "Breakpoint=Mobile App, Gradient=Light",
+              "detail": "7.79:1, needs 4.5:1 · #535252 on #FFFFFF (no background in the component, measured on white)",
+              "figma": null,
+              "code": null,
+              "image": null,
+              "extra": {
+                "ratio": 7.79,
+                "required": 4.5,
+                "fg": "#535252",
+                "bg": "#FFFFFF",
+                "fgToken": null,
+                "bgToken": null,
+                "size": 16,
+                "weight": 400,
+                "layer": "Subtitle",
+                "assumed": true
+              }
+            },
+            {
+              "status": "pass",
+              "brand": "Dragonpass",
+              "variant": "Breakpoint=Tablet, Gradient=Light",
+              "detail": "7.79:1, needs 4.5:1 · #535252 on #FFFFFF (no background in the component, measured on white)",
+              "figma": null,
+              "code": null,
+              "image": null,
+              "extra": {
+                "ratio": 7.79,
+                "required": 4.5,
+                "fg": "#535252",
+                "bg": "#FFFFFF",
+                "fgToken": null,
+                "bgToken": null,
+                "size": 18,
+                "weight": 400,
+                "layer": "Subtitle",
+                "assumed": true
+              }
+            },
+            {
+              "status": "pass",
+              "brand": "Dragonpass",
+              "variant": "Breakpoint=Desktop, Gradient=Light",
+              "detail": "7.79:1, needs 4.5:1 · #535252 on #FFFFFF",
+              "figma": null,
+              "code": null,
+              "image": null,
+              "extra": {
+                "ratio": 7.79,
+                "required": 4.5,
+                "fg": "#535252",
+                "bg": "#FFFFFF",
+                "fgToken": null,
+                "bgToken": null,
+                "size": 18,
+                "weight": 400,
+                "layer": "Subtitle",
+                "assumed": false
+              }
+            }
+          ],
+          "counts": {
+            "pass": 4,
+            "warn": 0,
+            "fail": 1,
+            "info": 0
+          },
+          "brands": [
+            "Dragonpass"
+          ],
+          "variants": [
+            "Breakpoint=Desktop, Gradient=Dark"
+          ]
+        },
+        {
           "key": "Naming|name",
           "category": "Naming",
           "subject": "name",
@@ -4545,9 +4679,9 @@
       "ignored": 27
     },
     "checks": {
-      "pass": 41,
+      "pass": 14,
       "warn": 0,
-      "fail": 0
+      "fail": 1
     },
     "byCategory": {
       "Naming": {
@@ -4573,7 +4707,7 @@
       "Accessibility": {
         "pass": 14,
         "warn": 0,
-        "fail": 0
+        "fail": 1
       },
       "Interaction": {
         "pass": 0,
@@ -4594,7 +4728,7 @@
     "byOwner": {
       "Design": {
         "warn": 0,
-        "fail": 0
+        "fail": 1
       },
       "Dev": {
         "warn": 0,
@@ -4605,10 +4739,27 @@
         "fail": 0
       }
     },
-    "themes": [],
+    "themes": [
+      {
+        "category": "Accessibility",
+        "title": "Text contrast is too low in Figma",
+        "status": "fail",
+        "owner": "Design",
+        "components": [
+          "LP / Hero"
+        ],
+        "items": [
+          {
+            "component": "16857:70176",
+            "key": "Accessibility|design:contrast",
+            "title": "Text contrast is too low in Figma",
+            "componentName": "LP / Hero"
+          }
+        ]
+      }
+    ],
     "works": [
-      "37 of 45 design tokens have the same value in code across every brand",
-      "No failures in: Accessibility"
+      "37 of 45 design tokens have the same value in code across every brand"
     ],
     "ignored": [
       {
@@ -4964,22 +5115,40 @@
       }
     ],
     "brokenComponents": [],
-    "issues": []
+    "issues": [
+      {
+        "component": "LP / Hero",
+        "componentKey": "16857:70176",
+        "key": "Accessibility|design:contrast",
+        "category": "Accessibility",
+        "subject": "design:contrast",
+        "status": "fail",
+        "title": "Text contrast is too low in Figma",
+        "detail": "1.55:1, needs 4.5:1 · #FFFFFF on #CDD0D2",
+        "owner": "Design",
+        "brands": [
+          "Dragonpass"
+        ],
+        "variants": 1
+      }
+    ]
   },
   "a11y": {
     "ran": true,
     "scans": 0,
-    "designChecks": 53,
+    "designChecks": 58,
     "brands": [],
     "counts": {
       "critical": 0,
-      "serious": 0,
+      "serious": 1,
       "moderate": 0,
       "minor": 0
     },
-    "total": 0,
-    "components": 0,
-    "byBrand": {},
+    "total": 1,
+    "components": 1,
+    "byBrand": {
+      "Dragonpass": 1
+    },
     "criteria": [
       {
         "sc": "1.4.3",
@@ -4987,8 +5156,8 @@
         "level": "AA",
         "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum",
         "auto": true,
-        "status": "pass",
-        "issues": 0
+        "status": "fail",
+        "issues": 1
       },
       {
         "sc": "1.4.11",
@@ -5324,12 +5493,80 @@
       "tested": 2,
       "total": 55
     },
-    "issues": []
+    "issues": [
+      {
+        "items": [
+          {
+            "component": "16857:70176",
+            "key": "Accessibility|design:contrast",
+            "title": "Text contrast is too low in Figma",
+            "componentName": "LP / Hero"
+          }
+        ],
+        "rule": "design-contrast",
+        "criterion": {
+          "sc": "1.4.3",
+          "name": "Contrast (minimum)",
+          "level": "AA",
+          "url": "https://www.w3.org/WAI/WCAG22/Understanding/contrast-minimum",
+          "auto": true
+        },
+        "title": "Text contrast is too low in Figma",
+        "why": "The design itself doesn't reach the minimum, so code built to spec will fail too.",
+        "fix": "Change the brand value of the text or background token in Figma until the pair reaches 4.5:1 (3:1 for large text).",
+        "impact": "serious",
+        "status": "fail",
+        "owner": "Design",
+        "source": "design",
+        "help": null,
+        "components": [
+          {
+            "name": "LP / Hero",
+            "key": "16857:70176"
+          }
+        ],
+        "where": [
+          {
+            "checkKey": "Accessibility|design:contrast",
+            "title": "Text contrast is too low in Figma",
+            "component": "LP / Hero",
+            "componentKey": "16857:70176",
+            "brand": "Dragonpass",
+            "variants": [
+              "Breakpoint=Desktop, Gradient=Dark"
+            ],
+            "status": "fail",
+            "detail": "1.55:1, needs 4.5:1 · #FFFFFF on #CDD0D2",
+            "contrast": {
+              "ratio": 1.55,
+              "required": 4.5,
+              "fg": "#FFFFFF",
+              "bg": "#CDD0D2",
+              "fgToken": null,
+              "bgToken": null,
+              "assumed": false,
+              "variant": "Breakpoint=Desktop, Gradient=Dark"
+            },
+            "design": null,
+            "target": null,
+            "size": null
+          }
+        ],
+        "occurrences": 1
+      }
+    ]
   },
   "delta": {
-    "since": "2026-12-03T00:47:57.490Z",
+    "since": "2026-12-04T03:31:14.553Z",
     "previousScore": 0,
-    "newFails": [],
+    "newFails": [
+      {
+        "status": "fail",
+        "component": "LP / Hero",
+        "title": "Text contrast is too low in Figma",
+        "category": "Accessibility"
+      }
+    ],
     "fixed": []
   },
   "activity": [

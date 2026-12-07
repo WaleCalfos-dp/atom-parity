@@ -6,4 +6,10 @@
 |---|---|---|---|---|
 | 0 | 0 | 0 | 0 | 0 |
 
+### 1 new failure
+- **LP / Hero**: Text contrast is too low in Figma _(Accessibility)_
+
+### Biggest themes
+- 🔴 Text contrast is too low in Figma: 1 component (Design)
+
 [Open the full report](https://walecalfos-dp.github.io/atom-parity/patterns/)
