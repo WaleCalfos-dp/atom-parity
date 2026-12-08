@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-12-07T11:50:34.015Z",
-    "durationMs": 395375,
+    "generatedAt": "2026-12-08T13:22:12.549Z",
+    "durationMs": 267093,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -28,9 +28,9 @@
       "file": {
         "name": "Component Library",
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
-        "lastModified": "2026-12-07T09:42:30Z"
+        "lastModified": "2026-12-08T11:30:31Z"
       },
-      "exportedAt": "2026-12-07T11:45:46.687Z",
+      "exportedAt": "2026-12-08T13:20:49.300Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -7593,7 +7593,7 @@
       "key": "14969:20257",
       "name": "List",
       "status": "Drifted",
-      "score": 75,
+      "score": 88,
       "match": "exact",
       "figma": {
         "id": "14969:20257",
@@ -7607,10 +7607,10 @@
         "url": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=14969-20257"
       },
       "code": {
-        "title": "Data Entry/List",
+        "title": "Data Display/List",
         "stories": 7,
-        "story": "data-entry-list--usage",
-        "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-entry-list--usage"
+        "story": "data-display-list--usage",
+        "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-display-list--usage"
       },
       "props": {
         "props": [
@@ -7690,14 +7690,14 @@
           "status": "pass",
           "title": "Name matches 1:1",
           "owner": "Both",
-          "detail": "List ↔ Data Entry/List",
+          "detail": "List ↔ Data Display/List",
           "meta": null,
           "instances": [
             {
               "status": "pass",
               "brand": null,
               "variant": null,
-              "detail": "List ↔ Data Entry/List",
+              "detail": "List ↔ Data Display/List",
               "figma": null,
               "code": null,
               "image": null,
@@ -7718,17 +7718,17 @@
           "category": "Naming",
           "subject": "group",
           "label": "Category",
-          "status": "warn",
-          "title": "Grouped under a different category",
+          "status": "pass",
+          "title": "Grouped under the same category",
           "owner": "Both",
-          "detail": "Figma \"DATA DISPLAY\" · Storybook \"Data Entry\"",
+          "detail": "Figma \"DATA DISPLAY\" · Storybook \"Data Display\"",
           "meta": null,
           "instances": [
             {
-              "status": "warn",
+              "status": "pass",
               "brand": null,
               "variant": null,
-              "detail": "Figma \"DATA DISPLAY\" · Storybook \"Data Entry\"",
+              "detail": "Figma \"DATA DISPLAY\" · Storybook \"Data Display\"",
               "figma": null,
               "code": null,
               "image": null,
@@ -7736,8 +7736,8 @@
             }
           ],
           "counts": {
-            "pass": 0,
-            "warn": 1,
+            "pass": 1,
+            "warn": 0,
             "fail": 0,
             "info": 0
           },
@@ -10918,7 +10918,7 @@
     }
   ],
   "summary": {
-    "score": 88,
+    "score": 90,
     "headline": "3 of 7 Figma components match Storybook. 3 have drifted and 1 is broken.",
     "components": {
       "total": 13,
@@ -10932,14 +10932,14 @@
       "ignored": 6
     },
     "checks": {
-      "pass": 46,
-      "warn": 13,
+      "pass": 47,
+      "warn": 12,
       "fail": 7
     },
     "byCategory": {
       "Naming": {
-        "pass": 22,
-        "warn": 4,
+        "pass": 23,
+        "warn": 3,
         "fail": 1
       },
       "Properties": {
@@ -10988,7 +10988,7 @@
         "fail": 4
       },
       "Both": {
-        "warn": 4,
+        "warn": 3,
         "fail": 3
       }
     },
@@ -12596,19 +12596,6 @@
       {
         "component": "List",
         "componentKey": "14969:20257",
-        "key": "Naming|group",
-        "category": "Naming",
-        "subject": "group",
-        "status": "warn",
-        "title": "Grouped under a different category",
-        "detail": "Figma \"DATA DISPLAY\" · Storybook \"Data Entry\"",
-        "owner": "Both",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "List",
-        "componentKey": "14969:20257",
         "key": "Documentation|docs-figma",
         "category": "Documentation",
         "subject": "docs-figma",
@@ -13020,7 +13007,7 @@
     "issues": []
   },
   "delta": {
-    "since": "2026-12-04T03:18:31.509Z",
+    "since": "2026-12-07T11:50:34.015Z",
     "previousScore": 88,
     "newFails": [],
     "fixed": []

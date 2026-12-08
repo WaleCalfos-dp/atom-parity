@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-12-06T10:42:43.039Z",
-    "durationMs": 151403,
+    "generatedAt": "2026-12-08T13:25:56.109Z",
+    "durationMs": 223524,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -28,9 +28,9 @@
       "file": {
         "name": "Component Library",
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
-        "lastModified": "2026-12-04T13:02:19Z"
+        "lastModified": "2026-12-08T11:30:31Z"
       },
-      "exportedAt": "2026-12-06T10:41:35.353Z",
+      "exportedAt": "2026-12-08T13:24:23.670Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -2364,7 +2364,7 @@
               "status": "warn",
               "brand": "Investec",
               "variant": "State=Default, Checked=False",
-              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/poppins-786cb506.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/cabin-d3c2eeca.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
               "figma": null,
               "code": null,
               "image": null,
@@ -14948,46 +14948,10 @@
     ]
   },
   "delta": {
-    "since": "2026-12-04T03:21:34.628Z",
-    "previousScore": 81,
+    "since": "2026-12-06T10:42:43.039Z",
+    "previousScore": 89,
     "newFails": [],
-    "fixed": [
-      {
-        "status": "fail",
-        "component": "Time Picker",
-        "title": "Figma property \"Show Buttons\" has no equivalent in code",
-        "category": "Properties",
-        "now": "ignored"
-      },
-      {
-        "status": "fail",
-        "component": "Time Picker",
-        "title": "Figma property \"Show Before Time\" has no equivalent in code",
-        "category": "Properties",
-        "now": "ignored"
-      },
-      {
-        "status": "fail",
-        "component": "Time Picker",
-        "title": "Figma property \"Show Current Time\" has no equivalent in code",
-        "category": "Properties",
-        "now": "ignored"
-      },
-      {
-        "status": "fail",
-        "component": "Time Picker",
-        "title": "Figma property \"Show After Time\" has no equivalent in code",
-        "category": "Properties",
-        "now": "ignored"
-      },
-      {
-        "status": "fail",
-        "component": "Time Picker",
-        "title": "Figma property \"Type\" has no equivalent in code",
-        "category": "Properties",
-        "now": "ignored"
-      }
-    ]
+    "fixed": []
   },
   "activity": [
     {

@@ -1,18 +1,14 @@
 {
-  "generatedAt": "2026-12-07T12:17:07.973Z",
+  "generatedAt": "2026-12-08T13:51:08.357Z",
   "entries": [
     {
       "id": "actions",
       "name": "Actions",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=12636-10129",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-12-07T11:33:21.273Z",
+      "ranAt": "2026-12-08T13:15:00.239Z",
       "ok": true,
       "history": [
-        {
-          "at": "2026-11-23T10:46:45.259Z",
-          "score": 21
-        },
         {
           "at": "2026-11-23T16:24:45.714Z",
           "score": 21
@@ -128,6 +124,10 @@
         {
           "at": "2026-12-07T11:33:21.273Z",
           "score": 98
+        },
+        {
+          "at": "2026-12-08T13:15:00.239Z",
+          "score": 98
         }
       ],
       "preview": {
@@ -236,13 +236,9 @@
       "name": "System feedback",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=12636-15503",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-12-07T11:36:45.481Z",
+      "ranAt": "2026-12-08T13:17:45.407Z",
       "ok": true,
       "history": [
-        {
-          "at": "2026-11-18T10:42:04.794Z",
-          "score": 22
-        },
         {
           "at": "2026-11-18T14:15:48.013Z",
           "score": 22
@@ -358,6 +354,10 @@
         {
           "at": "2026-12-07T11:36:45.481Z",
           "score": 95
+        },
+        {
+          "at": "2026-12-08T13:17:45.407Z",
+          "score": 95
         }
       ],
       "preview": null,
@@ -467,13 +467,9 @@
       "name": "Data display",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=12636-15608",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-12-07T11:50:34.015Z",
+      "ranAt": "2026-12-08T13:22:12.549Z",
       "ok": true,
       "history": [
-        {
-          "at": "2026-11-18T10:44:19.290Z",
-          "score": 22
-        },
         {
           "at": "2026-11-18T14:21:39.305Z",
           "score": 22
@@ -589,6 +585,10 @@
         {
           "at": "2026-12-07T11:50:34.015Z",
           "score": 88
+        },
+        {
+          "at": "2026-12-08T13:22:12.549Z",
+          "score": 90
         }
       ],
       "preview": {
@@ -639,7 +639,7 @@
         {
           "name": "List",
           "status": "Drifted",
-          "score": 75
+          "score": 88
         },
         {
           "name": "Module Node",
@@ -667,7 +667,7 @@
           "score": null
         }
       ],
-      "score": 88,
+      "score": 90,
       "headline": "3 of 7 Figma components match Storybook. 3 have drifted and 1 is broken.",
       "counts": {
         "total": 13,
@@ -718,13 +718,9 @@
       "name": "Data entry",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=12636-16156",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-12-06T10:42:43.039Z",
+      "ranAt": "2026-12-08T13:25:56.109Z",
       "ok": true,
       "history": [
-        {
-          "at": "2026-11-18T10:46:12.520Z",
-          "score": 35
-        },
         {
           "at": "2026-11-18T14:25:09.836Z",
           "score": 35
@@ -840,6 +836,10 @@
         {
           "at": "2026-12-06T10:42:43.039Z",
           "score": 89
+        },
+        {
+          "at": "2026-12-08T13:25:56.109Z",
+          "score": 89
         }
       ],
       "preview": {
@@ -911,9 +911,9 @@
         "missingInDesign": 0,
         "ignored": 3
       },
-      "previousScore": 81,
+      "previousScore": 89,
       "newFails": 0,
-      "fixed": 5,
+      "fixed": 0,
       "tokenSource": {
         "exportedAt": "2026-11-16T12:49:41.258Z",
         "stale": true
@@ -958,10 +958,6 @@
             "owner": "Design"
           }
         ]
-      },
-      "stale": {
-        "at": "2026-12-07T11:55:26.126Z",
-        "error": "page.goto: Timeout 30000ms exceeded."
       }
     },
     {
@@ -969,13 +965,9 @@
       "name": "Layout",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=12636-16264",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-12-04T03:23:04.439Z",
+      "ranAt": "2026-12-08T13:31:58.378Z",
       "ok": true,
       "history": [
-        {
-          "at": "2026-11-17T15:09:25.994Z",
-          "score": 32
-        },
         {
           "at": "2026-11-17T15:39:23.227Z",
           "score": 32
@@ -1091,6 +1083,10 @@
         {
           "at": "2026-12-04T03:23:04.439Z",
           "score": 100
+        },
+        {
+          "at": "2026-12-08T13:31:58.378Z",
+          "score": 100
         }
       ],
       "preview": null,
@@ -1146,10 +1142,6 @@
         "scans": 0,
         "designChecks": 0,
         "top": []
-      },
-      "stale": {
-        "at": "2026-12-07T12:04:20.454Z",
-        "error": "Couldn't find a Storybook index.json from https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/. Tried: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component/, https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/, https://dp-atom-ui-test.dragonpass.com.cn/"
       }
     },
     {
@@ -1157,13 +1149,9 @@
       "name": "Navigation",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=12636-16455",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-12-07T12:06:54.692Z",
+      "ranAt": "2026-12-08T13:36:15.717Z",
       "ok": true,
       "history": [
-        {
-          "at": "2026-11-18T14:29:50.179Z",
-          "score": 36
-        },
         {
           "at": "2026-11-18T15:42:09.150Z",
           "score": 36
@@ -1279,6 +1267,10 @@
         {
           "at": "2026-12-07T12:06:54.692Z",
           "score": 83
+        },
+        {
+          "at": "2026-12-08T13:36:15.717Z",
+          "score": 84
         }
       ],
       "preview": null,
@@ -1306,7 +1298,7 @@
         {
           "name": "Footer",
           "status": "Drifted",
-          "score": 88
+          "score": 94
         },
         {
           "name": "Tabs",
@@ -1319,7 +1311,7 @@
           "score": null
         }
       ],
-      "score": 83,
+      "score": 84,
       "headline": "3 of 5 Figma components match Storybook. 1 has drifted and 1 is broken.",
       "counts": {
         "total": 7,
@@ -1381,13 +1373,9 @@
       "name": "Images",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=15316-29477",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-12-07T12:08:32.693Z",
+      "ranAt": "2026-12-08T13:40:05.842Z",
       "ok": true,
       "history": [
-        {
-          "at": "2026-11-18T10:49:52.957Z",
-          "score": 15
-        },
         {
           "at": "2026-11-18T14:31:49.716Z",
           "score": 15
@@ -1503,6 +1491,10 @@
         {
           "at": "2026-12-07T12:08:32.693Z",
           "score": 100
+        },
+        {
+          "at": "2026-12-08T13:40:05.842Z",
+          "score": 100
         }
       ],
       "preview": null,
@@ -1565,13 +1557,9 @@
       "name": "System and typography",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=12636-16720",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-12-07T12:10:25.492Z",
+      "ranAt": "2026-12-08T13:44:25.268Z",
       "ok": true,
       "history": [
-        {
-          "at": "2026-11-18T10:14:04.242Z",
-          "score": 15
-        },
         {
           "at": "2026-11-18T10:51:27.919Z",
           "score": 15
@@ -1687,6 +1675,10 @@
         {
           "at": "2026-12-07T12:10:25.492Z",
           "score": 95
+        },
+        {
+          "at": "2026-12-08T13:44:25.268Z",
+          "score": 95
         }
       ],
       "preview": null,
@@ -1782,7 +1774,7 @@
       "name": "Patterns",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=12636-9694",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-12-07T12:14:09.692Z",
+      "ranAt": "2026-12-08T13:48:07.499Z",
       "ok": true,
       "history": [
         {
@@ -1891,6 +1883,10 @@
         },
         {
           "at": "2026-12-07T12:14:09.692Z",
+          "score": 0
+        },
+        {
+          "at": "2026-12-08T13:48:07.499Z",
           "score": 0
         }
       ],
@@ -2046,7 +2042,7 @@
         "ignored": 27
       },
       "previousScore": 0,
-      "newFails": 1,
+      "newFails": 0,
       "fixed": 0,
       "tokenSource": {
         "exportedAt": "2026-11-16T12:49:41.258Z",
@@ -2087,7 +2083,7 @@
       "name": "Product modules",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=15434-31355",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-12-07T12:17:07.504Z",
+      "ranAt": "2026-12-08T13:51:07.718Z",
       "ok": true,
       "history": [
         {
@@ -2197,6 +2193,10 @@
         {
           "at": "2026-12-07T12:17:07.504Z",
           "score": 62
+        },
+        {
+          "at": "2026-12-08T13:51:07.718Z",
+          "score": 62
         }
       ],
       "preview": {
@@ -2204,7 +2204,7 @@
         "status": "Broken",
         "variant": "Flight Delay / Flight Card",
         "brand": "Dragonpass",
-        "mismatch": 0.06323641842057924,
+        "mismatch": 0.06116207951070336,
         "figma": "product-modules/assets/figma/17265626171726562617dragonpass.png",
         "code": "product-modules/assets/code/17265626171726562617dragonpass.png"
       },

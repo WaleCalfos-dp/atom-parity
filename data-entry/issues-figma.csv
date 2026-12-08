@@ -8,7 +8,7 @@ Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=360-57017
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-entry-checkbox--usage
 Report: https://walecalfos-dp.github.io/atom-parity/data-entry/#c-360%3A57017
 
-Found by atom-parity on 2026-12-06","Task","High","atom-parity parity-visual fix-in-both","Atom Design System"
+Found by atom-parity on 2026-12-08","Task","High","atom-parity parity-visual fix-in-both","Atom Design System"
 "[Atom parity] Input: Text contrast is too low in Figma","3.19:1, needs 4.5:1 · #91908F on #FFFFFF
 
 Brands: Dragonpass
@@ -17,19 +17,19 @@ Variants: Type=Basic, Label Position=Outside, State=Default, Filled=No; Type=Bas
 Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=269-9758
 Report: https://walecalfos-dp.github.io/atom-parity/data-entry/#c-269%3A9758
 
-Found by atom-parity on 2026-12-06","Task","High","atom-parity parity-accessibility fix-in-figma","Atom Design System"
+Found by atom-parity on 2026-12-08","Task","High","atom-parity parity-accessibility fix-in-figma","Atom Design System"
 "[Atom parity] Radio Button: No description in Figma","Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=13003-7343
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/actions-radio-button--usage
 Report: https://walecalfos-dp.github.io/atom-parity/data-entry/#c-13003%3A7343
 
-Found by atom-parity on 2026-12-06","Task","Medium","atom-parity parity-documentation fix-in-figma","Atom Design System"
+Found by atom-parity on 2026-12-08","Task","Medium","atom-parity parity-documentation fix-in-figma","Atom Design System"
 "[Atom parity] Select: Semantic values live under ""State""","Error are semantic types, not interactive states. Use a ""Type"" property for them.
 
 Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=263-5381
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-entry-selectinput--usage
 Report: https://walecalfos-dp.github.io/atom-parity/data-entry/#c-263%3A5381
 
-Found by atom-parity on 2026-12-06","Task","High","atom-parity parity-naming fix-in-figma","Atom Design System"
+Found by atom-parity on 2026-12-08","Task","High","atom-parity parity-naming fix-in-figma","Atom Design System"
 "[Atom parity] Select: Text contrast is too low in Figma","3.19:1, needs 4.5:1 · #91908F on #FFFFFF
 
 Brands: Dragonpass
@@ -39,7 +39,7 @@ Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=263-5381
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-entry-selectinput--usage
 Report: https://walecalfos-dp.github.io/atom-parity/data-entry/#c-263%3A5381
 
-Found by atom-parity on 2026-12-06","Task","High","atom-parity parity-accessibility fix-in-figma","Atom Design System"
+Found by atom-parity on 2026-12-08","Task","High","atom-parity parity-accessibility fix-in-figma","Atom Design System"
 "[Atom parity] Switch: Field edge is hard to see in Figma","switch: fill 1.2:1, needs 3:1 · #ECEAE9 on #FFFFFF (measured on white)
 
 Brands: Dragonpass
@@ -49,9 +49,9 @@ Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=299-228
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-entry-switch--usage
 Report: https://walecalfos-dp.github.io/atom-parity/data-entry/#c-299%3A228
 
-Found by atom-parity on 2026-12-06","Task","Medium","atom-parity parity-accessibility fix-in-figma","Atom Design System"
+Found by atom-parity on 2026-12-08","Task","Medium","atom-parity parity-accessibility fix-in-figma","Atom Design System"
 "[Atom parity] Time Picker: No description in Figma","Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=15113-67057
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-entry-timepicker--usage
 Report: https://walecalfos-dp.github.io/atom-parity/data-entry/#c-15113%3A67057
 
-Found by atom-parity on 2026-12-06","Task","Medium","atom-parity parity-documentation fix-in-figma","Atom Design System"
+Found by atom-parity on 2026-12-08","Task","Medium","atom-parity parity-documentation fix-in-figma","Atom Design System"

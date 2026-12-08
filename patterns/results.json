@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-12-07T12:14:09.692Z",
-    "durationMs": 224148,
+    "generatedAt": "2026-12-08T13:48:07.499Z",
+    "durationMs": 222205,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -28,9 +28,9 @@
       "file": {
         "name": "Component Library",
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
-        "lastModified": "2026-12-07T09:42:30Z"
+        "lastModified": "2026-12-08T11:30:31Z"
       },
-      "exportedAt": "2026-12-07T12:12:34.739Z",
+      "exportedAt": "2026-12-08T13:46:31.067Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -2200,7 +2200,7 @@
       "suggestions": [
         {
           "name": "Footer",
-          "title": "Layout/Footer",
+          "title": "Navigation/Footer",
           "score": 0.5714285714285714
         }
       ],
@@ -2225,14 +2225,14 @@
           "status": "ignored",
           "title": "Not found in Storybook",
           "owner": "Dev",
-          "detail": "Possible matches: Layout/Footer. Rename it, or add it to components.aliases.",
+          "detail": "Possible matches: Navigation/Footer. Rename it, or add it to components.aliases.",
           "meta": null,
           "instances": [
             {
               "status": "fail",
               "brand": null,
               "variant": null,
-              "detail": "Possible matches: Layout/Footer. Rename it, or add it to components.aliases.",
+              "detail": "Possible matches: Navigation/Footer. Rename it, or add it to components.aliases.",
               "figma": null,
               "code": null,
               "image": null,
@@ -5557,16 +5557,9 @@
     ]
   },
   "delta": {
-    "since": "2026-12-04T03:31:14.553Z",
+    "since": "2026-12-07T12:14:09.692Z",
     "previousScore": 0,
-    "newFails": [
-      {
-        "status": "fail",
-        "component": "LP / Hero",
-        "title": "Text contrast is too low in Figma",
-        "category": "Accessibility"
-      }
-    ],
+    "newFails": [],
     "fixed": []
   },
   "activity": [

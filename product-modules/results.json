@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-12-07T12:17:07.504Z",
-    "durationMs": 177781,
+    "generatedAt": "2026-12-08T13:51:07.718Z",
+    "durationMs": 180187,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -28,9 +28,9 @@
       "file": {
         "name": "Component Library",
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
-        "lastModified": "2026-12-07T09:42:30Z"
+        "lastModified": "2026-12-08T11:30:31Z"
       },
-      "exportedAt": "2026-12-07T12:15:44.385Z",
+      "exportedAt": "2026-12-08T13:49:43.101Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -3536,15 +3536,15 @@
           "status": "warn",
           "title": "Visual differences",
           "owner": "Both",
-          "detail": "6.3% of pixels differ",
+          "detail": "6.1% of pixels differ",
           "meta": null,
           "instances": [
             {
               "status": "warn",
               "brand": "Dragonpass",
               "variant": "Flight Delay / Flight Card",
-              "detail": "6.3% of pixels differ",
-              "figma": "6.3%",
+              "detail": "6.1% of pixels differ",
+              "figma": "6.1%",
               "code": null,
               "image": {
                 "figma": "assets/figma/17265626171726562617dragonpass.png",
@@ -3883,7 +3883,7 @@
           "figma": "assets/figma/17265626171726562617dragonpass.png",
           "code": "assets/code/17265626171726562617dragonpass.png",
           "diff": "assets/diff/17265626171726562617dragonpass.png",
-          "mismatch": 0.06323641842057924,
+          "mismatch": 0.06116207951070336,
           "sizeDelta": {
             "w": 49,
             "h": 10
@@ -4358,7 +4358,7 @@
       "suggestions": [
         {
           "name": "List",
-          "title": "Data Entry/List",
+          "title": "Data Display/List",
           "score": 0.75
         }
       ],
@@ -4383,14 +4383,14 @@
           "status": "ignored",
           "title": "Not found in Storybook",
           "owner": "Dev",
-          "detail": "Possible matches: Data Entry/List. Rename it, or add it to components.aliases.",
+          "detail": "Possible matches: Data Display/List. Rename it, or add it to components.aliases.",
           "meta": null,
           "instances": [
             {
               "status": "fail",
               "brand": null,
               "variant": null,
-              "detail": "Possible matches: Data Entry/List. Rename it, or add it to components.aliases.",
+              "detail": "Possible matches: Data Display/List. Rename it, or add it to components.aliases.",
               "figma": null,
               "code": null,
               "image": null,
@@ -6170,7 +6170,7 @@
         "subject": "pixels",
         "status": "warn",
         "title": "Visual differences",
-        "detail": "6.3% of pixels differ",
+        "detail": "6.1% of pixels differ",
         "owner": "Both",
         "brands": [
           "Dragonpass"
@@ -6771,7 +6771,7 @@
     ]
   },
   "delta": {
-    "since": "2026-12-04T03:33:54.237Z",
+    "since": "2026-12-07T12:17:07.504Z",
     "previousScore": 62,
     "newFails": [],
     "fixed": []
