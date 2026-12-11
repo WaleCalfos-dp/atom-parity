@@ -5,70 +5,70 @@ Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=15567-40690
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-display-emptystate--usage
 Report: https://walecalfos-dp.github.io/atom-parity/data-display/#c-15567%3A40690
 
-Found by atom-parity on 2026-12-10","Task","Medium","atom-parity parity-naming fix-in-both","Atom Design System"
+Found by atom-parity on 2026-12-11","Task","Medium","atom-parity parity-naming fix-in-both","Atom Design System"
 "[Atom parity] Empty State: Figma property ""Show Subtitle"" has no equivalent in code","boolean property
 
 Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=15567-40690
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-display-emptystate--usage
 Report: https://walecalfos-dp.github.io/atom-parity/data-display/#c-15567%3A40690
 
-Found by atom-parity on 2026-12-10","Task","High","atom-parity parity-properties fix-in-code","Atom Design System"
+Found by atom-parity on 2026-12-11","Task","High","atom-parity parity-properties fix-in-code","Atom Design System"
 "[Atom parity] Empty State: Figma property ""Subtitle"" has no equivalent in code","text property
 
 Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=15567-40690
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-display-emptystate--usage
 Report: https://walecalfos-dp.github.io/atom-parity/data-display/#c-15567%3A40690
 
-Found by atom-parity on 2026-12-10","Task","Medium","atom-parity parity-properties fix-in-code","Atom Design System"
+Found by atom-parity on 2026-12-11","Task","Medium","atom-parity parity-properties fix-in-code","Atom Design System"
 "[Atom parity] Empty State: Figma property ""Show Slot Top"" has no equivalent in code","boolean property
 
 Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=15567-40690
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-display-emptystate--usage
 Report: https://walecalfos-dp.github.io/atom-parity/data-display/#c-15567%3A40690
 
-Found by atom-parity on 2026-12-10","Task","High","atom-parity parity-properties fix-in-code","Atom Design System"
+Found by atom-parity on 2026-12-11","Task","High","atom-parity parity-properties fix-in-code","Atom Design System"
 "[Atom parity] Empty State: Figma property ""Show Slot Bottom"" has no equivalent in code","boolean property
 
 Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=15567-40690
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-display-emptystate--usage
 Report: https://walecalfos-dp.github.io/atom-parity/data-display/#c-15567%3A40690
 
-Found by atom-parity on 2026-12-10","Task","High","atom-parity parity-properties fix-in-code","Atom Design System"
+Found by atom-parity on 2026-12-11","Task","High","atom-parity parity-properties fix-in-code","Atom Design System"
 "[Atom parity] Empty State: Figma property ""Show Buttons"" has no equivalent in code","boolean property
 
 Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=15567-40690
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-display-emptystate--usage
 Report: https://walecalfos-dp.github.io/atom-parity/data-display/#c-15567%3A40690
 
-Found by atom-parity on 2026-12-10","Task","High","atom-parity parity-properties fix-in-code","Atom Design System"
+Found by atom-parity on 2026-12-11","Task","High","atom-parity parity-properties fix-in-code","Atom Design System"
 "[Atom parity] Empty State: Figma ""Status"" is ""type"" in code","Rename one side so names match 1:1 (paired by matching values)
 
 Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=15567-40690
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-display-emptystate--usage
 Report: https://walecalfos-dp.github.io/atom-parity/data-display/#c-15567%3A40690
 
-Found by atom-parity on 2026-12-10","Task","High","atom-parity parity-naming fix-in-both","Atom Design System"
+Found by atom-parity on 2026-12-11","Task","High","atom-parity parity-naming fix-in-both","Atom Design System"
 "[Atom parity] Empty State: Status values missing in code","Missing in code: Information (closest: info) · Only in code: info
 
 Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=15567-40690
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-display-emptystate--usage
 Report: https://walecalfos-dp.github.io/atom-parity/data-display/#c-15567%3A40690
 
-Found by atom-parity on 2026-12-10","Task","High","atom-parity parity-properties fix-in-both","Atom Design System"
+Found by atom-parity on 2026-12-11","Task","High","atom-parity parity-properties fix-in-both","Atom Design System"
 "[Atom parity] Empty State: ""error"" is a retired term in code","Use ""danger"" instead (type)
 
 Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=15567-40690
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-display-emptystate--usage
 Report: https://walecalfos-dp.github.io/atom-parity/data-display/#c-15567%3A40690
 
-Found by atom-parity on 2026-12-10","Task","Medium","atom-parity parity-naming fix-in-code","Atom Design System"
+Found by atom-parity on 2026-12-11","Task","Medium","atom-parity parity-naming fix-in-code","Atom Design System"
 "[Atom parity] Empty State: 1 of 5 variants can't be shown in code","Status=Information
 
 Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=15567-40690
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-display-emptystate--usage
 Report: https://walecalfos-dp.github.io/atom-parity/data-display/#c-15567%3A40690
 
-Found by atom-parity on 2026-12-10","Task","Medium","atom-parity parity-properties fix-in-both","Atom Design System"
+Found by atom-parity on 2026-12-11","Task","Medium","atom-parity parity-properties fix-in-both","Atom Design System"
 "[Atom parity] Empty State: Console errors while rendering","Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/cabin-d3c2eeca.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.
 
 Brands: Dragonpass, Mastercard, Investec
@@ -78,7 +78,7 @@ Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=15567-40690
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-display-emptystate--usage
 Report: https://walecalfos-dp.github.io/atom-parity/data-display/#c-15567%3A40690
 
-Found by atom-parity on 2026-12-10","Task","Medium","atom-parity parity-rendering fix-in-code","Atom Design System"
+Found by atom-parity on 2026-12-11","Task","Medium","atom-parity parity-rendering fix-in-code","Atom Design System"
 "[Atom parity] Empty State: Height differs from design","Design 106px · Code 40px
 
 Brands: Dragonpass
@@ -88,7 +88,7 @@ Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=15567-40690
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-display-emptystate--usage
 Report: https://walecalfos-dp.github.io/atom-parity/data-display/#c-15567%3A40690
 
-Found by atom-parity on 2026-12-10","Task","High","atom-parity parity-visual fix-in-both","Atom Design System"
+Found by atom-parity on 2026-12-11","Task","High","atom-parity parity-visual fix-in-both","Atom Design System"
 "[Atom parity] Empty State: Width differs from design","Design 342px · Code 40px (label text may differ)
 
 Brands: Dragonpass
@@ -98,4 +98,4 @@ Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=15567-40690
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-display-emptystate--usage
 Report: https://walecalfos-dp.github.io/atom-parity/data-display/#c-15567%3A40690
 
-Found by atom-parity on 2026-12-10","Task","Medium","atom-parity parity-visual fix-in-both","Atom Design System"
+Found by atom-parity on 2026-12-11","Task","Medium","atom-parity parity-visual fix-in-both","Atom Design System"
