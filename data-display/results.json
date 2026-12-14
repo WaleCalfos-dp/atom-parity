@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-12-11T18:18:32.037Z",
-    "durationMs": 264612,
+    "generatedAt": "2026-12-14T17:39:21.157Z",
+    "durationMs": 252618,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -28,9 +28,9 @@
       "file": {
         "name": "Component Library",
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
-        "lastModified": "2026-12-10T20:12:15Z"
+        "lastModified": "2026-12-14T14:10:16Z"
       },
-      "exportedAt": "2026-12-11T18:17:26.085Z",
+      "exportedAt": "2026-12-14T17:38:15.009Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -3631,7 +3631,7 @@
       "key": "14347:6046",
       "name": "Content Block",
       "status": "Drifted",
-      "score": 94,
+      "score": 85,
       "match": "exact",
       "figma": {
         "id": "14347:6046",
@@ -3641,7 +3641,7 @@
         "group": "CORE COMPONENTS",
         "order": 4,
         "pageOrder": 29,
-        "variants": 20,
+        "variants": 21,
         "url": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=14347-6046"
       },
       "code": {
@@ -3712,6 +3712,15 @@
             "codeDefault": "false"
           },
           {
+            "figma": "Show Badge",
+            "figmaType": "BOOLEAN",
+            "options": [],
+            "default": false,
+            "codeArg": null,
+            "how": "missing",
+            "values": []
+          },
+          {
             "figma": "Type",
             "figmaType": "VARIANT",
             "options": [
@@ -3721,7 +3730,7 @@
               "Large Icon Top",
               "Large Icon Centred",
               "Country Flag",
-              "Large Country Flag",
+              "Large Country Flag Centred",
               "Continent",
               "Large Continent",
               "Checkbox Left",
@@ -3734,7 +3743,8 @@
               "Switch Right",
               "Payment Icon",
               "Payment Icon Selectable",
-              "Button"
+              "Button",
+              "Large Country Flag Top"
             ],
             "default": "Plain",
             "codeArg": null,
@@ -4059,6 +4069,37 @@
           "variants": []
         },
         {
+          "key": "Properties|prop:Show Badge",
+          "category": "Properties",
+          "subject": "prop:Show Badge",
+          "label": "Property \"Show Badge\"",
+          "status": "fail",
+          "title": "Figma property \"Show Badge\" has no equivalent in code",
+          "owner": "Dev",
+          "detail": "boolean property",
+          "meta": null,
+          "instances": [
+            {
+              "status": "fail",
+              "brand": null,
+              "variant": null,
+              "detail": "boolean property",
+              "figma": null,
+              "code": null,
+              "image": null,
+              "extra": null
+            }
+          ],
+          "counts": {
+            "pass": 0,
+            "warn": 0,
+            "fail": 1,
+            "info": 0
+          },
+          "brands": [],
+          "variants": []
+        },
+        {
           "key": "Properties|prop:Type",
           "category": "Properties",
           "subject": "prop:Type",
@@ -4066,14 +4107,14 @@
           "status": "ignored",
           "title": "Figma property \"Type\" has no equivalent in code",
           "owner": "Dev",
-          "detail": "Values: Plain, Small Icon, Small icon (Left and Right), Large Icon Top, Large Icon Centred, Country Flag, Large Country Flag, Continent, Large Continent, Checkbox Left, Checkbox Right, Check Indicator Left, Check Indicator Right, Radio Left, Radio Right, Switch Left, Switch Right, Payment Icon, Payment Icon Selectable, Button",
+          "detail": "Values: Plain, Small Icon, Small icon (Left and Right), Large Icon Top, Large Icon Centred, Country Flag, Large Country Flag Centred, Continent, Large Continent, Checkbox Left, Checkbox Right, Check Indicator Left, Check Indicator Right, Radio Left, Radio Right, Switch Left, Switch Right, Payment Icon, Payment Icon Selectable, Button, Large Country Flag Top",
           "meta": null,
           "instances": [
             {
               "status": "fail",
               "brand": null,
               "variant": null,
-              "detail": "Values: Plain, Small Icon, Small icon (Left and Right), Large Icon Top, Large Icon Centred, Country Flag, Large Country Flag, Continent, Large Continent, Checkbox Left, Checkbox Right, Check Indicator Left, Check Indicator Right, Radio Left, Radio Right, Switch Left, Switch Right, Payment Icon, Payment Icon Selectable, Button",
+              "detail": "Values: Plain, Small Icon, Small icon (Left and Right), Large Icon Top, Large Icon Centred, Country Flag, Large Country Flag Centred, Continent, Large Continent, Checkbox Left, Checkbox Right, Check Indicator Left, Check Indicator Right, Radio Left, Radio Right, Switch Left, Switch Right, Payment Icon, Payment Icon Selectable, Button, Large Country Flag Top",
               "figma": null,
               "code": null,
               "image": null,
@@ -4140,16 +4181,16 @@
           "subject": "coverage",
           "label": "Variant coverage",
           "status": "ignored",
-          "title": "20 of 20 variants can't be shown in code",
+          "title": "21 of 21 variants can't be shown in code",
           "owner": "Both",
-          "detail": "Type=Plain, Type=Small Icon, Type=Small icon (Left and Right), Type=Large Icon Top, Type=Large Icon Centred, Type=Large Country Flag, Type=Large Continent, Type=Country Flag, Type=Continent, Type=Payment Icon, Type=Payment Icon Selectable, Type=Check Indicator Left",
+          "detail": "Type=Plain, Type=Small Icon, Type=Small icon (Left and Right), Type=Large Icon Top, Type=Large Icon Centred, Type=Large Country Flag Centred, Type=Large Country Flag Top, Type=Large Continent, Type=Country Flag, Type=Continent, Type=Payment Icon, Type=Payment Icon Selectable",
           "meta": null,
           "instances": [
             {
               "status": "warn",
               "brand": null,
               "variant": null,
-              "detail": "Type=Plain, Type=Small Icon, Type=Small icon (Left and Right), Type=Large Icon Top, Type=Large Icon Centred, Type=Large Country Flag, Type=Large Continent, Type=Country Flag, Type=Continent, Type=Payment Icon, Type=Payment Icon Selectable, Type=Check Indicator Left",
+              "detail": "Type=Plain, Type=Small Icon, Type=Small icon (Left and Right), Type=Large Icon Top, Type=Large Icon Centred, Type=Large Country Flag Centred, Type=Large Country Flag Top, Type=Large Continent, Type=Country Flag, Type=Continent, Type=Payment Icon, Type=Payment Icon Selectable",
               "figma": null,
               "code": null,
               "image": null,
@@ -4175,7 +4216,7 @@
       ],
       "gallery": [],
       "rendered": 0,
-      "unmapped": 20
+      "unmapped": 21
     },
     {
       "key": "4205:24535",
@@ -10918,7 +10959,7 @@
     }
   ],
   "summary": {
-    "score": 90,
+    "score": 89,
     "headline": "3 of 7 Figma components match Storybook. 3 have drifted and 1 is broken.",
     "components": {
       "total": 13,
@@ -10934,7 +10975,7 @@
     "checks": {
       "pass": 47,
       "warn": 12,
-      "fail": 7
+      "fail": 8
     },
     "byCategory": {
       "Naming": {
@@ -10945,7 +10986,7 @@
       "Properties": {
         "pass": 3,
         "warn": 3,
-        "fail": 5
+        "fail": 6
       },
       "Tokens": {
         "pass": 0,
@@ -10985,7 +11026,7 @@
       },
       "Dev": {
         "warn": 3,
-        "fail": 4
+        "fail": 5
       },
       "Both": {
         "warn": 3,
@@ -10994,37 +11035,21 @@
     },
     "themes": [
       {
-        "category": "Naming",
-        "title": "Property named differently in Figma and code",
-        "status": "fail",
-        "owner": "Both",
-        "components": [
-          "Empty State"
-        ],
-        "items": [
-          {
-            "component": "15567:40690",
-            "key": "Naming|prop:Show Icon",
-            "title": "Figma \"Show Icon\" is \"icon\" in code",
-            "componentName": "Empty State"
-          },
-          {
-            "component": "15567:40690",
-            "key": "Naming|prop:Status",
-            "title": "Figma \"Status\" is \"type\" in code",
-            "componentName": "Empty State"
-          }
-        ]
-      },
-      {
         "category": "Properties",
         "title": "Figma property missing in code",
         "status": "fail",
         "owner": "Dev",
         "components": [
+          "Content Block",
           "Empty State"
         ],
         "items": [
+          {
+            "component": "14347:6046",
+            "key": "Properties|prop:Show Badge",
+            "title": "Figma property \"Show Badge\" has no equivalent in code",
+            "componentName": "Content Block"
+          },
           {
             "component": "15567:40690",
             "key": "Properties|prop:Show Subtitle",
@@ -11047,6 +11072,29 @@
             "component": "15567:40690",
             "key": "Properties|prop:Show Buttons",
             "title": "Figma property \"Show Buttons\" has no equivalent in code",
+            "componentName": "Empty State"
+          }
+        ]
+      },
+      {
+        "category": "Naming",
+        "title": "Property named differently in Figma and code",
+        "status": "fail",
+        "owner": "Both",
+        "components": [
+          "Empty State"
+        ],
+        "items": [
+          {
+            "component": "15567:40690",
+            "key": "Naming|prop:Show Icon",
+            "title": "Figma \"Show Icon\" is \"icon\" in code",
+            "componentName": "Empty State"
+          },
+          {
+            "component": "15567:40690",
+            "key": "Naming|prop:Status",
+            "title": "Figma \"Status\" is \"type\" in code",
             "componentName": "Empty State"
           }
         ]
@@ -11526,7 +11574,7 @@
         "componentKey": "14347:6046",
         "key": "Properties|coverage",
         "category": "Properties",
-        "title": "20 of 20 variants can't be shown in code",
+        "title": "21 of 21 variants can't be shown in code",
         "was": "warn",
         "owner": "Both",
         "reason": "Variant states are exposed as code props instead of Figma variant properties. Naming only — not a defect.",
@@ -12378,6 +12426,19 @@
         "variants": 0
       },
       {
+        "component": "Content Block",
+        "componentKey": "14347:6046",
+        "key": "Properties|prop:Show Badge",
+        "category": "Properties",
+        "subject": "prop:Show Badge",
+        "status": "fail",
+        "title": "Figma property \"Show Badge\" has no equivalent in code",
+        "detail": "boolean property",
+        "owner": "Dev",
+        "brands": [],
+        "variants": 0
+      },
+      {
         "component": "Empty State",
         "componentKey": "15567:40690",
         "key": "Documentation|docs-figma",
@@ -13007,9 +13068,16 @@
     "issues": []
   },
   "delta": {
-    "since": "2026-12-10T17:00:41.407Z",
+    "since": "2026-12-11T18:18:32.037Z",
     "previousScore": 90,
-    "newFails": [],
+    "newFails": [
+      {
+        "status": "fail",
+        "component": "Content Block",
+        "title": "Figma property \"Show Badge\" has no equivalent in code",
+        "category": "Properties"
+      }
+    ],
     "fixed": []
   },
   "activity": [

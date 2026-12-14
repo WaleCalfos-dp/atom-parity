@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-12-11T18:21:47.780Z",
-    "durationMs": 195700,
+    "generatedAt": "2026-12-14T17:42:36.576Z",
+    "durationMs": 195375,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -28,9 +28,9 @@
       "file": {
         "name": "Component Library",
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
-        "lastModified": "2026-12-10T20:12:15Z"
+        "lastModified": "2026-12-14T14:10:16Z"
       },
-      "exportedAt": "2026-12-11T18:20:41.437Z",
+      "exportedAt": "2026-12-14T17:41:35.380Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -2144,7 +2144,7 @@
               "status": "warn",
               "brand": "Mastercard",
               "variant": "State=Focus, Checked=False",
-              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/poppins-786cb506.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/cabin-d3c2eeca.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
               "figma": null,
               "code": null,
               "image": null,
@@ -14948,7 +14948,7 @@
     ]
   },
   "delta": {
-    "since": "2026-12-10T17:03:58.522Z",
+    "since": "2026-12-11T18:21:47.780Z",
     "previousScore": 89,
     "newFails": [],
     "fixed": []
