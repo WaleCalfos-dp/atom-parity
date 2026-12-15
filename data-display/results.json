@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-12-14T17:39:21.157Z",
-    "durationMs": 252618,
+    "generatedAt": "2026-12-15T21:48:04.725Z",
+    "durationMs": 234683,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -28,9 +28,9 @@
       "file": {
         "name": "Component Library",
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
-        "lastModified": "2026-12-14T14:10:16Z"
+        "lastModified": "2026-12-15T11:07:01Z"
       },
-      "exportedAt": "2026-12-14T17:38:15.009Z",
+      "exportedAt": "2026-12-15T21:47:14.866Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -6557,7 +6557,7 @@
               "status": "warn",
               "brand": "Mastercard",
               "variant": "Status=Muted",
-              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/cabin-d3c2eeca.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/poppins-786cb506.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
               "figma": null,
               "code": null,
               "image": null,
@@ -13068,16 +13068,9 @@
     "issues": []
   },
   "delta": {
-    "since": "2026-12-11T18:18:32.037Z",
-    "previousScore": 90,
-    "newFails": [
-      {
-        "status": "fail",
-        "component": "Content Block",
-        "title": "Figma property \"Show Badge\" has no equivalent in code",
-        "category": "Properties"
-      }
-    ],
+    "since": "2026-12-14T17:39:21.157Z",
+    "previousScore": 89,
+    "newFails": [],
     "fixed": []
   },
   "activity": [
