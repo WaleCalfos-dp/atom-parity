@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-12-15T21:41:42.750Z",
-    "durationMs": 146313,
+    "generatedAt": "2026-12-16T13:30:53.226Z",
+    "durationMs": 173954,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -28,9 +28,9 @@
       "file": {
         "name": "Component Library",
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
-        "lastModified": "2026-12-15T11:07:01Z"
+        "lastModified": "2026-12-16T10:21:43Z"
       },
-      "exportedAt": "2026-12-15T21:40:45.781Z",
+      "exportedAt": "2026-12-16T13:29:27.420Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -2856,7 +2856,7 @@
               "status": "warn",
               "brand": "Dragonpass",
               "variant": "Type=Secondary, Size=Large, State=Default",
-              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/poppins-786cb506.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/cabin-d3c2eeca.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
               "figma": null,
               "code": null,
               "image": null,
@@ -3016,7 +3016,7 @@
               "status": "warn",
               "brand": "Mastercard",
               "variant": "Type=Primary, Size=Large, State=Hover",
-              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/poppins-786cb506.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/cabin-d3c2eeca.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
               "figma": null,
               "code": null,
               "image": null,
@@ -3035,6 +3035,26 @@
             {
               "status": "warn",
               "brand": "Dragonpass",
+              "variant": "Type=Primary, Size=Large, State=Focus",
+              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/cabin-d3c2eeca.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "figma": null,
+              "code": null,
+              "image": null,
+              "extra": null
+            },
+            {
+              "status": "warn",
+              "brand": "Dragonpass",
+              "variant": "Type=Primary, Size=Large, State=Active",
+              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/cabin-d3c2eeca.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "figma": null,
+              "code": null,
+              "image": null,
+              "extra": null
+            },
+            {
+              "status": "warn",
+              "brand": "Dragonpass",
               "variant": "Type=Primary, Size=Large, State=Disabled",
               "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/cabin-d3c2eeca.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
               "figma": null,
@@ -3125,6 +3145,36 @@
             {
               "status": "warn",
               "brand": "Dragonpass",
+              "variant": "Type=Primary, Size=Regular, State=Hover",
+              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/cabin-d3c2eeca.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "figma": null,
+              "code": null,
+              "image": null,
+              "extra": null
+            },
+            {
+              "status": "warn",
+              "brand": "Dragonpass",
+              "variant": "Type=Primary, Size=Regular, State=Focus",
+              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/cabin-d3c2eeca.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "figma": null,
+              "code": null,
+              "image": null,
+              "extra": null
+            },
+            {
+              "status": "warn",
+              "brand": "Dragonpass",
+              "variant": "Type=Primary, Size=Regular, State=Active",
+              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/cabin-d3c2eeca.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "figma": null,
+              "code": null,
+              "image": null,
+              "extra": null
+            },
+            {
+              "status": "warn",
+              "brand": "Dragonpass",
               "variant": "Type=Primary, Size=Regular, State=Disabled",
               "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/cabin-d3c2eeca.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
               "figma": null,
@@ -3206,6 +3256,26 @@
               "status": "warn",
               "brand": "Investec",
               "variant": "Type=Primary, Size=Small, State=Hover",
+              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/cabin-d3c2eeca.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "figma": null,
+              "code": null,
+              "image": null,
+              "extra": null
+            },
+            {
+              "status": "warn",
+              "brand": "Dragonpass",
+              "variant": "Type=Primary, Size=Small, State=Focus",
+              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/cabin-d3c2eeca.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "figma": null,
+              "code": null,
+              "image": null,
+              "extra": null
+            },
+            {
+              "status": "warn",
+              "brand": "Dragonpass",
+              "variant": "Type=Primary, Size=Small, State=Active",
               "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/cabin-d3c2eeca.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
               "figma": null,
               "code": null,
@@ -3305,7 +3375,7 @@
           ],
           "counts": {
             "pass": 0,
-            "warn": 51,
+            "warn": 58,
             "fail": 0,
             "info": 0
           },
@@ -3323,12 +3393,19 @@
             "Type=Destructive Tertiary, Size=Regular, State=Default",
             "Type=Primary, Size=Small, State=Default",
             "Type=Primary, Size=Large, State=Hover",
+            "Type=Primary, Size=Large, State=Focus",
+            "Type=Primary, Size=Large, State=Active",
             "Type=Primary, Size=Large, State=Disabled",
             "Type=Primary, Size=Large, State=Loading",
             "Type=Primary, Size=Regular, State=Default",
+            "Type=Primary, Size=Regular, State=Hover",
+            "Type=Primary, Size=Regular, State=Focus",
+            "Type=Primary, Size=Regular, State=Active",
             "Type=Primary, Size=Regular, State=Disabled",
             "Type=Primary, Size=Regular, State=Loading",
             "Type=Primary, Size=Small, State=Hover",
+            "Type=Primary, Size=Small, State=Focus",
+            "Type=Primary, Size=Small, State=Active",
             "Type=Primary, Size=Small, State=Disabled",
             "Type=Primary, Size=Small, State=Loading",
             "Type=Inverse, Size=Large, State=Hover"
@@ -11972,7 +12049,6 @@
               "extra": {
                 "covers": [
                   "4.1.2",
-                  "1.4.12",
                   "3.1.2"
                 ]
               }
@@ -12074,7 +12150,6 @@
               "extra": {
                 "covers": [
                   "4.1.2",
-                  "1.4.12",
                   "3.1.2"
                 ]
               }
@@ -12122,7 +12197,6 @@
               "extra": {
                 "covers": [
                   "4.1.2",
-                  "1.4.12",
                   "3.1.2"
                 ]
               }
@@ -12509,7 +12583,9 @@
               "TT6.a",
               "EN-301-549",
               "EN-9.4.1.2",
-              "ACT"
+              "ACT",
+              "RGAAv4",
+              "RGAA-11.9.1"
             ],
             "source": "code"
           },
@@ -12520,7 +12596,7 @@
               "variant": "Type=Primary, Size=Large, State=Loading",
               "detail": "critical · 1 element · .adm-button · Fix any of the following: Element does not have inner text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute ",
               "figma": null,
-              "code": "https://dequeuniversity.com/rules/axe/4.10/button-name?application=axeAPI",
+              "code": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
               "image": null,
               "extra": {
                 "target": ".adm-button",
@@ -12562,7 +12638,7 @@
               "variant": "Type=Primary, Size=Regular, State=Loading",
               "detail": "critical · 1 element · .adm-button · Fix any of the following: Element does not have inner text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute ",
               "figma": null,
-              "code": "https://dequeuniversity.com/rules/axe/4.10/button-name?application=axeAPI",
+              "code": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
               "image": null,
               "extra": {
                 "target": ".adm-button",
@@ -12604,7 +12680,7 @@
               "variant": "Type=Primary, Size=Small, State=Loading",
               "detail": "critical · 1 element · .adm-button · Fix any of the following: Element does not have inner text that is visible to screen readers aria-label attribute does not exist or is empty aria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty Element has no title attribute ",
               "figma": null,
-              "code": "https://dequeuniversity.com/rules/axe/4.10/button-name?application=axeAPI",
+              "code": "https://dequeuniversity.com/rules/axe/4.14/button-name?application=axeAPI",
               "image": null,
               "extra": {
                 "target": ".adm-button",
@@ -20053,7 +20129,7 @@
     "issues": []
   },
   "delta": {
-    "since": "2026-12-14T17:32:38.988Z",
+    "since": "2026-12-15T21:41:42.750Z",
     "previousScore": 98,
     "newFails": [],
     "fixed": []
