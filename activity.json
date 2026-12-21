@@ -1,6 +1,75 @@
 {
-  "generatedAt": "2026-12-21T11:25:27.795Z",
+  "generatedAt": "2026-12-21T11:25:30.115Z",
   "log": [
+    {
+      "at": "2026-12-21T11:22:32.550Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "reason": "Will be added later when everything is done",
+      "items": [
+        {
+          "component": "15567:40690",
+          "key": "Documentation|docs-figma",
+          "title": "No description in Figma",
+          "componentName": "Empty State"
+        }
+      ],
+      "checkName": "Data display"
+    },
+    {
+      "at": "2026-12-21T11:21:55.755Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "reason": "Will be added later when everything is done",
+      "items": [
+        {
+          "component": "14969:20257",
+          "key": "Documentation|docs-figma",
+          "title": "No description in Figma",
+          "componentName": "List"
+        }
+      ],
+      "checkName": "Data display"
+    },
+    {
+      "at": "2026-12-21T11:21:47.323Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "reason": "Will be added later when everything is done",
+      "items": [
+        {
+          "component": "15027:1802",
+          "key": "Documentation|docs-figma",
+          "title": "No description in Figma",
+          "componentName": "QR Code"
+        }
+      ],
+      "checkName": "Data display"
+    },
+    {
+      "at": "2026-12-21T11:21:38.987Z",
+      "action": "comment",
+      "check": "data-display",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "text": "This is a new thing added lately",
+      "items": [
+        {
+          "component": "14347:6046",
+          "key": "Properties|prop:Show Badge",
+          "title": "Figma property \"Show Badge\" has no equivalent in code",
+          "componentName": "Content Block"
+        }
+      ],
+      "id": "ze8g2z9op5h6",
+      "checkName": "Data display"
+    },
     {
       "at": "2026-12-21T11:20:54.157Z",
       "action": "ignore",
