@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T11:21:29.084Z",
+  "generatedAt": "2026-12-21T11:21:40.589Z",
   "comments": [
     {
       "id": "znxw4ova7ts0",
@@ -176,6 +176,22 @@
       "by": "Yana Kolpakova",
       "github": null,
       "at": "2026-12-21T10:16:59.334Z"
+    },
+    {
+      "id": "ze8g2z9op5h6",
+      "check": "data-display",
+      "items": [
+        {
+          "component": "14347:6046",
+          "key": "Properties|prop:Show Badge",
+          "title": "Figma property \"Show Badge\" has no equivalent in code",
+          "componentName": "Content Block"
+        }
+      ],
+      "text": "This is a new thing added lately",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "at": "2026-12-21T11:21:38.987Z"
     }
   ]
 }
