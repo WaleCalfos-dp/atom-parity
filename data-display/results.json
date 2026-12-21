@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-12-21T11:33:50.339Z",
-    "durationMs": 138637,
+    "generatedAt": "2026-12-21T11:37:31.820Z",
+    "durationMs": 143450,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -30,7 +30,7 @@
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
         "lastModified": "2026-12-21T11:11:22Z"
       },
-      "exportedAt": "2026-12-21T11:32:54.077Z",
+      "exportedAt": "2026-12-21T11:36:30.643Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -5720,7 +5720,7 @@
       "key": "15567:40690",
       "name": "Empty State",
       "status": "Broken",
-      "score": 61,
+      "score": 62,
       "match": "exact",
       "figma": {
         "id": "15567:40690",
@@ -6407,7 +6407,7 @@
           "category": "Properties",
           "subject": "coverage",
           "label": "Variant coverage",
-          "status": "warn",
+          "status": "ignored",
           "title": "1 of 5 variants can't be shown in code",
           "owner": "Both",
           "detail": "Status=Information",
@@ -6431,7 +6431,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "it's same as Info",
+            "at": "2026-12-21T11:34:51.451Z",
+            "by": "Yana Kolpakova",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Rendering|render",
@@ -11030,7 +11037,7 @@
     },
     "checks": {
       "pass": 47,
-      "warn": 5,
+      "warn": 4,
       "fail": 7
     },
     "byCategory": {
@@ -11041,7 +11048,7 @@
       },
       "Properties": {
         "pass": 3,
-        "warn": 3,
+        "warn": 2,
         "fail": 5
       },
       "Tokens": {
@@ -11085,7 +11092,7 @@
         "fail": 5
       },
       "Both": {
-        "warn": 2,
+        "warn": 1,
         "fail": 2
       }
     },
@@ -11196,23 +11203,6 @@
             "component": "15567:40690",
             "key": "Properties|code-only",
             "title": "Code has props with no Figma property",
-            "componentName": "Empty State"
-          }
-        ]
-      },
-      {
-        "category": "Properties",
-        "title": "1 of 5 variants can't be shown in code",
-        "status": "warn",
-        "owner": "Both",
-        "components": [
-          "Empty State"
-        ],
-        "items": [
-          {
-            "component": "15567:40690",
-            "key": "Properties|coverage",
-            "title": "1 of 5 variants can't be shown in code",
             "componentName": "Empty State"
           }
         ]
@@ -11923,6 +11913,19 @@
         "github": null
       },
       {
+        "component": "Empty State",
+        "componentKey": "15567:40690",
+        "key": "Properties|coverage",
+        "category": "Properties",
+        "title": "1 of 5 variants can't be shown in code",
+        "was": "warn",
+        "owner": "Both",
+        "reason": "it's same as Info",
+        "at": "2026-12-21T11:34:51.451Z",
+        "by": "Yana Kolpakova",
+        "github": null
+      },
+      {
         "component": "Image Card",
         "componentKey": "15169:82295",
         "key": "Naming|name",
@@ -12612,19 +12615,6 @@
       {
         "component": "Empty State",
         "componentKey": "15567:40690",
-        "key": "Properties|coverage",
-        "category": "Properties",
-        "subject": "coverage",
-        "status": "warn",
-        "title": "1 of 5 variants can't be shown in code",
-        "detail": "Status=Information",
-        "owner": "Both",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Empty State",
-        "componentKey": "15567:40690",
         "key": "Rendering|console",
         "category": "Rendering",
         "subject": "console",
@@ -13057,20 +13047,62 @@
     "issues": []
   },
   "delta": {
-    "since": "2026-12-21T11:30:39.667Z",
+    "since": "2026-12-21T11:33:50.339Z",
     "previousScore": 93,
     "newFails": [],
-    "fixed": [
-      {
-        "status": "fail",
-        "component": "Empty State",
-        "title": "Status values missing in code",
-        "category": "Properties",
-        "now": "ignored"
-      }
-    ]
+    "fixed": []
   },
   "activity": [
+    {
+      "at": "2026-12-21T11:34:51.451Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "reason": "it's same as Info",
+      "items": [
+        {
+          "component": "15567:40690",
+          "key": "Properties|coverage",
+          "title": "1 of 5 variants can't be shown in code",
+          "componentName": "Empty State"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-21T11:34:28.285Z",
+      "action": "comment",
+      "check": "data-display",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "text": "We need a possibility to show Button since for some pages where we may have empty states we need a CTA but not a dead end",
+      "items": [
+        {
+          "component": "15567:40690",
+          "key": "Properties|prop:Show Buttons",
+          "title": "Figma property \"Show Buttons\" has no equivalent in code",
+          "componentName": "Empty State"
+        }
+      ],
+      "id": "7ve6soai60k6"
+    },
+    {
+      "at": "2026-12-21T11:33:07.910Z",
+      "action": "comment",
+      "check": "data-display",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "text": "If it can be named \"subtitle\" would be good, if not - I wouldn't consider this as a big problem so feel free to ignore if needed.",
+      "items": [
+        {
+          "component": "15567:40690",
+          "key": "Properties|prop:Subtitle",
+          "title": "Figma property \"Subtitle\" has no equivalent in code",
+          "componentName": "Empty State"
+        }
+      ],
+      "id": "e5u5t8l74c08"
+    },
     {
       "at": "2026-12-21T11:31:04.210Z",
       "action": "ignore",
