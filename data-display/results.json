@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-12-21T11:25:30.072Z",
-    "durationMs": 151839,
+    "generatedAt": "2026-12-21T11:25:27.969Z",
+    "durationMs": 201039,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -30,7 +30,7 @@
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
         "lastModified": "2026-12-21T11:11:22Z"
       },
-      "exportedAt": "2026-12-21T11:24:37.593Z",
+      "exportedAt": "2026-12-21T11:24:29.120Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -5720,7 +5720,7 @@
       "key": "15567:40690",
       "name": "Empty State",
       "status": "Broken",
-      "score": 58,
+      "score": 57,
       "match": "exact",
       "figma": {
         "id": "15567:40690",
@@ -5969,7 +5969,7 @@
           "category": "Documentation",
           "subject": "docs-figma",
           "label": "Figma description",
-          "status": "ignored",
+          "status": "warn",
           "title": "No description in Figma",
           "owner": "Design",
           "detail": null,
@@ -5993,14 +5993,7 @@
             "info": 0
           },
           "brands": [],
-          "variants": [],
-          "ignored": {
-            "reason": "Will be added later when everything is done",
-            "at": "2026-12-21T11:22:32.550Z",
-            "by": "Yana Kolpakova",
-            "github": null
-          },
-          "was": "warn"
+          "variants": []
         },
         {
           "key": "Naming|prop:Show Icon",
@@ -7647,8 +7640,8 @@
     {
       "key": "14969:20257",
       "name": "List",
-      "status": "Aligned",
-      "score": 100,
+      "status": "Drifted",
+      "score": 88,
       "match": "exact",
       "figma": {
         "id": "14969:20257",
@@ -7835,7 +7828,7 @@
           "category": "Documentation",
           "subject": "docs-figma",
           "label": "Figma description",
-          "status": "ignored",
+          "status": "warn",
           "title": "No description in Figma",
           "owner": "Design",
           "detail": null,
@@ -7859,14 +7852,7 @@
             "info": 0
           },
           "brands": [],
-          "variants": [],
-          "ignored": {
-            "reason": "Will be added later when everything is done",
-            "at": "2026-12-21T11:21:55.755Z",
-            "by": "Yana Kolpakova",
-            "github": null
-          },
-          "was": "warn"
+          "variants": []
         },
         {
           "key": "Properties|prop:container",
@@ -10987,14 +10973,14 @@
     }
   ],
   "summary": {
-    "score": 92,
-    "headline": "5 of 7 Figma components match Storybook. 1 has drifted and 1 is broken.",
+    "score": 91,
+    "headline": "4 of 7 Figma components match Storybook. 2 have drifted and 1 is broken.",
     "components": {
       "total": 13,
       "figma": 7,
       "paired": 7,
-      "aligned": 5,
-      "drifted": 1,
+      "aligned": 4,
+      "drifted": 2,
       "broken": 1,
       "missingInCode": 0,
       "missingInDesign": 0,
@@ -11002,7 +10988,7 @@
     },
     "checks": {
       "pass": 47,
-      "warn": 8,
+      "warn": 10,
       "fail": 8
     },
     "byCategory": {
@@ -11043,13 +11029,13 @@
       },
       "Documentation": {
         "pass": 10,
-        "warn": 0,
+        "warn": 2,
         "fail": 0
       }
     },
     "byOwner": {
       "Design": {
-        "warn": 2,
+        "warn": 4,
         "fail": 0
       },
       "Dev": {
@@ -11162,6 +11148,30 @@
         ]
       },
       {
+        "category": "Documentation",
+        "title": "No description in Figma",
+        "status": "warn",
+        "owner": "Design",
+        "components": [
+          "Empty State",
+          "List"
+        ],
+        "items": [
+          {
+            "component": "15567:40690",
+            "key": "Documentation|docs-figma",
+            "title": "No description in Figma",
+            "componentName": "Empty State"
+          },
+          {
+            "component": "14969:20257",
+            "key": "Documentation|docs-figma",
+            "title": "No description in Figma",
+            "componentName": "List"
+          }
+        ]
+      },
+      {
         "category": "Properties",
         "title": "State values without a code equivalent",
         "status": "warn",
@@ -11251,27 +11261,10 @@
             "componentName": "Empty State"
           }
         ]
-      },
-      {
-        "category": "Visual",
-        "title": "Width differs from design",
-        "status": "warn",
-        "owner": "Both",
-        "components": [
-          "Empty State"
-        ],
-        "items": [
-          {
-            "component": "15567:40690",
-            "key": "Visual|width",
-            "title": "Width differs from design",
-            "componentName": "Empty State"
-          }
-        ]
       }
     ],
     "works": [
-      "5 components fully aligned: Accordion, Data Row, List, QR Code, Steps",
+      "4 components fully aligned: Accordion, Data Row, QR Code, Steps",
       "37 of 45 design tokens have the same value in code across every brand",
       "No failures in: Accessibility, Rendering, Documentation",
       "1 components render in Storybook without errors"
@@ -11876,19 +11869,6 @@
         "github": null
       },
       {
-        "component": "Empty State",
-        "componentKey": "15567:40690",
-        "key": "Documentation|docs-figma",
-        "category": "Documentation",
-        "title": "No description in Figma",
-        "was": "warn",
-        "owner": "Design",
-        "reason": "Will be added later when everything is done",
-        "at": "2026-12-21T11:22:32.550Z",
-        "by": "Yana Kolpakova",
-        "github": null
-      },
-      {
         "component": "Image Card",
         "componentKey": "15169:82295",
         "key": "Naming|name",
@@ -11899,19 +11879,6 @@
         "reason": "Same component, different naming: Figma \"Image Card\" vs Storybook \"Card\". Not a defect.",
         "at": "2026-11-29T11:26:39.767Z",
         "by": "frontenddev.ai",
-        "github": null
-      },
-      {
-        "component": "List",
-        "componentKey": "14969:20257",
-        "key": "Documentation|docs-figma",
-        "category": "Documentation",
-        "title": "No description in Figma",
-        "was": "warn",
-        "owner": "Design",
-        "reason": "Will be added later when everything is done",
-        "at": "2026-12-21T11:21:55.755Z",
-        "by": "Yana Kolpakova",
         "github": null
       },
       {
@@ -12487,6 +12454,19 @@
       {
         "component": "Empty State",
         "componentKey": "15567:40690",
+        "key": "Documentation|docs-figma",
+        "category": "Documentation",
+        "subject": "docs-figma",
+        "status": "warn",
+        "title": "No description in Figma",
+        "detail": null,
+        "owner": "Design",
+        "brands": [],
+        "variants": 0
+      },
+      {
+        "component": "Empty State",
+        "componentKey": "15567:40690",
         "key": "Naming|prop:Show Icon",
         "category": "Naming",
         "subject": "prop:Show Icon",
@@ -12686,6 +12666,19 @@
           "Dragonpass"
         ],
         "variants": 4
+      },
+      {
+        "component": "List",
+        "componentKey": "14969:20257",
+        "key": "Documentation|docs-figma",
+        "category": "Documentation",
+        "subject": "docs-figma",
+        "status": "warn",
+        "title": "No description in Figma",
+        "detail": null,
+        "owner": "Design",
+        "brands": [],
+        "variants": 0
       }
     ]
   },
@@ -13081,38 +13074,6 @@
     "fixed": []
   },
   "activity": [
-    {
-      "at": "2026-12-21T11:22:32.550Z",
-      "action": "ignore",
-      "check": "data-display",
-      "by": "Yana Kolpakova",
-      "github": null,
-      "reason": "Will be added later when everything is done",
-      "items": [
-        {
-          "component": "15567:40690",
-          "key": "Documentation|docs-figma",
-          "title": "No description in Figma",
-          "componentName": "Empty State"
-        }
-      ]
-    },
-    {
-      "at": "2026-12-21T11:21:55.755Z",
-      "action": "ignore",
-      "check": "data-display",
-      "by": "Yana Kolpakova",
-      "github": null,
-      "reason": "Will be added later when everything is done",
-      "items": [
-        {
-          "component": "14969:20257",
-          "key": "Documentation|docs-figma",
-          "title": "No description in Figma",
-          "componentName": "List"
-        }
-      ]
-    },
     {
       "at": "2026-12-21T11:21:47.323Z",
       "action": "ignore",
