@@ -5414,6 +5414,22 @@
           "componentName": "Loading Indicator"
         }
       ]
+    },
+    {
+      "at": "2026-12-21T11:19:07.950Z",
+      "action": "ignore",
+      "check": "system-feedback",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "reason": "Will be updated later when everything is done",
+      "items": [
+        {
+          "component": "7839:97889",
+          "key": "Documentation|docs-figma",
+          "title": "No description in Figma",
+          "componentName": "Toast"
+        }
+      ]
     }
   ]
 }
