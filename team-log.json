@@ -5366,6 +5366,22 @@
         }
       ],
       "id": "15ixpb29ehd7"
+    },
+    {
+      "at": "2026-12-21T11:10:59.685Z",
+      "action": "ignore",
+      "check": "actions",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "reason": "Haven't found any raw values",
+      "items": [
+        {
+          "component": "1702:72060",
+          "key": "Tokens|token:Corner radius",
+          "title": "Corner radius isn't linked to a variable in Figma",
+          "componentName": "Stepper"
+        }
+      ]
     }
   ]
 }
