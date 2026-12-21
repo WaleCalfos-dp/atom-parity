@@ -1,12 +1,12 @@
 {
-  "generatedAt": "2026-12-21T11:13:52.988Z",
+  "generatedAt": "2026-12-21T11:14:02.290Z",
   "entries": [
     {
       "id": "actions",
       "name": "Actions",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=12636-10129",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-12-21T11:13:52.395Z",
+      "ranAt": "2026-12-21T11:13:55.498Z",
       "ok": true,
       "history": [
         {
@@ -126,18 +126,18 @@
           "score": 98
         },
         {
-          "at": "2026-12-21T11:13:52.395Z",
-          "score": 99
+          "at": "2026-12-21T11:13:55.498Z",
+          "score": 100
         }
       ],
       "preview": {
-        "component": "Stepper",
-        "status": "Drifted",
-        "variant": "Style=Input",
+        "component": "Button",
+        "status": "Aligned",
+        "variant": "Type=Primary, Size=Small, State=Loading",
         "brand": "Dragonpass",
-        "mismatch": 0.06354377530364372,
-        "figma": "actions/assets/figma/1702720601461054755dragonpass.png",
-        "code": "actions/assets/code/1702720601461054755dragonpass.png"
+        "mismatch": 0.6978794642857142,
+        "figma": "actions/assets/figma/1454779867994648dragonpass.png",
+        "code": "actions/assets/code/1454779867994648dragonpass.png"
       },
       "components": [
         {
@@ -177,8 +177,8 @@
         },
         {
           "name": "Stepper",
-          "status": "Drifted",
-          "score": 97
+          "status": "Aligned",
+          "score": 100
         },
         {
           "name": "Tag",
@@ -186,14 +186,14 @@
           "score": 100
         }
       ],
-      "score": 99,
-      "headline": "2 of 3 Figma components match Storybook. 1 has drifted.",
+      "score": 100,
+      "headline": "3 of 3 Figma components match Storybook.",
       "counts": {
         "total": 9,
         "figma": 3,
         "paired": 3,
-        "aligned": 2,
-        "drifted": 1,
+        "aligned": 3,
+        "drifted": 0,
         "broken": 0,
         "missingInCode": 0,
         "missingInDesign": 0,
@@ -206,10 +206,8 @@
         "exportedAt": "2026-11-16T12:49:41.258Z",
         "stale": true
       },
-      "themes": [
-        "Visual differences"
-      ],
-      "ignored": 50,
+      "themes": [],
+      "ignored": 51,
       "place": {
         "group": "CORE COMPONENTS",
         "section": "ACTIONS",

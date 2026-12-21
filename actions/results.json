@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-12-21T11:13:52.395Z",
-    "durationMs": 154666,
+    "generatedAt": "2026-12-21T11:13:55.498Z",
+    "durationMs": 133442,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -30,7 +30,7 @@
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
         "lastModified": "2026-12-21T11:11:22Z"
       },
-      "exportedAt": "2026-12-21T11:12:47.171Z",
+      "exportedAt": "2026-12-21T11:12:50.367Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -2876,7 +2876,7 @@
               "status": "warn",
               "brand": "Investec",
               "variant": "Type=Secondary, Size=Large, State=Default",
-              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/cabin-d3c2eeca.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/poppins-786cb506.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
               "figma": null,
               "code": null,
               "image": null,
@@ -2926,7 +2926,7 @@
               "status": "warn",
               "brand": "Mastercard",
               "variant": "Type=Destructive, Size=Large, State=Default",
-              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/poppins-786cb506.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/cabin-d3c2eeca.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
               "figma": null,
               "code": null,
               "image": null,
@@ -16168,8 +16168,8 @@
     {
       "key": "1702:72060",
       "name": "Stepper",
-      "status": "Drifted",
-      "score": 97,
+      "status": "Aligned",
+      "score": 100,
       "match": "exact",
       "figma": {
         "id": "1702:72060",
@@ -16785,7 +16785,7 @@
           "category": "Visual",
           "subject": "pixels",
           "label": "Appearance",
-          "status": "warn",
+          "status": "ignored",
           "title": "Visual differences",
           "owner": "Both",
           "detail": "6.4% of pixels differ",
@@ -16831,7 +16831,14 @@
           ],
           "variants": [
             "Style=Input"
-          ]
+          ],
+          "ignored": {
+            "reason": "Looks fine to me",
+            "at": "2026-12-21T11:11:21.912Z",
+            "by": "Yana Kolpakova",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Visual|height",
@@ -18865,22 +18872,22 @@
     }
   ],
   "summary": {
-    "score": 99,
-    "headline": "2 of 3 Figma components match Storybook. 1 has drifted.",
+    "score": 100,
+    "headline": "3 of 3 Figma components match Storybook.",
     "components": {
       "total": 9,
       "figma": 3,
       "paired": 3,
-      "aligned": 2,
-      "drifted": 1,
+      "aligned": 3,
+      "drifted": 0,
       "broken": 0,
       "missingInCode": 0,
       "missingInDesign": 0,
       "ignored": 6
     },
     "checks": {
-      "pass": 46,
-      "warn": 1,
+      "pass": 97,
+      "warn": 0,
       "fail": 0
     },
     "byCategory": {
@@ -18901,7 +18908,7 @@
       },
       "Visual": {
         "pass": 0,
-        "warn": 1,
+        "warn": 0,
         "fail": 0
       },
       "Accessibility": {
@@ -18935,33 +18942,15 @@
         "fail": 0
       },
       "Both": {
-        "warn": 1,
+        "warn": 0,
         "fail": 0
       }
     },
-    "themes": [
-      {
-        "category": "Visual",
-        "title": "Visual differences",
-        "status": "warn",
-        "owner": "Both",
-        "components": [
-          "Stepper"
-        ],
-        "items": [
-          {
-            "component": "1702:72060",
-            "key": "Visual|pixels",
-            "title": "Visual differences",
-            "componentName": "Stepper"
-          }
-        ]
-      }
-    ],
+    "themes": [],
     "works": [
-      "2 components fully aligned: Button, Tag",
+      "3 components fully aligned: Button, Stepper, Tag",
       "37 of 45 design tokens have the same value in code across every brand",
-      "No failures in: Naming, Properties, Tokens, Visual, Accessibility, Interaction, Rendering, Documentation",
+      "No failures in: Naming, Properties, Tokens, Accessibility, Interaction, Rendering, Documentation",
       "2 components render in Storybook without errors"
     ],
     "ignored": [
@@ -19397,6 +19386,19 @@
       {
         "component": "Stepper",
         "componentKey": "1702:72060",
+        "key": "Visual|pixels",
+        "category": "Visual",
+        "title": "Visual differences",
+        "was": "warn",
+        "owner": "Both",
+        "reason": "Looks fine to me",
+        "at": "2026-12-21T11:11:21.912Z",
+        "by": "Yana Kolpakova",
+        "github": null
+      },
+      {
+        "component": "Stepper",
+        "componentKey": "1702:72060",
         "key": "Visual|height",
         "category": "Visual",
         "title": "Height differs from design",
@@ -19617,23 +19619,7 @@
       }
     ],
     "brokenComponents": [],
-    "issues": [
-      {
-        "component": "Stepper",
-        "componentKey": "1702:72060",
-        "key": "Visual|pixels",
-        "category": "Visual",
-        "subject": "pixels",
-        "status": "warn",
-        "title": "Visual differences",
-        "detail": "6.4% of pixels differ",
-        "owner": "Both",
-        "brands": [
-          "Dragonpass"
-        ],
-        "variants": 1
-      }
-    ]
+    "issues": []
   },
   "a11y": {
     "ran": true,
@@ -20045,6 +20031,22 @@
     "fixed": []
   },
   "activity": [
+    {
+      "at": "2026-12-21T11:11:21.912Z",
+      "action": "ignore",
+      "check": "actions",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "reason": "Looks fine to me",
+      "items": [
+        {
+          "component": "1702:72060",
+          "key": "Visual|pixels",
+          "title": "Visual differences",
+          "componentName": "Stepper"
+        }
+      ]
+    },
     {
       "at": "2026-12-21T11:10:59.685Z",
       "action": "ignore",
