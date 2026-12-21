@@ -5250,6 +5250,22 @@
           "componentName": "Input"
         }
       ]
+    },
+    {
+      "at": "2026-12-21T09:25:13.409Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "reason": "That’s a placeholder text, it doesn’t have to be accessible",
+      "items": [
+        {
+          "component": "263:5381",
+          "key": "Accessibility|design:contrast",
+          "title": "Text contrast is too low in Figma",
+          "componentName": "Select"
+        }
+      ]
     }
   ]
 }
