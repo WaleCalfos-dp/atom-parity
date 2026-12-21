@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-12-21T11:29:55.183Z",
-    "durationMs": 154318,
+    "generatedAt": "2026-12-21T11:30:39.667Z",
+    "durationMs": 149666,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -30,7 +30,7 @@
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
         "lastModified": "2026-12-21T11:11:22Z"
       },
-      "exportedAt": "2026-12-21T11:28:48.857Z",
+      "exportedAt": "2026-12-21T11:29:37.266Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -5720,7 +5720,7 @@
       "key": "15567:40690",
       "name": "Empty State",
       "status": "Broken",
-      "score": 58,
+      "score": 59,
       "match": "exact",
       "figma": {
         "id": "15567:40690",
@@ -6331,7 +6331,7 @@
           "category": "Naming",
           "subject": "retired-code:type:error",
           "label": "Retired term",
-          "status": "warn",
+          "status": "ignored",
           "title": "\"error\" is a retired term in code",
           "owner": "Dev",
           "detail": "Use \"danger\" instead (type)",
@@ -6355,7 +6355,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "we use \"error\" for such states and it matches Figma",
+            "at": "2026-12-21T11:27:50.904Z",
+            "by": "Yana Kolpakova",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Properties|code-only",
@@ -11001,7 +11008,7 @@
     }
   ],
   "summary": {
-    "score": 92,
+    "score": 93,
     "headline": "5 of 7 Figma components match Storybook. 1 has drifted and 1 is broken.",
     "components": {
       "total": 13,
@@ -11016,13 +11023,13 @@
     },
     "checks": {
       "pass": 47,
-      "warn": 6,
+      "warn": 5,
       "fail": 8
     },
     "byCategory": {
       "Naming": {
         "pass": 23,
-        "warn": 1,
+        "warn": 0,
         "fail": 1
       },
       "Properties": {
@@ -11067,7 +11074,7 @@
         "fail": 0
       },
       "Dev": {
-        "warn": 3,
+        "warn": 2,
         "fail": 5
       },
       "Both": {
@@ -11182,23 +11189,6 @@
             "component": "15567:40690",
             "key": "Properties|prop:Subtitle",
             "title": "Figma property \"Subtitle\" has no equivalent in code",
-            "componentName": "Empty State"
-          }
-        ]
-      },
-      {
-        "category": "Naming",
-        "title": "Retired terms still in use",
-        "status": "warn",
-        "owner": "Dev",
-        "components": [
-          "Empty State"
-        ],
-        "items": [
-          {
-            "component": "15567:40690",
-            "key": "Naming|retired-code:type:error",
-            "title": "\"error\" is a retired term in code",
             "componentName": "Empty State"
           }
         ]
@@ -11917,6 +11907,19 @@
         "github": null
       },
       {
+        "component": "Empty State",
+        "componentKey": "15567:40690",
+        "key": "Naming|retired-code:type:error",
+        "category": "Naming",
+        "title": "\"error\" is a retired term in code",
+        "was": "warn",
+        "owner": "Dev",
+        "reason": "we use \"error\" for such states and it matches Figma",
+        "at": "2026-12-21T11:27:50.904Z",
+        "by": "Yana Kolpakova",
+        "github": null
+      },
+      {
         "component": "Image Card",
         "componentKey": "15169:82295",
         "key": "Naming|name",
@@ -12606,19 +12609,6 @@
       {
         "component": "Empty State",
         "componentKey": "15567:40690",
-        "key": "Naming|retired-code:type:error",
-        "category": "Naming",
-        "subject": "retired-code:type:error",
-        "status": "warn",
-        "title": "\"error\" is a retired term in code",
-        "detail": "Use \"danger\" instead (type)",
-        "owner": "Dev",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Empty State",
-        "componentKey": "15567:40690",
         "key": "Properties|code-only",
         "category": "Properties",
         "subject": "code-only",
@@ -13083,6 +13073,22 @@
     "fixed": []
   },
   "activity": [
+    {
+      "at": "2026-12-21T11:27:50.904Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "reason": "we use \"error\" for such states and it matches Figma",
+      "items": [
+        {
+          "component": "15567:40690",
+          "key": "Naming|retired-code:type:error",
+          "title": "\"error\" is a retired term in code",
+          "componentName": "Empty State"
+        }
+      ]
+    },
     {
       "at": "2026-12-21T11:27:06.827Z",
       "action": "ignore",

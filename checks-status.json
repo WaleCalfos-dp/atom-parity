@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T11:30:36.763Z",
+  "generatedAt": "2026-12-21T11:30:46.563Z",
   "entries": [
     {
       "id": "actions",
@@ -462,7 +462,7 @@
       "name": "Data display",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=12636-15608",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-12-21T11:29:55.183Z",
+      "ranAt": "2026-12-21T11:30:39.667Z",
       "ok": true,
       "history": [
         {
@@ -582,8 +582,8 @@
           "score": 91
         },
         {
-          "at": "2026-12-21T11:29:55.183Z",
-          "score": 92
+          "at": "2026-12-21T11:30:39.667Z",
+          "score": 93
         }
       ],
       "preview": {
@@ -624,7 +624,7 @@
         {
           "name": "Empty State",
           "status": "Broken",
-          "score": 58
+          "score": 59
         },
         {
           "name": "Image Card",
@@ -662,7 +662,7 @@
           "score": null
         }
       ],
-      "score": 92,
+      "score": 93,
       "headline": "5 of 7 Figma components match Storybook. 1 has drifted and 1 is broken.",
       "counts": {
         "total": 13,
@@ -687,7 +687,7 @@
         "Property named differently in Figma and code",
         "Property values missing in code"
       ],
-      "ignored": 93,
+      "ignored": 94,
       "place": {
         "group": "CORE COMPONENTS",
         "section": "DATA DISPLAY",
