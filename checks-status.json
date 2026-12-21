@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T11:25:29.207Z",
+  "generatedAt": "2026-12-21T11:25:34.478Z",
   "entries": [
     {
       "id": "actions",
@@ -462,7 +462,7 @@
       "name": "Data display",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=12636-15608",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-12-21T11:25:22.020Z",
+      "ranAt": "2026-12-21T11:25:27.763Z",
       "ok": true,
       "history": [
         {
@@ -582,8 +582,8 @@
           "score": 89
         },
         {
-          "at": "2026-12-21T11:25:22.020Z",
-          "score": 92
+          "at": "2026-12-21T11:25:27.763Z",
+          "score": 89
         }
       ],
       "preview": {
@@ -633,8 +633,8 @@
         },
         {
           "name": "List",
-          "status": "Aligned",
-          "score": 100
+          "status": "Drifted",
+          "score": 88
         },
         {
           "name": "Module Node",
@@ -643,8 +643,8 @@
         },
         {
           "name": "QR Code",
-          "status": "Aligned",
-          "score": 100
+          "status": "Drifted",
+          "score": 92
         },
         {
           "name": "Slot",
@@ -662,14 +662,14 @@
           "score": null
         }
       ],
-      "score": 92,
-      "headline": "5 of 7 Figma components match Storybook. 1 has drifted and 1 is broken.",
+      "score": 89,
+      "headline": "3 of 7 Figma components match Storybook. 3 have drifted and 1 is broken.",
       "counts": {
         "total": 13,
         "figma": 7,
         "paired": 7,
-        "aligned": 5,
-        "drifted": 1,
+        "aligned": 3,
+        "drifted": 3,
         "broken": 1,
         "missingInCode": 0,
         "missingInDesign": 0,
@@ -687,7 +687,7 @@
         "Property named differently in Figma and code",
         "Property values missing in code"
       ],
-      "ignored": 90,
+      "ignored": 88,
       "place": {
         "group": "CORE COMPONENTS",
         "section": "DATA DISPLAY",

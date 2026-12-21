@@ -1,17 +1,17 @@
-## Atom parity: 92% match (+3 since last run)
+## Atom parity: 89% match (+0 since last run)
 
-5 of 7 Figma components match Storybook. 1 has drifted and 1 is broken.
+3 of 7 Figma components match Storybook. 3 have drifted and 1 is broken.
 
 | Aligned | Drifted | Broken | Not built | Not in Figma |
 |---|---|---|---|---|
-| 5 | 1 | 1 | 0 | 0 |
+| 3 | 3 | 1 | 0 | 0 |
 
 ### Biggest themes
 - 🔴 Figma property missing in code: 2 components (Dev)
 - 🔴 Property named differently in Figma and code: 1 component (Both)
 - 🔴 Property values missing in code: 1 component (Both)
 - 🔴 Height differs from design: 1 component (Both)
-- 🟠 No description in Figma: 1 component (Design)
+- 🟠 No description in Figma: 3 components (Design)
 - 🟠 State values without a code equivalent: 1 component (Dev)
 
 [Open the full report](https://walecalfos-dp.github.io/atom-parity/data-display/)
