@@ -5382,6 +5382,22 @@
           "componentName": "Stepper"
         }
       ]
+    },
+    {
+      "at": "2026-12-21T11:11:21.912Z",
+      "action": "ignore",
+      "check": "actions",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "reason": "Looks fine to me",
+      "items": [
+        {
+          "component": "1702:72060",
+          "key": "Visual|pixels",
+          "title": "Visual differences",
+          "componentName": "Stepper"
+        }
+      ]
     }
   ]
 }
