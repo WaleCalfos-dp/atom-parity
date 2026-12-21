@@ -111,6 +111,22 @@
       "by": "frontenddev.ai",
       "github": null,
       "at": "2026-12-03T13:16:05.680Z"
+    },
+    {
+      "id": "xsz9yb85l6zi",
+      "check": "data-entry",
+      "items": [
+        {
+          "component": "269:9758",
+          "key": "Accessibility|design:contrast",
+          "title": "Text contrast is too low in Figma",
+          "componentName": "Input"
+        }
+      ],
+      "text": "That’s a placeholder text, it doesn’t have to be accessible",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "at": "2026-12-21T09:26:16.925Z"
     }
   ]
 }
