@@ -5316,6 +5316,23 @@
         }
       ],
       "id": "fc352mw8u0le"
+    },
+    {
+      "at": "2026-12-21T09:34:34.196Z",
+      "action": "comment",
+      "check": "data-entry",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "text": "What we have in Storybook now is not. a radio button at all",
+      "items": [
+        {
+          "component": "13003:7343",
+          "key": "Documentation|docs-figma",
+          "title": "No description in Figma",
+          "componentName": "Radio Button"
+        }
+      ],
+      "id": "scf4yezlvug2"
     }
   ]
 }
