@@ -1,16 +1,4 @@
 "Summary","Description","Issue Type","Priority","Labels","Component/s"
-"[Atom parity] Empty State: No description in Figma","Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=15567-40690
-Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-display-emptystate--usage
-Report: https://walecalfos-dp.github.io/atom-parity/data-display/#c-15567%3A40690
-
-Found by atom-parity on 2026-12-21","Task","Medium","atom-parity parity-documentation fix-in-figma","Atom Design System"
-"[Atom parity] Empty State: Figma ""Show Icon"" is ""icon"" in code","Same words in a different order or form. Align the names so they map 1:1.
-
-Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=15567-40690
-Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-display-emptystate--usage
-Report: https://walecalfos-dp.github.io/atom-parity/data-display/#c-15567%3A40690
-
-Found by atom-parity on 2026-12-21","Task","Medium","atom-parity parity-naming fix-in-both","Atom Design System"
 "[Atom parity] Empty State: Figma ""Status"" is ""type"" in code","Rename one side so names match 1:1 (paired by matching values)
 
 Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=15567-40690
@@ -66,8 +54,3 @@ Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story
 Report: https://walecalfos-dp.github.io/atom-parity/data-display/#c-15567%3A40690
 
 Found by atom-parity on 2026-12-21","Task","Medium","atom-parity parity-visual fix-in-both","Atom Design System"
-"[Atom parity] List: No description in Figma","Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=14969-20257
-Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-display-list--usage
-Report: https://walecalfos-dp.github.io/atom-parity/data-display/#c-14969%3A20257
-
-Found by atom-parity on 2026-12-21","Task","Medium","atom-parity parity-documentation fix-in-figma","Atom Design System"
