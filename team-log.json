@@ -5626,6 +5626,23 @@
         }
       ],
       "id": "e5u5t8l74c08"
+    },
+    {
+      "at": "2026-12-21T11:34:28.285Z",
+      "action": "comment",
+      "check": "data-display",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "text": "We need a possibility to show Button since for some pages where we may have empty states we need a CTA but not a dead end",
+      "items": [
+        {
+          "component": "15567:40690",
+          "key": "Properties|prop:Show Buttons",
+          "title": "Figma property \"Show Buttons\" has no equivalent in code",
+          "componentName": "Empty State"
+        }
+      ],
+      "id": "7ve6soai60k6"
     }
   ]
 }
