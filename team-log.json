@@ -5283,6 +5283,22 @@
         }
       ],
       "id": "xsz9yb85l6zi"
+    },
+    {
+      "at": "2026-12-21T09:28:19.188Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "reason": "we don't have other token to work here and we can't make the color of the token darker since on other components it will be too dark then",
+      "items": [
+        {
+          "component": "299:228",
+          "key": "Accessibility|design:non-text",
+          "title": "Field edge is hard to see in Figma",
+          "componentName": "Switch"
+        }
+      ]
     }
   ]
 }
