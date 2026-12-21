@@ -5609,6 +5609,23 @@
           "componentName": "Empty State"
         }
       ]
+    },
+    {
+      "at": "2026-12-21T11:33:07.910Z",
+      "action": "comment",
+      "check": "data-display",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "text": "If it can be named \"subtitle\" would be good, if not - I wouldn't consider this as a big problem so feel free to ignore if needed.",
+      "items": [
+        {
+          "component": "15567:40690",
+          "key": "Properties|prop:Subtitle",
+          "title": "Figma property \"Subtitle\" has no equivalent in code",
+          "componentName": "Empty State"
+        }
+      ],
+      "id": "e5u5t8l74c08"
     }
   ]
 }
