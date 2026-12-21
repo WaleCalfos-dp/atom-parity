@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-12-21T11:21:26.755Z",
-    "durationMs": 154009,
+    "generatedAt": "2026-12-21T11:21:29.055Z",
+    "durationMs": 106940,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -30,7 +30,7 @@
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
         "lastModified": "2026-12-21T11:11:22Z"
       },
-      "exportedAt": "2026-12-21T11:20:30.549Z",
+      "exportedAt": "2026-12-21T11:20:33.310Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -5731,8 +5731,8 @@
     {
       "key": "7839:97889",
       "name": "Toast",
-      "status": "Drifted",
-      "score": 90,
+      "status": "Aligned",
+      "score": 100,
       "match": "exact",
       "figma": {
         "id": "7839:97889",
@@ -5980,7 +5980,7 @@
           "category": "Documentation",
           "subject": "docs-figma",
           "label": "Figma description",
-          "status": "warn",
+          "status": "ignored",
           "title": "No description in Figma",
           "owner": "Design",
           "detail": null,
@@ -6004,7 +6004,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Will be updated later when everything is done",
+            "at": "2026-12-21T11:19:07.950Z",
+            "by": "Yana Kolpakova",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Properties|prop:Show Icon Left",
@@ -7506,22 +7513,22 @@
     }
   ],
   "summary": {
-    "score": 98,
-    "headline": "4 of 5 Figma components match Storybook. 1 has drifted.",
+    "score": 100,
+    "headline": "5 of 5 Figma components match Storybook.",
     "components": {
       "total": 11,
       "figma": 5,
       "paired": 5,
-      "aligned": 4,
-      "drifted": 1,
+      "aligned": 5,
+      "drifted": 0,
       "broken": 0,
       "missingInCode": 0,
       "missingInDesign": 0,
       "ignored": 6
     },
     "checks": {
-      "pass": 29,
-      "warn": 1,
+      "pass": 88,
+      "warn": 0,
       "fail": 0
     },
     "byCategory": {
@@ -7562,13 +7569,13 @@
       },
       "Documentation": {
         "pass": 8,
-        "warn": 1,
+        "warn": 0,
         "fail": 0
       }
     },
     "byOwner": {
       "Design": {
-        "warn": 1,
+        "warn": 0,
         "fail": 0
       },
       "Dev": {
@@ -7580,27 +7587,9 @@
         "fail": 0
       }
     },
-    "themes": [
-      {
-        "category": "Documentation",
-        "title": "No description in Figma",
-        "status": "warn",
-        "owner": "Design",
-        "components": [
-          "Toast"
-        ],
-        "items": [
-          {
-            "component": "7839:97889",
-            "key": "Documentation|docs-figma",
-            "title": "No description in Figma",
-            "componentName": "Toast"
-          }
-        ]
-      }
-    ],
+    "themes": [],
     "works": [
-      "4 components fully aligned: Alert, Dialog, Loading Indicator, Tooltip",
+      "5 components fully aligned: Alert, Dialog, Loading Indicator, Toast, Tooltip",
       "37 of 45 design tokens have the same value in code across every brand",
       "No failures in: Naming, Accessibility, Documentation"
     ],
@@ -8115,6 +8104,19 @@
       {
         "component": "Toast",
         "componentKey": "7839:97889",
+        "key": "Documentation|docs-figma",
+        "category": "Documentation",
+        "title": "No description in Figma",
+        "was": "warn",
+        "owner": "Design",
+        "reason": "Will be updated later when everything is done",
+        "at": "2026-12-21T11:19:07.950Z",
+        "by": "Yana Kolpakova",
+        "github": null
+      },
+      {
+        "component": "Toast",
+        "componentKey": "7839:97889",
         "key": "Properties|prop:Show Icon Left",
         "category": "Properties",
         "title": "Figma property \"Show Icon Left\" has no equivalent in code",
@@ -8361,21 +8363,7 @@
       }
     ],
     "brokenComponents": [],
-    "issues": [
-      {
-        "component": "Toast",
-        "componentKey": "7839:97889",
-        "key": "Documentation|docs-figma",
-        "category": "Documentation",
-        "subject": "docs-figma",
-        "status": "warn",
-        "title": "No description in Figma",
-        "detail": null,
-        "owner": "Design",
-        "brands": [],
-        "variants": 0
-      }
-    ]
+    "issues": []
   },
   "a11y": {
     "ran": true,
@@ -8741,6 +8729,22 @@
     "fixed": []
   },
   "activity": [
+    {
+      "at": "2026-12-21T11:19:07.950Z",
+      "action": "ignore",
+      "check": "system-feedback",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "reason": "Will be updated later when everything is done",
+      "items": [
+        {
+          "component": "7839:97889",
+          "key": "Documentation|docs-figma",
+          "title": "No description in Figma",
+          "componentName": "Toast"
+        }
+      ]
+    },
     {
       "at": "2026-12-21T11:18:33.551Z",
       "action": "ignore",

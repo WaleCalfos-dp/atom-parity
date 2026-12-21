@@ -1,12 +1,9 @@
-## Atom parity: 98% match (+3 since last run)
+## Atom parity: 100% match (+5 since last run)
 
-4 of 5 Figma components match Storybook. 1 has drifted.
+5 of 5 Figma components match Storybook.
 
 | Aligned | Drifted | Broken | Not built | Not in Figma |
 |---|---|---|---|---|
-| 4 | 1 | 0 | 0 | 0 |
-
-### Biggest themes
-- 🟠 No description in Figma: 1 component (Design)
+| 5 | 0 | 0 | 0 | 0 |
 
 [Open the full report](https://walecalfos-dp.github.io/atom-parity/system-feedback/)
