@@ -5398,6 +5398,22 @@
           "componentName": "Stepper"
         }
       ]
+    },
+    {
+      "at": "2026-12-21T11:18:33.551Z",
+      "action": "ignore",
+      "check": "system-feedback",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "reason": "Will be updated later when everything is done",
+      "items": [
+        {
+          "component": "15577:80832",
+          "key": "Documentation|docs-figma",
+          "title": "No description in Figma",
+          "componentName": "Loading Indicator"
+        }
+      ]
     }
   ]
 }
