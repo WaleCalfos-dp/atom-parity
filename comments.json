@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T11:33:50.369Z",
+  "generatedAt": "2026-12-21T11:34:30.110Z",
   "comments": [
     {
       "id": "znxw4ova7ts0",
@@ -224,6 +224,38 @@
       "by": "Yana Kolpakova",
       "github": null,
       "at": "2026-12-21T11:30:35.159Z"
+    },
+    {
+      "id": "e5u5t8l74c08",
+      "check": "data-display",
+      "items": [
+        {
+          "component": "15567:40690",
+          "key": "Properties|prop:Subtitle",
+          "title": "Figma property \"Subtitle\" has no equivalent in code",
+          "componentName": "Empty State"
+        }
+      ],
+      "text": "If it can be named \"subtitle\" would be good, if not - I wouldn't consider this as a big problem so feel free to ignore if needed.",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "at": "2026-12-21T11:33:07.910Z"
+    },
+    {
+      "id": "7ve6soai60k6",
+      "check": "data-display",
+      "items": [
+        {
+          "component": "15567:40690",
+          "key": "Properties|prop:Show Buttons",
+          "title": "Figma property \"Show Buttons\" has no equivalent in code",
+          "componentName": "Empty State"
+        }
+      ],
+      "text": "We need a possibility to show Button since for some pages where we may have empty states we need a CTA but not a dead end",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "at": "2026-12-21T11:34:28.285Z"
     }
   ]
 }
