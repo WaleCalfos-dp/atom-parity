@@ -191,6 +191,22 @@
       "by": "Yana Kolpakova",
       "github": null,
       "at": "2026-12-21T11:21:38.987Z"
+    },
+    {
+      "id": "8i4mnrtptk2f",
+      "check": "data-display",
+      "items": [
+        {
+          "component": "15567:40690",
+          "key": "Naming|prop:Status",
+          "title": "Figma \"Status\" is \"type\" in code",
+          "componentName": "Empty State"
+        }
+      ],
+      "text": "That supposed to be \"Status\" since it mostly reflects statuses like Success, Error etc and according to our naming convention this is Status items. Similar would be Badge, Alert, Toast etc.",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "at": "2026-12-21T11:24:42.111Z"
     }
   ]
 }
