@@ -1,6 +1,23 @@
 {
-  "generatedAt": "2026-12-21T09:34:36.462Z",
+  "generatedAt": "2026-12-21T10:15:38.554Z",
   "log": [
+    {
+      "at": "2026-12-21T10:13:21.639Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "reason": "Errors are states for us",
+      "items": [
+        {
+          "component": "263:5381",
+          "key": "Naming|taxonomy:State",
+          "title": "Semantic values live under \"State\"",
+          "componentName": "Select"
+        }
+      ],
+      "checkName": "Data entry"
+    },
     {
       "at": "2026-12-21T09:34:34.196Z",
       "action": "comment",

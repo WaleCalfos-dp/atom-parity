@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-12-21T09:31:56.162Z",
-    "durationMs": 198255,
+    "generatedAt": "2026-12-21T10:15:38.514Z",
+    "durationMs": 117827,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -30,7 +30,7 @@
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
         "lastModified": "2026-12-21T09:28:42Z"
       },
-      "exportedAt": "2026-12-21T09:30:56.316Z",
+      "exportedAt": "2026-12-21T10:14:38.334Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -2224,7 +2224,7 @@
               "status": "warn",
               "brand": "Dragonpass",
               "variant": "State=Default, Checked=True",
-              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/poppins-786cb506.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/cabin-d3c2eeca.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
               "figma": null,
               "code": null,
               "image": null,
@@ -9592,8 +9592,8 @@
     {
       "key": "263:5381",
       "name": "Select",
-      "status": "Drifted",
-      "score": 83,
+      "status": "Aligned",
+      "score": 100,
       "match": "alias",
       "figma": {
         "id": "263:5381",
@@ -10536,7 +10536,7 @@
           "category": "Naming",
           "subject": "taxonomy:State",
           "label": "Property \"State\" taxonomy",
-          "status": "fail",
+          "status": "ignored",
           "title": "Semantic values live under \"State\"",
           "owner": "Design",
           "detail": "Error are semantic types, not interactive states. Use a \"Type\" property for them.",
@@ -10560,7 +10560,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Errors are states for us",
+            "at": "2026-12-21T10:13:21.639Z",
+            "by": "Yana Kolpakova",
+            "github": null
+          },
+          "was": "fail"
         },
         {
           "key": "Properties|prop:Label Position",
@@ -13353,14 +13360,14 @@
     }
   ],
   "summary": {
-    "score": 92,
-    "headline": "2 of 6 Figma components match Storybook. 3 have drifted and 1 is broken.",
+    "score": 95,
+    "headline": "3 of 6 Figma components match Storybook. 2 have drifted and 1 is broken.",
     "components": {
       "total": 9,
       "figma": 6,
       "paired": 6,
-      "aligned": 2,
-      "drifted": 3,
+      "aligned": 3,
+      "drifted": 2,
       "broken": 1,
       "missingInCode": 0,
       "missingInDesign": 0,
@@ -13369,13 +13376,13 @@
     "checks": {
       "pass": 42,
       "warn": 2,
-      "fail": 3
+      "fail": 2
     },
     "byCategory": {
       "Naming": {
         "pass": 11,
         "warn": 0,
-        "fail": 1
+        "fail": 0
       },
       "Properties": {
         "pass": 4,
@@ -13416,7 +13423,7 @@
     "byOwner": {
       "Design": {
         "warn": 2,
-        "fail": 1
+        "fail": 0
       },
       "Dev": {
         "warn": 0,
@@ -13463,23 +13470,6 @@
         ]
       },
       {
-        "category": "Naming",
-        "title": "Semantic values filed under State",
-        "status": "fail",
-        "owner": "Design",
-        "components": [
-          "Select"
-        ],
-        "items": [
-          {
-            "component": "263:5381",
-            "key": "Naming|taxonomy:State",
-            "title": "Semantic values live under \"State\"",
-            "componentName": "Select"
-          }
-        ]
-      },
-      {
         "category": "Documentation",
         "title": "No description in Figma",
         "status": "warn",
@@ -13505,9 +13495,9 @@
       }
     ],
     "works": [
-      "2 components fully aligned: Date Picker, Switch",
+      "3 components fully aligned: Date Picker, Select, Switch",
       "37 of 45 design tokens have the same value in code across every brand",
-      "No failures in: Properties, Tokens, Rendering, Documentation",
+      "No failures in: Naming, Properties, Tokens, Rendering, Documentation",
       "1 components render in Storybook without errors"
     ],
     "ignored": [
@@ -13982,6 +13972,19 @@
       {
         "component": "Select",
         "componentKey": "263:5381",
+        "key": "Naming|taxonomy:State",
+        "category": "Naming",
+        "title": "Semantic values live under \"State\"",
+        "was": "fail",
+        "owner": "Design",
+        "reason": "Errors are states for us",
+        "at": "2026-12-21T10:13:21.639Z",
+        "by": "Yana Kolpakova",
+        "github": null
+      },
+      {
+        "component": "Select",
+        "componentKey": "263:5381",
         "key": "Properties|prop:Label Position",
         "category": "Properties",
         "title": "Figma property \"Label Position\" has no equivalent in code",
@@ -14238,19 +14241,6 @@
         "status": "warn",
         "title": "No description in Figma",
         "detail": null,
-        "owner": "Design",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Select",
-        "componentKey": "263:5381",
-        "key": "Naming|taxonomy:State",
-        "category": "Naming",
-        "subject": "taxonomy:State",
-        "status": "fail",
-        "title": "Semantic values live under \"State\"",
-        "detail": "Error are semantic types, not interactive states. Use a \"Type\" property for them.",
         "owner": "Design",
         "brands": [],
         "variants": 0
@@ -14722,12 +14712,70 @@
     ]
   },
   "delta": {
-    "since": "2026-12-21T09:28:06.228Z",
-    "previousScore": 91,
+    "since": "2026-12-21T09:31:56.162Z",
+    "previousScore": 92,
     "newFails": [],
-    "fixed": []
+    "fixed": [
+      {
+        "status": "fail",
+        "component": "Select",
+        "title": "Semantic values live under \"State\"",
+        "category": "Naming",
+        "now": "ignored"
+      }
+    ]
   },
   "activity": [
+    {
+      "at": "2026-12-21T10:13:21.639Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "reason": "Errors are states for us",
+      "items": [
+        {
+          "component": "263:5381",
+          "key": "Naming|taxonomy:State",
+          "title": "Semantic values live under \"State\"",
+          "componentName": "Select"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-21T09:34:34.196Z",
+      "action": "comment",
+      "check": "data-entry",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "text": "What we have in Storybook now is not. a radio button at all",
+      "items": [
+        {
+          "component": "13003:7343",
+          "key": "Documentation|docs-figma",
+          "title": "No description in Figma",
+          "componentName": "Radio Button"
+        }
+      ],
+      "id": "scf4yezlvug2"
+    },
+    {
+      "at": "2026-12-21T09:33:08.288Z",
+      "action": "comment",
+      "check": "data-entry",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "text": "The checkbox in Storybook doesn’t have states like hover, pressed and focus, needs to be fixed",
+      "items": [
+        {
+          "component": "360:57017",
+          "key": "Visual|pixels",
+          "title": "Looks different from design",
+          "componentName": "Checkbox"
+        }
+      ],
+      "id": "fc352mw8u0le"
+    },
     {
       "at": "2026-12-21T09:28:19.188Z",
       "action": "ignore",
