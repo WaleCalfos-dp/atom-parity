@@ -5544,6 +5544,22 @@
           "componentName": "Empty State"
         }
       ]
+    },
+    {
+      "at": "2026-12-21T11:27:06.827Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "reason": "We name such states \"error\" and it matches Storybook",
+      "items": [
+        {
+          "component": "15567:40690",
+          "key": "Naming|retired:Status:Error",
+          "title": "\"Error\" is a retired term",
+          "componentName": "Empty State"
+        }
+      ]
     }
   ]
 }

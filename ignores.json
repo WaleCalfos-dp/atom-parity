@@ -4234,6 +4234,17 @@
       "by": "Yana Kolpakova",
       "github": null,
       "at": "2026-12-21T11:26:14.585Z"
+    },
+    {
+      "check": "data-display",
+      "component": "15567:40690",
+      "key": "Naming|retired:Status:Error",
+      "title": "\"Error\" is a retired term",
+      "componentName": "Empty State",
+      "reason": "We name such states \"error\" and it matches Storybook",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "at": "2026-12-21T11:27:06.827Z"
     }
   ]
 }
