@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-12-21T09:00:03.851Z",
-    "durationMs": 236843,
+    "generatedAt": "2026-12-21T11:25:22.020Z",
+    "durationMs": 186976,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -28,9 +28,9 @@
       "file": {
         "name": "Component Library",
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
-        "lastModified": "2026-12-21T06:02:06Z"
+        "lastModified": "2026-12-21T11:11:22Z"
       },
-      "exportedAt": "2026-12-21T08:59:13.644Z",
+      "exportedAt": "2026-12-21T11:24:30.822Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -3631,7 +3631,7 @@
       "key": "14347:6046",
       "name": "Content Block",
       "status": "Drifted",
-      "score": 85,
+      "score": 89,
       "match": "exact",
       "figma": {
         "id": "14347:6046",
@@ -3887,7 +3887,7 @@
           "category": "Documentation",
           "subject": "docs-figma",
           "label": "Figma description",
-          "status": "warn",
+          "status": "ignored",
           "title": "No description in Figma",
           "owner": "Design",
           "detail": null,
@@ -3911,7 +3911,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Will be added later when everything is done",
+            "at": "2026-12-21T11:20:54.157Z",
+            "by": "Yana Kolpakova",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Naming|prop:Show Detail",
@@ -7633,8 +7640,8 @@
     {
       "key": "14969:20257",
       "name": "List",
-      "status": "Drifted",
-      "score": 88,
+      "status": "Aligned",
+      "score": 100,
       "match": "exact",
       "figma": {
         "id": "14969:20257",
@@ -7821,7 +7828,7 @@
           "category": "Documentation",
           "subject": "docs-figma",
           "label": "Figma description",
-          "status": "warn",
+          "status": "ignored",
           "title": "No description in Figma",
           "owner": "Design",
           "detail": null,
@@ -7845,7 +7852,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Will be added later when everything is done",
+            "at": "2026-12-21T11:21:55.755Z",
+            "by": "Yana Kolpakova",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Properties|prop:container",
@@ -8114,8 +8128,8 @@
     {
       "key": "15027:1802",
       "name": "QR Code",
-      "status": "Drifted",
-      "score": 92,
+      "status": "Aligned",
+      "score": 100,
       "match": "exact",
       "figma": {
         "id": "15027:1802",
@@ -8640,7 +8654,7 @@
           "category": "Documentation",
           "subject": "docs-figma",
           "label": "Figma description",
-          "status": "warn",
+          "status": "ignored",
           "title": "No description in Figma",
           "owner": "Design",
           "detail": null,
@@ -8664,7 +8678,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Will be added later when everything is done",
+            "at": "2026-12-21T11:21:47.323Z",
+            "by": "Yana Kolpakova",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Properties|prop:Show Content Top",
@@ -10959,14 +10980,14 @@
     }
   ],
   "summary": {
-    "score": 89,
-    "headline": "3 of 7 Figma components match Storybook. 3 have drifted and 1 is broken.",
+    "score": 92,
+    "headline": "5 of 7 Figma components match Storybook. 1 has drifted and 1 is broken.",
     "components": {
       "total": 13,
       "figma": 7,
       "paired": 7,
-      "aligned": 3,
-      "drifted": 3,
+      "aligned": 5,
+      "drifted": 1,
       "broken": 1,
       "missingInCode": 0,
       "missingInDesign": 0,
@@ -10974,7 +10995,7 @@
     },
     "checks": {
       "pass": 47,
-      "warn": 12,
+      "warn": 9,
       "fail": 8
     },
     "byCategory": {
@@ -11015,13 +11036,13 @@
       },
       "Documentation": {
         "pass": 10,
-        "warn": 4,
+        "warn": 1,
         "fail": 0
       }
     },
     "byOwner": {
       "Design": {
-        "warn": 6,
+        "warn": 3,
         "fail": 0
       },
       "Dev": {
@@ -11139,35 +11160,14 @@
         "status": "warn",
         "owner": "Design",
         "components": [
-          "Content Block",
-          "Empty State",
-          "List",
-          "QR Code"
+          "Empty State"
         ],
         "items": [
-          {
-            "component": "14347:6046",
-            "key": "Documentation|docs-figma",
-            "title": "No description in Figma",
-            "componentName": "Content Block"
-          },
           {
             "component": "15567:40690",
             "key": "Documentation|docs-figma",
             "title": "No description in Figma",
             "componentName": "Empty State"
-          },
-          {
-            "component": "14969:20257",
-            "key": "Documentation|docs-figma",
-            "title": "No description in Figma",
-            "componentName": "List"
-          },
-          {
-            "component": "15027:1802",
-            "key": "Documentation|docs-figma",
-            "title": "No description in Figma",
-            "componentName": "QR Code"
           }
         ]
       },
@@ -11264,7 +11264,7 @@
       }
     ],
     "works": [
-      "3 components fully aligned: Accordion, Data Row, Steps",
+      "5 components fully aligned: Accordion, Data Row, List, QR Code, Steps",
       "37 of 45 design tokens have the same value in code across every brand",
       "No failures in: Accessibility, Rendering, Documentation",
       "1 components render in Storybook without errors"
@@ -11541,6 +11541,19 @@
         "reason": "Implemented in Storybook as \"Tag\": same component, different naming. Not a defect.",
         "at": "2026-11-29T08:52:26.201Z",
         "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Content Block",
+        "componentKey": "14347:6046",
+        "key": "Documentation|docs-figma",
+        "category": "Documentation",
+        "title": "No description in Figma",
+        "was": "warn",
+        "owner": "Design",
+        "reason": "Will be added later when everything is done",
+        "at": "2026-12-21T11:20:54.157Z",
+        "by": "Yana Kolpakova",
         "github": null
       },
       {
@@ -11871,6 +11884,19 @@
       {
         "component": "List",
         "componentKey": "14969:20257",
+        "key": "Documentation|docs-figma",
+        "category": "Documentation",
+        "title": "No description in Figma",
+        "was": "warn",
+        "owner": "Design",
+        "reason": "Will be added later when everything is done",
+        "at": "2026-12-21T11:21:55.755Z",
+        "by": "Yana Kolpakova",
+        "github": null
+      },
+      {
+        "component": "List",
+        "componentKey": "14969:20257",
         "key": "Properties|prop:container",
         "category": "Properties",
         "title": "Figma property \"container\" has no equivalent in code",
@@ -11931,6 +11957,19 @@
         "reason": "Device chrome or Figma-only helper, not a library component.",
         "at": "2026-11-25T14:46:05.992Z",
         "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "QR Code",
+        "componentKey": "15027:1802",
+        "key": "Documentation|docs-figma",
+        "category": "Documentation",
+        "title": "No description in Figma",
+        "was": "warn",
+        "owner": "Design",
+        "reason": "Will be added later when everything is done",
+        "at": "2026-12-21T11:21:47.323Z",
+        "by": "Yana Kolpakova",
         "github": null
       },
       {
@@ -12415,19 +12454,6 @@
       {
         "component": "Content Block",
         "componentKey": "14347:6046",
-        "key": "Documentation|docs-figma",
-        "category": "Documentation",
-        "subject": "docs-figma",
-        "status": "warn",
-        "title": "No description in Figma",
-        "detail": null,
-        "owner": "Design",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Content Block",
-        "componentKey": "14347:6046",
         "key": "Properties|prop:Show Badge",
         "category": "Properties",
         "subject": "prop:Show Badge",
@@ -12653,32 +12679,6 @@
           "Dragonpass"
         ],
         "variants": 4
-      },
-      {
-        "component": "List",
-        "componentKey": "14969:20257",
-        "key": "Documentation|docs-figma",
-        "category": "Documentation",
-        "subject": "docs-figma",
-        "status": "warn",
-        "title": "No description in Figma",
-        "detail": null,
-        "owner": "Design",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "QR Code",
-        "componentKey": "15027:1802",
-        "key": "Documentation|docs-figma",
-        "category": "Documentation",
-        "subject": "docs-figma",
-        "status": "warn",
-        "title": "No description in Figma",
-        "detail": null,
-        "owner": "Design",
-        "brands": [],
-        "variants": 0
       }
     ]
   },
@@ -13068,12 +13068,77 @@
     "issues": []
   },
   "delta": {
-    "since": "2026-12-18T08:22:34.817Z",
+    "since": "2026-12-21T09:00:03.851Z",
     "previousScore": 89,
     "newFails": [],
     "fixed": []
   },
   "activity": [
+    {
+      "at": "2026-12-21T11:21:55.755Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "reason": "Will be added later when everything is done",
+      "items": [
+        {
+          "component": "14969:20257",
+          "key": "Documentation|docs-figma",
+          "title": "No description in Figma",
+          "componentName": "List"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-21T11:21:47.323Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "reason": "Will be added later when everything is done",
+      "items": [
+        {
+          "component": "15027:1802",
+          "key": "Documentation|docs-figma",
+          "title": "No description in Figma",
+          "componentName": "QR Code"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-21T11:21:38.987Z",
+      "action": "comment",
+      "check": "data-display",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "text": "This is a new thing added lately",
+      "items": [
+        {
+          "component": "14347:6046",
+          "key": "Properties|prop:Show Badge",
+          "title": "Figma property \"Show Badge\" has no equivalent in code",
+          "componentName": "Content Block"
+        }
+      ],
+      "id": "ze8g2z9op5h6"
+    },
+    {
+      "at": "2026-12-21T11:20:54.157Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "reason": "Will be added later when everything is done",
+      "items": [
+        {
+          "component": "14347:6046",
+          "key": "Documentation|docs-figma",
+          "title": "No description in Figma",
+          "componentName": "Content Block"
+        }
+      ]
+    },
     {
       "at": "2026-12-03T13:10:40.675Z",
       "action": "run",

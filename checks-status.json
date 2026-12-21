@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T11:24:43.893Z",
+  "generatedAt": "2026-12-21T11:25:29.207Z",
   "entries": [
     {
       "id": "actions",
@@ -462,13 +462,9 @@
       "name": "Data display",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=12636-15608",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-12-21T09:00:03.851Z",
+      "ranAt": "2026-12-21T11:25:22.020Z",
       "ok": true,
       "history": [
-        {
-          "at": "2026-11-20T14:42:07.299Z",
-          "score": 23
-        },
         {
           "at": "2026-11-23T10:53:11.550Z",
           "score": 23
@@ -584,6 +580,10 @@
         {
           "at": "2026-12-21T09:00:03.851Z",
           "score": 89
+        },
+        {
+          "at": "2026-12-21T11:25:22.020Z",
+          "score": 92
         }
       ],
       "preview": {
@@ -609,7 +609,7 @@
         {
           "name": "Content Block",
           "status": "Drifted",
-          "score": 85
+          "score": 89
         },
         {
           "name": "Data Group",
@@ -633,8 +633,8 @@
         },
         {
           "name": "List",
-          "status": "Drifted",
-          "score": 88
+          "status": "Aligned",
+          "score": 100
         },
         {
           "name": "Module Node",
@@ -643,8 +643,8 @@
         },
         {
           "name": "QR Code",
-          "status": "Drifted",
-          "score": 92
+          "status": "Aligned",
+          "score": 100
         },
         {
           "name": "Slot",
@@ -662,14 +662,14 @@
           "score": null
         }
       ],
-      "score": 89,
-      "headline": "3 of 7 Figma components match Storybook. 3 have drifted and 1 is broken.",
+      "score": 92,
+      "headline": "5 of 7 Figma components match Storybook. 1 has drifted and 1 is broken.",
       "counts": {
         "total": 13,
         "figma": 7,
         "paired": 7,
-        "aligned": 3,
-        "drifted": 3,
+        "aligned": 5,
+        "drifted": 1,
         "broken": 1,
         "missingInCode": 0,
         "missingInDesign": 0,
@@ -687,7 +687,7 @@
         "Property named differently in Figma and code",
         "Property values missing in code"
       ],
-      "ignored": 87,
+      "ignored": 90,
       "place": {
         "group": "CORE COMPONENTS",
         "section": "DATA DISPLAY",
