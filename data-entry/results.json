@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-12-21T09:03:04.432Z",
-    "durationMs": 180532,
+    "generatedAt": "2026-12-21T09:27:53.518Z",
+    "durationMs": 197100,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -28,9 +28,9 @@
       "file": {
         "name": "Component Library",
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
-        "lastModified": "2026-12-21T06:02:06Z"
+        "lastModified": "2026-12-21T09:24:06Z"
       },
-      "exportedAt": "2026-12-21T09:02:14.291Z",
+      "exportedAt": "2026-12-21T09:26:53.953Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -7111,7 +7111,7 @@
           "category": "Accessibility",
           "subject": "design:contrast",
           "label": "Text contrast in Figma",
-          "status": "fail",
+          "status": "ignored",
           "title": "Text contrast is too low in Figma",
           "owner": "Design",
           "detail": "3.19:1, needs 4.5:1 · #91908F on #FFFFFF",
@@ -8845,7 +8845,14 @@
             "Type=Payment, Label Position=Outside, State=Focus, Filled=No",
             "Type=Payment, Label Position=Outside, State=Error, Filled=No",
             "Type=Payment, Label Position=Inside, State=Focus, Filled=No"
-          ]
+          ],
+          "ignored": {
+            "reason": null,
+            "at": "2026-12-21T09:24:18.759Z",
+            "by": "Yana Kolpakova",
+            "github": null
+          },
+          "was": "fail"
         },
         {
           "key": "Naming|name",
@@ -13348,7 +13355,7 @@
     "checks": {
       "pass": 42,
       "warn": 3,
-      "fail": 5
+      "fail": 4
     },
     "byCategory": {
       "Naming": {
@@ -13374,7 +13381,7 @@
       "Accessibility": {
         "pass": 15,
         "warn": 1,
-        "fail": 3
+        "fail": 2
       },
       "Interaction": {
         "pass": 0,
@@ -13395,7 +13402,7 @@
     "byOwner": {
       "Design": {
         "warn": 3,
-        "fail": 3
+        "fail": 2
       },
       "Dev": {
         "warn": 0,
@@ -13407,30 +13414,6 @@
       }
     },
     "themes": [
-      {
-        "category": "Accessibility",
-        "title": "Text contrast is too low in Figma",
-        "status": "fail",
-        "owner": "Design",
-        "components": [
-          "Input",
-          "Select"
-        ],
-        "items": [
-          {
-            "component": "269:9758",
-            "key": "Accessibility|design:contrast",
-            "title": "Text contrast is too low in Figma",
-            "componentName": "Input"
-          },
-          {
-            "component": "263:5381",
-            "key": "Accessibility|design:contrast",
-            "title": "Text contrast is too low in Figma",
-            "componentName": "Select"
-          }
-        ]
-      },
       {
         "category": "Visual",
         "title": "Looks different from design",
@@ -13478,6 +13461,23 @@
             "component": "263:5381",
             "key": "Naming|taxonomy:State",
             "title": "Semantic values live under \"State\"",
+            "componentName": "Select"
+          }
+        ]
+      },
+      {
+        "category": "Accessibility",
+        "title": "Text contrast is too low in Figma",
+        "status": "fail",
+        "owner": "Design",
+        "components": [
+          "Select"
+        ],
+        "items": [
+          {
+            "component": "263:5381",
+            "key": "Accessibility|design:contrast",
+            "title": "Text contrast is too low in Figma",
             "componentName": "Select"
           }
         ]
@@ -13711,6 +13711,19 @@
         "reason": "Naming alignment only - same variants under different prop names. Not a defect.",
         "at": "2026-12-03T13:07:10.688Z",
         "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Input",
+        "componentKey": "269:9758",
+        "key": "Accessibility|design:contrast",
+        "category": "Accessibility",
+        "title": "Text contrast is too low in Figma",
+        "was": "fail",
+        "owner": "Design",
+        "reason": null,
+        "at": "2026-12-21T09:24:18.759Z",
+        "by": "Yana Kolpakova",
         "github": null
       },
       {
@@ -14218,21 +14231,6 @@
         "variants": 1
       },
       {
-        "component": "Input",
-        "componentKey": "269:9758",
-        "key": "Accessibility|design:contrast",
-        "category": "Accessibility",
-        "subject": "design:contrast",
-        "status": "fail",
-        "title": "Text contrast is too low in Figma",
-        "detail": "3.19:1, needs 4.5:1 · #91908F on #FFFFFF",
-        "owner": "Design",
-        "brands": [
-          "Dragonpass"
-        ],
-        "variants": 33
-      },
-      {
         "component": "Radio Button",
         "componentKey": "13003:7343",
         "key": "Documentation|docs-figma",
@@ -14319,9 +14317,9 @@
       "minor": 0
     },
     "total": 3,
-    "components": 4,
+    "components": 3,
     "byBrand": {
-      "Dragonpass": 42
+      "Dragonpass": 9
     },
     "criteria": [
       {
@@ -14704,12 +14702,6 @@
       {
         "items": [
           {
-            "component": "269:9758",
-            "key": "Accessibility|design:contrast",
-            "title": "Text contrast is too low in Figma",
-            "componentName": "Input"
-          },
-          {
             "component": "263:5381",
             "key": "Accessibility|design:contrast",
             "title": "Text contrast is too low in Figma",
@@ -14734,72 +14726,11 @@
         "help": null,
         "components": [
           {
-            "name": "Input",
-            "key": "269:9758"
-          },
-          {
             "name": "Select",
             "key": "263:5381"
           }
         ],
         "where": [
-          {
-            "checkKey": "Accessibility|design:contrast",
-            "title": "Text contrast is too low in Figma",
-            "component": "Input",
-            "componentKey": "269:9758",
-            "brand": "Dragonpass",
-            "variants": [
-              "Type=Basic, Label Position=Outside, State=Default, Filled=No",
-              "Type=Basic, Label Position=Outside, State=Hover, Filled=No",
-              "Type=Basic, Label Position=Outside, State=Focus, Filled=No",
-              "Type=Basic, Label Position=Outside, State=Error, Filled=No",
-              "Type=Basic, Label Position=Inside, State=Focus, Filled=No",
-              "Type=Text Area, Label Position=Outside, State=Default, Filled=No",
-              "Type=Text Area, Label Position=Outside, State=Hover, Filled=No",
-              "Type=Text Area, Label Position=Outside, State=Focus, Filled=No",
-              "Type=Text Area, Label Position=Outside, State=Error, Filled=No",
-              "Type=Text Area, Label Position=Inside, State=Focus, Filled=No",
-              "Type=Phone Number, Label Position=Outside, State=Default, Filled=No",
-              "Type=Phone Number, Label Position=Outside, State=Hover, Filled=No",
-              "Type=Phone Number, Label Position=Outside, State=Error, Filled=No",
-              "Type=Verification Code, Label Position=Outside, State=Default, Filled=No",
-              "Type=Verification Code, Label Position=Outside, State=Hover, Filled=No",
-              "Type=Verification Code, Label Position=Outside, State=Focus, Filled=No",
-              "Type=Verification Code, Label Position=Inside, State=Default, Filled=No",
-              "Type=Verification Code, Label Position=Inside, State=Hover, Filled=No",
-              "Type=Verification Code, Label Position=Inside, State=Focus, Filled=No",
-              "Type=Password, Label Position=Outside, State=Default, Filled=No",
-              "Type=Password, Label Position=Outside, State=Hover, Filled=No",
-              "Type=Password, Label Position=Outside, State=Focus, Filled=No",
-              "Type=Password, Label Position=Outside, State=Error, Filled=No",
-              "Type=Password, Label Position=Inside, State=Focus, Filled=No",
-              "Type=Search, Label Position=Outside, State=Default, Filled=No",
-              "Type=Search, Label Position=Outside, State=Hover, Filled=No",
-              "Type=Search, Label Position=Outside, State=Focus, Filled=No",
-              "Type=Search, Label Position=Outside, State=Error, Filled=No",
-              "Type=Payment, Label Position=Outside, State=Default, Filled=No",
-              "Type=Payment, Label Position=Outside, State=Hover, Filled=No",
-              "Type=Payment, Label Position=Outside, State=Focus, Filled=No",
-              "Type=Payment, Label Position=Outside, State=Error, Filled=No",
-              "Type=Payment, Label Position=Inside, State=Focus, Filled=No"
-            ],
-            "status": "fail",
-            "detail": "3.19:1, needs 4.5:1 · #91908F on #FFFFFF",
-            "contrast": {
-              "ratio": 3.01,
-              "required": 4.5,
-              "fg": "#91908F",
-              "bg": "#FAF8F7",
-              "fgToken": null,
-              "bgToken": null,
-              "assumed": false,
-              "variant": "Type=Basic, Label Position=Outside, State=Hover, Filled=No"
-            },
-            "design": null,
-            "target": null,
-            "size": null
-          },
           {
             "checkKey": "Accessibility|design:contrast",
             "title": "Text contrast is too low in Figma",
@@ -14830,7 +14761,7 @@
             "size": null
           }
         ],
-        "occurrences": 38
+        "occurrences": 5
       },
       {
         "items": [
@@ -14948,12 +14879,36 @@
     ]
   },
   "delta": {
-    "since": "2026-12-18T08:26:03.003Z",
+    "since": "2026-12-21T09:03:04.432Z",
     "previousScore": 89,
     "newFails": [],
-    "fixed": []
+    "fixed": [
+      {
+        "status": "fail",
+        "component": "Input",
+        "title": "Text contrast is too low in Figma",
+        "category": "Accessibility",
+        "now": "ignored"
+      }
+    ]
   },
   "activity": [
+    {
+      "at": "2026-12-21T09:24:18.759Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "reason": "",
+      "items": [
+        {
+          "component": "269:9758",
+          "key": "Accessibility|design:contrast",
+          "title": "Text contrast is too low in Figma",
+          "componentName": "Input"
+        }
+      ]
+    },
     {
       "at": "2026-12-06T10:39:52.763Z",
       "action": "ignore",

@@ -19,15 +19,6 @@ Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story
 Report: https://walecalfos-dp.github.io/atom-parity/data-entry/#c-360%3A57017
 
 Found by atom-parity on 2026-12-21","Task","High","atom-parity parity-accessibility fix-in-code","Atom Design System"
-"[Atom parity] Input: Text contrast is too low in Figma","3.19:1, needs 4.5:1 · #91908F on #FFFFFF
-
-Brands: Dragonpass
-Variants: Type=Basic, Label Position=Outside, State=Default, Filled=No; Type=Basic, Label Position=Outside, State=Hover, Filled=No; Type=Basic, Label Position=Outside, State=Focus, Filled=No; Type=Basic, Label Position=Outside, State=Error, Filled=No; Type=Basic, Label Position=Inside, State=Focus, Filled=No; Type=Text Area, Label Position=Outside, State=Default, Filled=No; Type=Text Area, Label Position=Outside, State=Hover, Filled=No; Type=Text Area, Label Position=Outside, State=Focus, Filled=No (+25 more)
-
-Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=269-9758
-Report: https://walecalfos-dp.github.io/atom-parity/data-entry/#c-269%3A9758
-
-Found by atom-parity on 2026-12-21","Task","High","atom-parity parity-accessibility fix-in-figma","Atom Design System"
 "[Atom parity] Radio Button: No description in Figma","Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=13003-7343
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/actions-radio-button--usage
 Report: https://walecalfos-dp.github.io/atom-parity/data-entry/#c-13003%3A7343

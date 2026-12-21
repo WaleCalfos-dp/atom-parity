@@ -6,11 +6,14 @@
 |---|---|---|---|---|
 | 1 | 3 | 2 | 0 | 0 |
 
+### 1 fixed
+- Input: Text contrast is too low in Figma
+
 ### Biggest themes
-- 🔴 Text contrast is too low in Figma: 2 components (Design)
 - 🔴 Looks different from design: 1 component (Both)
 - 🔴 A control shows no focus indicator: 1 component (Dev)
 - 🔴 Semantic values filed under State: 1 component (Design)
+- 🔴 Text contrast is too low in Figma: 1 component (Design)
 - 🟠 No description in Figma: 2 components (Design)
 - 🟠 Field edge is hard to see in Figma: 1 component (Design)
 
