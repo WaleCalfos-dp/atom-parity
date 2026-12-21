@@ -4190,6 +4190,17 @@
       "by": "Yana Kolpakova",
       "github": null,
       "at": "2026-12-21T11:20:54.157Z"
+    },
+    {
+      "check": "data-display",
+      "component": "15027:1802",
+      "key": "Documentation|docs-figma",
+      "title": "No description in Figma",
+      "componentName": "QR Code",
+      "reason": "Will be added later when everything is done",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "at": "2026-12-21T11:21:47.323Z"
     }
   ]
 }

@@ -5463,6 +5463,22 @@
         }
       ],
       "id": "ze8g2z9op5h6"
+    },
+    {
+      "at": "2026-12-21T11:21:47.323Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "reason": "Will be added later when everything is done",
+      "items": [
+        {
+          "component": "15027:1802",
+          "key": "Documentation|docs-figma",
+          "title": "No description in Figma",
+          "componentName": "QR Code"
+        }
+      ]
     }
   ]
 }
