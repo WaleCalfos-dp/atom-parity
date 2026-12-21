@@ -5593,6 +5593,22 @@
         }
       ],
       "id": "fe9u3h4o0nyh"
+    },
+    {
+      "at": "2026-12-21T11:31:04.210Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "reason": "it's ok",
+      "items": [
+        {
+          "component": "15567:40690",
+          "key": "Properties|values:Status",
+          "title": "Status values missing in code",
+          "componentName": "Empty State"
+        }
+      ]
     }
   ]
 }

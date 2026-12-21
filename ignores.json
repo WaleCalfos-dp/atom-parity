@@ -4256,6 +4256,17 @@
       "by": "Yana Kolpakova",
       "github": null,
       "at": "2026-12-21T11:27:50.904Z"
+    },
+    {
+      "check": "data-display",
+      "component": "15567:40690",
+      "key": "Properties|values:Status",
+      "title": "Status values missing in code",
+      "componentName": "Empty State",
+      "reason": "it's ok",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "at": "2026-12-21T11:31:04.210Z"
     }
   ]
 }
