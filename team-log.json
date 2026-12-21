@@ -5299,6 +5299,23 @@
           "componentName": "Switch"
         }
       ]
+    },
+    {
+      "at": "2026-12-21T09:33:08.288Z",
+      "action": "comment",
+      "check": "data-entry",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "text": "The checkbox in Storybook doesn’t have states like hover, pressed and focus, needs to be fixed",
+      "items": [
+        {
+          "component": "360:57017",
+          "key": "Visual|pixels",
+          "title": "Looks different from design",
+          "componentName": "Checkbox"
+        }
+      ],
+      "id": "fc352mw8u0le"
     }
   ]
 }
