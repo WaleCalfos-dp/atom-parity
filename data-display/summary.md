@@ -12,6 +12,6 @@
 - 🔴 Property values missing in code: 1 component (Both)
 - 🔴 Height differs from design: 1 component (Both)
 - 🟠 State values without a code equivalent: 1 component (Dev)
-- 🟠 Retired terms still in use: 1 component (Design)
+- 🟠 Retired terms still in use: 1 component (Dev)
 
 [Open the full report](https://walecalfos-dp.github.io/atom-parity/data-display/)

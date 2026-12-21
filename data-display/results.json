@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-12-21T11:28:56.579Z",
-    "durationMs": 148971,
+    "generatedAt": "2026-12-21T11:29:55.183Z",
+    "durationMs": 154318,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -30,7 +30,7 @@
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
         "lastModified": "2026-12-21T11:11:22Z"
       },
-      "exportedAt": "2026-12-21T11:27:52.608Z",
+      "exportedAt": "2026-12-21T11:28:48.857Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -6293,7 +6293,7 @@
           "category": "Naming",
           "subject": "retired:Status:Error",
           "label": "Retired term",
-          "status": "warn",
+          "status": "ignored",
           "title": "\"Error\" is a retired term",
           "owner": "Design",
           "detail": "Use \"danger\" instead (Status)",
@@ -6317,7 +6317,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "We name such states \"error\" and it matches Storybook",
+            "at": "2026-12-21T11:27:06.827Z",
+            "by": "Yana Kolpakova",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Naming|retired-code:type:error",
@@ -6578,7 +6585,7 @@
               "status": "warn",
               "brand": "Mastercard",
               "variant": "Status=Muted",
-              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/poppins-786cb506.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/cabin-d3c2eeca.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
               "figma": null,
               "code": null,
               "image": null,
@@ -6668,7 +6675,7 @@
               "status": "warn",
               "brand": "Mastercard",
               "variant": "Status=Error",
-              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/poppins-786cb506.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/cabin-d3c2eeca.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
               "figma": null,
               "code": null,
               "image": null,
@@ -11009,13 +11016,13 @@
     },
     "checks": {
       "pass": 47,
-      "warn": 7,
+      "warn": 6,
       "fail": 8
     },
     "byCategory": {
       "Naming": {
         "pass": 23,
-        "warn": 2,
+        "warn": 1,
         "fail": 1
       },
       "Properties": {
@@ -11056,7 +11063,7 @@
     },
     "byOwner": {
       "Design": {
-        "warn": 2,
+        "warn": 1,
         "fail": 0
       },
       "Dev": {
@@ -11183,17 +11190,11 @@
         "category": "Naming",
         "title": "Retired terms still in use",
         "status": "warn",
-        "owner": "Design",
+        "owner": "Dev",
         "components": [
           "Empty State"
         ],
         "items": [
-          {
-            "component": "15567:40690",
-            "key": "Naming|retired:Status:Error",
-            "title": "\"Error\" is a retired term",
-            "componentName": "Empty State"
-          },
           {
             "component": "15567:40690",
             "key": "Naming|retired-code:type:error",
@@ -11903,6 +11904,19 @@
         "github": null
       },
       {
+        "component": "Empty State",
+        "componentKey": "15567:40690",
+        "key": "Naming|retired:Status:Error",
+        "category": "Naming",
+        "title": "\"Error\" is a retired term",
+        "was": "warn",
+        "owner": "Design",
+        "reason": "We name such states \"error\" and it matches Storybook",
+        "at": "2026-12-21T11:27:06.827Z",
+        "by": "Yana Kolpakova",
+        "github": null
+      },
+      {
         "component": "Image Card",
         "componentKey": "15169:82295",
         "key": "Naming|name",
@@ -12592,19 +12606,6 @@
       {
         "component": "Empty State",
         "componentKey": "15567:40690",
-        "key": "Naming|retired:Status:Error",
-        "category": "Naming",
-        "subject": "retired:Status:Error",
-        "status": "warn",
-        "title": "\"Error\" is a retired term",
-        "detail": "Use \"danger\" instead (Status)",
-        "owner": "Design",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Empty State",
-        "componentKey": "15567:40690",
         "key": "Naming|retired-code:type:error",
         "category": "Naming",
         "subject": "retired-code:type:error",
@@ -13082,6 +13083,22 @@
     "fixed": []
   },
   "activity": [
+    {
+      "at": "2026-12-21T11:27:06.827Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "reason": "We name such states \"error\" and it matches Storybook",
+      "items": [
+        {
+          "component": "15567:40690",
+          "key": "Naming|retired:Status:Error",
+          "title": "\"Error\" is a retired term",
+          "componentName": "Empty State"
+        }
+      ]
+    },
     {
       "at": "2026-12-21T11:26:14.585Z",
       "action": "ignore",
