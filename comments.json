@@ -159,6 +159,22 @@
       "by": "Yana Kolpakova",
       "github": null,
       "at": "2026-12-21T09:34:34.196Z"
+    },
+    {
+      "id": "15ixpb29ehd7",
+      "check": "data-entry",
+      "items": [
+        {
+          "component": "15113:67057",
+          "key": "Documentation|docs-figma",
+          "title": "No description in Figma",
+          "componentName": "Time Picker"
+        }
+      ],
+      "text": "Why do we have date selection as well in time picker?",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "at": "2026-12-21T10:16:59.334Z"
     }
   ]
 }

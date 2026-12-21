@@ -5349,6 +5349,23 @@
           "componentName": "Select"
         }
       ]
+    },
+    {
+      "at": "2026-12-21T10:16:59.334Z",
+      "action": "comment",
+      "check": "data-entry",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "text": "Why do we have date selection as well in time picker?",
+      "items": [
+        {
+          "component": "15113:67057",
+          "key": "Documentation|docs-figma",
+          "title": "No description in Figma",
+          "componentName": "Time Picker"
+        }
+      ],
+      "id": "15ixpb29ehd7"
     }
   ]
 }
