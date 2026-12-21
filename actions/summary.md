@@ -1,4 +1,4 @@
-## Atom parity: 98% match (+0 since last run)
+## Atom parity: 99% match (+1 since last run)
 
 2 of 3 Figma components match Storybook. 1 has drifted.
 
@@ -8,6 +8,5 @@
 
 ### Biggest themes
 - 🟠 Visual differences: 1 component (Both)
-- 🟠 Corner radius isn't linked to a variable in Figma: 1 component (Design)
 
 [Open the full report](https://walecalfos-dp.github.io/atom-parity/actions/)

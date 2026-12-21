@@ -1,18 +1,14 @@
 {
-  "generatedAt": "2026-12-21T10:17:00.989Z",
+  "generatedAt": "2026-12-21T11:13:52.988Z",
   "entries": [
     {
       "id": "actions",
       "name": "Actions",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=12636-10129",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-12-21T08:53:45.936Z",
+      "ranAt": "2026-12-21T11:13:52.395Z",
       "ok": true,
       "history": [
-        {
-          "at": "2026-11-25T11:19:11.100Z",
-          "score": 22
-        },
         {
           "at": "2026-11-25T14:49:20.468Z",
           "score": 35
@@ -128,6 +124,10 @@
         {
           "at": "2026-12-21T08:53:45.936Z",
           "score": 98
+        },
+        {
+          "at": "2026-12-21T11:13:52.395Z",
+          "score": 99
         }
       ],
       "preview": {
@@ -178,7 +178,7 @@
         {
           "name": "Stepper",
           "status": "Drifted",
-          "score": 94
+          "score": 97
         },
         {
           "name": "Tag",
@@ -186,7 +186,7 @@
           "score": 100
         }
       ],
-      "score": 98,
+      "score": 99,
       "headline": "2 of 3 Figma components match Storybook. 1 has drifted.",
       "counts": {
         "total": 9,
@@ -207,10 +207,9 @@
         "stale": true
       },
       "themes": [
-        "Visual differences",
-        "Corner radius isn't linked to a variable in Figma"
+        "Visual differences"
       ],
-      "ignored": 49,
+      "ignored": 50,
       "place": {
         "group": "CORE COMPONENTS",
         "section": "ACTIONS",

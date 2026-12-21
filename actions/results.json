@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-12-21T08:53:45.936Z",
-    "durationMs": 147771,
+    "generatedAt": "2026-12-21T11:13:52.395Z",
+    "durationMs": 154666,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -28,9 +28,9 @@
       "file": {
         "name": "Component Library",
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
-        "lastModified": "2026-12-21T06:02:06Z"
+        "lastModified": "2026-12-21T11:11:22Z"
       },
-      "exportedAt": "2026-12-21T08:52:44.554Z",
+      "exportedAt": "2026-12-21T11:12:47.171Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -2926,7 +2926,7 @@
               "status": "warn",
               "brand": "Mastercard",
               "variant": "Type=Destructive, Size=Large, State=Default",
-              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/cabin-d3c2eeca.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/poppins-786cb506.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
               "figma": null,
               "code": null,
               "image": null,
@@ -16169,7 +16169,7 @@
       "key": "1702:72060",
       "name": "Stepper",
       "status": "Drifted",
-      "score": 94,
+      "score": 97,
       "match": "exact",
       "figma": {
         "id": "1702:72060",
@@ -17577,7 +17577,7 @@
           "category": "Tokens",
           "subject": "token:Corner radius",
           "label": "Corner radius",
-          "status": "warn",
+          "status": "ignored",
           "title": "Corner radius isn't linked to a variable in Figma",
           "owner": "Design",
           "detail": "Figma layer \"Style=Card\" uses a raw 8px · Code uses --aum-stepper-border-radius",
@@ -17627,7 +17627,14 @@
           ],
           "variants": [
             "Style=Card"
-          ]
+          ],
+          "ignored": {
+            "reason": "Haven't found any raw values",
+            "at": "2026-12-21T11:10:59.685Z",
+            "by": "Yana Kolpakova",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Tokens|value:Horizontal padding",
@@ -18858,7 +18865,7 @@
     }
   ],
   "summary": {
-    "score": 98,
+    "score": 99,
     "headline": "2 of 3 Figma components match Storybook. 1 has drifted.",
     "components": {
       "total": 9,
@@ -18873,7 +18880,7 @@
     },
     "checks": {
       "pass": 46,
-      "warn": 2,
+      "warn": 1,
       "fail": 0
     },
     "byCategory": {
@@ -18889,7 +18896,7 @@
       },
       "Tokens": {
         "pass": 6,
-        "warn": 1,
+        "warn": 0,
         "fail": 0
       },
       "Visual": {
@@ -18920,7 +18927,7 @@
     },
     "byOwner": {
       "Design": {
-        "warn": 1,
+        "warn": 0,
         "fail": 0
       },
       "Dev": {
@@ -18946,23 +18953,6 @@
             "component": "1702:72060",
             "key": "Visual|pixels",
             "title": "Visual differences",
-            "componentName": "Stepper"
-          }
-        ]
-      },
-      {
-        "category": "Tokens",
-        "title": "Corner radius isn't linked to a variable in Figma",
-        "status": "warn",
-        "owner": "Design",
-        "components": [
-          "Stepper"
-        ],
-        "items": [
-          {
-            "component": "1702:72060",
-            "key": "Tokens|token:Corner radius",
-            "title": "Corner radius isn't linked to a variable in Figma",
             "componentName": "Stepper"
           }
         ]
@@ -19472,6 +19462,19 @@
       {
         "component": "Stepper",
         "componentKey": "1702:72060",
+        "key": "Tokens|token:Corner radius",
+        "category": "Tokens",
+        "title": "Corner radius isn't linked to a variable in Figma",
+        "was": "warn",
+        "owner": "Design",
+        "reason": "Haven't found any raw values",
+        "at": "2026-12-21T11:10:59.685Z",
+        "by": "Yana Kolpakova",
+        "github": null
+      },
+      {
+        "component": "Stepper",
+        "componentKey": "1702:72060",
         "key": "Tokens|value:Horizontal padding",
         "category": "Tokens",
         "title": "Horizontal padding differs from design",
@@ -19627,23 +19630,6 @@
         "owner": "Both",
         "brands": [
           "Dragonpass"
-        ],
-        "variants": 1
-      },
-      {
-        "component": "Stepper",
-        "componentKey": "1702:72060",
-        "key": "Tokens|token:Corner radius",
-        "category": "Tokens",
-        "subject": "token:Corner radius",
-        "status": "warn",
-        "title": "Corner radius isn't linked to a variable in Figma",
-        "detail": "Figma layer \"Style=Card\" uses a raw 8px · Code uses --aum-stepper-border-radius",
-        "owner": "Design",
-        "brands": [
-          "Dragonpass",
-          "Mastercard",
-          "Investec"
         ],
         "variants": 1
       }
@@ -20053,12 +20039,28 @@
     "issues": []
   },
   "delta": {
-    "since": "2026-12-18T08:15:26.878Z",
+    "since": "2026-12-21T08:53:45.936Z",
     "previousScore": 98,
     "newFails": [],
     "fixed": []
   },
   "activity": [
+    {
+      "at": "2026-12-21T11:10:59.685Z",
+      "action": "ignore",
+      "check": "actions",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "reason": "Haven't found any raw values",
+      "items": [
+        {
+          "component": "1702:72060",
+          "key": "Tokens|token:Corner radius",
+          "title": "Corner radius isn't linked to a variable in Figma",
+          "componentName": "Stepper"
+        }
+      ]
+    },
     {
       "at": "2026-12-03T13:10:15.553Z",
       "action": "run",
