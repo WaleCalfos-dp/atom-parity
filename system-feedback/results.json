@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-12-21T08:56:06.977Z",
-    "durationMs": 141004,
+    "generatedAt": "2026-12-21T11:21:26.755Z",
+    "durationMs": 154009,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -28,9 +28,9 @@
       "file": {
         "name": "Component Library",
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
-        "lastModified": "2026-12-21T06:02:06Z"
+        "lastModified": "2026-12-21T11:11:22Z"
       },
-      "exportedAt": "2026-12-21T08:55:20.165Z",
+      "exportedAt": "2026-12-21T11:20:30.549Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -3771,8 +3771,8 @@
     {
       "key": "15577:80832",
       "name": "Loading Indicator",
-      "status": "Drifted",
-      "score": 83,
+      "status": "Aligned",
+      "score": 100,
       "match": "alias",
       "figma": {
         "id": "15577:80832",
@@ -3935,7 +3935,7 @@
           "category": "Documentation",
           "subject": "docs-figma",
           "label": "Figma description",
-          "status": "warn",
+          "status": "ignored",
           "title": "No description in Figma",
           "owner": "Design",
           "detail": null,
@@ -3959,7 +3959,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "Will be updated later when everything is done",
+            "at": "2026-12-21T11:18:33.551Z",
+            "by": "Yana Kolpakova",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Properties|prop:Type",
@@ -7499,14 +7506,14 @@
     }
   ],
   "summary": {
-    "score": 95,
-    "headline": "3 of 5 Figma components match Storybook. 2 have drifted.",
+    "score": 98,
+    "headline": "4 of 5 Figma components match Storybook. 1 has drifted.",
     "components": {
       "total": 11,
       "figma": 5,
       "paired": 5,
-      "aligned": 3,
-      "drifted": 2,
+      "aligned": 4,
+      "drifted": 1,
       "broken": 0,
       "missingInCode": 0,
       "missingInDesign": 0,
@@ -7514,7 +7521,7 @@
     },
     "checks": {
       "pass": 29,
-      "warn": 2,
+      "warn": 1,
       "fail": 0
     },
     "byCategory": {
@@ -7555,13 +7562,13 @@
       },
       "Documentation": {
         "pass": 8,
-        "warn": 2,
+        "warn": 1,
         "fail": 0
       }
     },
     "byOwner": {
       "Design": {
-        "warn": 2,
+        "warn": 1,
         "fail": 0
       },
       "Dev": {
@@ -7580,16 +7587,9 @@
         "status": "warn",
         "owner": "Design",
         "components": [
-          "Loading Indicator",
           "Toast"
         ],
         "items": [
-          {
-            "component": "15577:80832",
-            "key": "Documentation|docs-figma",
-            "title": "No description in Figma",
-            "componentName": "Loading Indicator"
-          },
           {
             "component": "7839:97889",
             "key": "Documentation|docs-figma",
@@ -7600,7 +7600,7 @@
       }
     ],
     "works": [
-      "3 components fully aligned: Alert, Dialog, Tooltip",
+      "4 components fully aligned: Alert, Dialog, Loading Indicator, Tooltip",
       "37 of 45 design tokens have the same value in code across every brand",
       "No failures in: Naming, Accessibility, Documentation"
     ],
@@ -7998,6 +7998,19 @@
       {
         "component": "Loading Indicator",
         "componentKey": "15577:80832",
+        "key": "Documentation|docs-figma",
+        "category": "Documentation",
+        "title": "No description in Figma",
+        "was": "warn",
+        "owner": "Design",
+        "reason": "Will be updated later when everything is done",
+        "at": "2026-12-21T11:18:33.551Z",
+        "by": "Yana Kolpakova",
+        "github": null
+      },
+      {
+        "component": "Loading Indicator",
+        "componentKey": "15577:80832",
         "key": "Properties|prop:Type",
         "category": "Properties",
         "title": "Figma property \"Type\" has no equivalent in code",
@@ -8349,19 +8362,6 @@
     ],
     "brokenComponents": [],
     "issues": [
-      {
-        "component": "Loading Indicator",
-        "componentKey": "15577:80832",
-        "key": "Documentation|docs-figma",
-        "category": "Documentation",
-        "subject": "docs-figma",
-        "status": "warn",
-        "title": "No description in Figma",
-        "detail": null,
-        "owner": "Design",
-        "brands": [],
-        "variants": 0
-      },
       {
         "component": "Toast",
         "componentKey": "7839:97889",
@@ -8735,12 +8735,28 @@
     "issues": []
   },
   "delta": {
-    "since": "2026-12-18T08:18:01.737Z",
+    "since": "2026-12-21T08:56:06.977Z",
     "previousScore": 95,
     "newFails": [],
     "fixed": []
   },
   "activity": [
+    {
+      "at": "2026-12-21T11:18:33.551Z",
+      "action": "ignore",
+      "check": "system-feedback",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "reason": "Will be updated later when everything is done",
+      "items": [
+        {
+          "component": "15577:80832",
+          "key": "Documentation|docs-figma",
+          "title": "No description in Figma",
+          "componentName": "Loading Indicator"
+        }
+      ]
+    },
     {
       "at": "2026-12-03T13:10:29.250Z",
       "action": "run",
