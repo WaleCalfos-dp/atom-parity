@@ -1,6 +1,41 @@
 {
-  "generatedAt": "2026-12-21T09:28:06.272Z",
+  "generatedAt": "2026-12-21T09:31:56.208Z",
   "log": [
+    {
+      "at": "2026-12-21T09:28:19.188Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "reason": "we don't have other token to work here and we can't make the color of the token darker since on other components it will be too dark then",
+      "items": [
+        {
+          "component": "299:228",
+          "key": "Accessibility|design:non-text",
+          "title": "Field edge is hard to see in Figma",
+          "componentName": "Switch"
+        }
+      ],
+      "checkName": "Data entry"
+    },
+    {
+      "at": "2026-12-21T09:26:16.925Z",
+      "action": "comment",
+      "check": "data-entry",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "text": "That’s a placeholder text, it doesn’t have to be accessible",
+      "items": [
+        {
+          "component": "269:9758",
+          "key": "Accessibility|design:contrast",
+          "title": "Text contrast is too low in Figma",
+          "componentName": "Input"
+        }
+      ],
+      "id": "xsz9yb85l6zi",
+      "checkName": "Data entry"
+    },
     {
       "at": "2026-12-21T09:25:13.409Z",
       "action": "ignore",

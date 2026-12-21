@@ -21,16 +21,6 @@ Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story
 Report: https://walecalfos-dp.github.io/atom-parity/data-entry/#c-263%3A5381
 
 Found by atom-parity on 2026-12-21","Task","High","atom-parity parity-naming fix-in-figma","Atom Design System"
-"[Atom parity] Switch: Field edge is hard to see in Figma","switch: fill 1.2:1, needs 3:1 · #ECEAE9 on #FFFFFF (measured on white)
-
-Brands: Dragonpass
-Variants: State=Default, On=False; State=Hover, On=False; State=Pressed, On=False
-
-Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=299-228
-Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-entry-switch--usage
-Report: https://walecalfos-dp.github.io/atom-parity/data-entry/#c-299%3A228
-
-Found by atom-parity on 2026-12-21","Task","Medium","atom-parity parity-accessibility fix-in-figma","Atom Design System"
 "[Atom parity] Time Picker: No description in Figma","Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=15113-67057
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-entry-timepicker--usage
 Report: https://walecalfos-dp.github.io/atom-parity/data-entry/#c-15113%3A67057

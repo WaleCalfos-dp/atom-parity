@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-12-21T09:28:06.228Z",
-    "durationMs": 148689,
+    "generatedAt": "2026-12-21T09:31:56.162Z",
+    "durationMs": 198255,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -28,9 +28,9 @@
       "file": {
         "name": "Component Library",
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
-        "lastModified": "2026-12-21T09:24:06Z"
+        "lastModified": "2026-12-21T09:28:42Z"
       },
-      "exportedAt": "2026-12-21T09:27:01.797Z",
+      "exportedAt": "2026-12-21T09:30:56.316Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -2224,7 +2224,7 @@
               "status": "warn",
               "brand": "Dragonpass",
               "variant": "State=Default, Checked=True",
-              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/cabin-d3c2eeca.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/poppins-786cb506.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
               "figma": null,
               "code": null,
               "image": null,
@@ -11979,8 +11979,8 @@
     {
       "key": "299:228",
       "name": "Switch",
-      "status": "Drifted",
-      "score": 93,
+      "status": "Aligned",
+      "score": 100,
       "match": "exact",
       "figma": {
         "id": "299:228",
@@ -12412,7 +12412,7 @@
           "category": "Accessibility",
           "subject": "design:non-text",
           "label": "Non-text contrast in Figma",
-          "status": "warn",
+          "status": "ignored",
           "title": "Field edge is hard to see in Figma",
           "owner": "Design",
           "detail": "switch: fill 1.2:1, needs 3:1 · #ECEAE9 on #FFFFFF (measured on white)",
@@ -12596,7 +12596,14 @@
             "State=Default, On=False",
             "State=Hover, On=False",
             "State=Pressed, On=False"
-          ]
+          ],
+          "ignored": {
+            "reason": "we don't have other token to work here and we can't make the color of the token darker since on other components it will be too dark then",
+            "at": "2026-12-21T09:28:19.188Z",
+            "by": "Yana Kolpakova",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Accessibility|design:contrast",
@@ -13346,14 +13353,14 @@
     }
   ],
   "summary": {
-    "score": 91,
-    "headline": "1 of 6 Figma components match Storybook. 4 have drifted and 1 is broken.",
+    "score": 92,
+    "headline": "2 of 6 Figma components match Storybook. 3 have drifted and 1 is broken.",
     "components": {
       "total": 9,
       "figma": 6,
       "paired": 6,
-      "aligned": 1,
-      "drifted": 4,
+      "aligned": 2,
+      "drifted": 3,
       "broken": 1,
       "missingInCode": 0,
       "missingInDesign": 0,
@@ -13361,7 +13368,7 @@
     },
     "checks": {
       "pass": 42,
-      "warn": 3,
+      "warn": 2,
       "fail": 3
     },
     "byCategory": {
@@ -13387,7 +13394,7 @@
       },
       "Accessibility": {
         "pass": 15,
-        "warn": 1,
+        "warn": 0,
         "fail": 1
       },
       "Interaction": {
@@ -13408,7 +13415,7 @@
     },
     "byOwner": {
       "Design": {
-        "warn": 3,
+        "warn": 2,
         "fail": 1
       },
       "Dev": {
@@ -13495,27 +13502,10 @@
             "componentName": "Time Picker"
           }
         ]
-      },
-      {
-        "category": "Accessibility",
-        "title": "Field edge is hard to see in Figma",
-        "status": "warn",
-        "owner": "Design",
-        "components": [
-          "Switch"
-        ],
-        "items": [
-          {
-            "component": "299:228",
-            "key": "Accessibility|design:non-text",
-            "title": "Field edge is hard to see in Figma",
-            "componentName": "Switch"
-          }
-        ]
       }
     ],
     "works": [
-      "1 component fully aligned: Date Picker",
+      "2 components fully aligned: Date Picker, Switch",
       "37 of 45 design tokens have the same value in code across every brand",
       "No failures in: Properties, Tokens, Rendering, Documentation",
       "1 components render in Storybook without errors"
@@ -14094,6 +14084,19 @@
         "github": null
       },
       {
+        "component": "Switch",
+        "componentKey": "299:228",
+        "key": "Accessibility|design:non-text",
+        "category": "Accessibility",
+        "title": "Field edge is hard to see in Figma",
+        "was": "warn",
+        "owner": "Design",
+        "reason": "we don't have other token to work here and we can't make the color of the token darker since on other components it will be too dark then",
+        "at": "2026-12-21T09:28:19.188Z",
+        "by": "Yana Kolpakova",
+        "github": null
+      },
+      {
         "component": "Time Picker",
         "componentKey": "15113:67057",
         "key": "Properties|prop:Show Buttons",
@@ -14253,21 +14256,6 @@
         "variants": 0
       },
       {
-        "component": "Switch",
-        "componentKey": "299:228",
-        "key": "Accessibility|design:non-text",
-        "category": "Accessibility",
-        "subject": "design:non-text",
-        "status": "warn",
-        "title": "Field edge is hard to see in Figma",
-        "detail": "switch: fill 1.2:1, needs 3:1 · #ECEAE9 on #FFFFFF (measured on white)",
-        "owner": "Design",
-        "brands": [
-          "Dragonpass"
-        ],
-        "variants": 3
-      },
-      {
         "component": "Time Picker",
         "componentKey": "15113:67057",
         "key": "Documentation|docs-figma",
@@ -14294,13 +14282,13 @@
     "counts": {
       "critical": 0,
       "serious": 1,
-      "moderate": 1,
+      "moderate": 0,
       "minor": 0
     },
-    "total": 2,
-    "components": 2,
+    "total": 1,
+    "components": 1,
     "byBrand": {
-      "Dragonpass": 4
+      "Dragonpass": 1
     },
     "criteria": [
       {
@@ -14354,8 +14342,8 @@
         "level": "AA",
         "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast",
         "auto": true,
-        "status": "warn",
-        "issues": 1
+        "status": "pass",
+        "issues": 0
       },
       {
         "sc": "1.4.12",
@@ -14730,93 +14718,49 @@
           }
         ],
         "occurrences": 1
-      },
-      {
-        "items": [
-          {
-            "component": "299:228",
-            "key": "Accessibility|design:non-text",
-            "title": "Field edge is hard to see in Figma",
-            "componentName": "Switch"
-          }
-        ],
-        "rule": "design-non-text",
-        "criterion": {
-          "sc": "1.4.11",
-          "name": "Non-text contrast",
-          "level": "AA",
-          "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast",
-          "auto": true
-        },
-        "title": "Field edge or icon is hard to see in Figma",
-        "why": "The design itself doesn't reach 3:1, so code built to spec will fail too.",
-        "fix": "Use border, fill or icon tokens that reach 3:1 against the background in every brand.",
-        "impact": "moderate",
-        "status": "warn",
-        "owner": "Design",
-        "source": "design",
-        "help": null,
-        "components": [
-          {
-            "name": "Switch",
-            "key": "299:228"
-          }
-        ],
-        "where": [
-          {
-            "checkKey": "Accessibility|design:non-text",
-            "title": "Field edge is hard to see in Figma",
-            "component": "Switch",
-            "componentKey": "299:228",
-            "brand": "Dragonpass",
-            "variants": [
-              "State=Default, On=False",
-              "State=Hover, On=False",
-              "State=Pressed, On=False"
-            ],
-            "status": "warn",
-            "detail": "switch: fill 1.2:1, needs 3:1 · #ECEAE9 on #FFFFFF (measured on white)",
-            "contrast": {
-              "ratio": 1.2,
-              "required": 3,
-              "fg": "#ECEAE9",
-              "bg": "#FFFFFF",
-              "fgToken": null,
-              "bgToken": null,
-              "assumed": true,
-              "variant": "State=Default, On=False"
-            },
-            "design": null,
-            "target": null,
-            "size": null
-          }
-        ],
-        "occurrences": 3
       }
     ]
   },
   "delta": {
-    "since": "2026-12-21T09:03:04.432Z",
-    "previousScore": 89,
+    "since": "2026-12-21T09:28:06.228Z",
+    "previousScore": 91,
     "newFails": [],
-    "fixed": [
-      {
-        "status": "fail",
-        "component": "Input",
-        "title": "Text contrast is too low in Figma",
-        "category": "Accessibility",
-        "now": "ignored"
-      },
-      {
-        "status": "fail",
-        "component": "Select",
-        "title": "Text contrast is too low in Figma",
-        "category": "Accessibility",
-        "now": "ignored"
-      }
-    ]
+    "fixed": []
   },
   "activity": [
+    {
+      "at": "2026-12-21T09:28:19.188Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "reason": "we don't have other token to work here and we can't make the color of the token darker since on other components it will be too dark then",
+      "items": [
+        {
+          "component": "299:228",
+          "key": "Accessibility|design:non-text",
+          "title": "Field edge is hard to see in Figma",
+          "componentName": "Switch"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-21T09:26:16.925Z",
+      "action": "comment",
+      "check": "data-entry",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "text": "That’s a placeholder text, it doesn’t have to be accessible",
+      "items": [
+        {
+          "component": "269:9758",
+          "key": "Accessibility|design:contrast",
+          "title": "Text contrast is too low in Figma",
+          "componentName": "Input"
+        }
+      ],
+      "id": "xsz9yb85l6zi"
+    },
     {
       "at": "2026-12-21T09:25:13.409Z",
       "action": "ignore",
