@@ -4267,6 +4267,17 @@
       "by": "Yana Kolpakova",
       "github": null,
       "at": "2026-12-21T11:31:04.210Z"
+    },
+    {
+      "check": "data-display",
+      "component": "15567:40690",
+      "key": "Properties|coverage",
+      "title": "1 of 5 variants can't be shown in code",
+      "componentName": "Empty State",
+      "reason": "it's same as Info",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "at": "2026-12-21T11:34:51.451Z"
     }
   ]
 }
