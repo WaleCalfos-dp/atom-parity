@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T11:34:30.110Z",
+  "generatedAt": "2026-12-21T11:37:04.649Z",
   "comments": [
     {
       "id": "znxw4ova7ts0",
@@ -256,6 +256,22 @@
       "by": "Yana Kolpakova",
       "github": null,
       "at": "2026-12-21T11:34:28.285Z"
+    },
+    {
+      "id": "y89697zg9c1l",
+      "check": "data-display",
+      "items": [
+        {
+          "component": "15567:40690",
+          "key": "Properties|prop:Show Subtitle",
+          "title": "Figma property \"Show Subtitle\" has no equivalent in code",
+          "componentName": "Empty State"
+        }
+      ],
+      "text": "Sometimes we may not have subtitle (\"content\") so we may need to turn it off",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "at": "2026-12-21T11:37:02.953Z"
     }
   ]
 }
