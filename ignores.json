@@ -4212,6 +4212,17 @@
       "by": "Yana Kolpakova",
       "github": null,
       "at": "2026-12-21T11:21:55.755Z"
+    },
+    {
+      "check": "data-display",
+      "component": "15567:40690",
+      "key": "Documentation|docs-figma",
+      "title": "No description in Figma",
+      "componentName": "Empty State",
+      "reason": "Will be added later when everything is done",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "at": "2026-12-21T11:22:32.550Z"
     }
   ]
 }
