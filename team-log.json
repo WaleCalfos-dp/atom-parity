@@ -5333,6 +5333,22 @@
         }
       ],
       "id": "scf4yezlvug2"
+    },
+    {
+      "at": "2026-12-21T10:13:21.639Z",
+      "action": "ignore",
+      "check": "data-entry",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "reason": "Errors are states for us",
+      "items": [
+        {
+          "component": "263:5381",
+          "key": "Naming|taxonomy:State",
+          "title": "Semantic values live under \"State\"",
+          "componentName": "Select"
+        }
+      ]
     }
   ]
 }

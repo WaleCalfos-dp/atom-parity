@@ -4124,6 +4124,17 @@
       "by": "Yana Kolpakova",
       "github": null,
       "at": "2026-12-21T09:28:19.188Z"
+    },
+    {
+      "check": "data-entry",
+      "component": "263:5381",
+      "key": "Naming|taxonomy:State",
+      "title": "Semantic values live under \"State\"",
+      "componentName": "Select",
+      "reason": "Errors are states for us",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "at": "2026-12-21T10:13:21.639Z"
     }
   ]
 }
