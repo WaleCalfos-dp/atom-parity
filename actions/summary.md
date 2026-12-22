@@ -1,4 +1,4 @@
-## Atom parity: 100% match (+2 since last run)
+## Atom parity: 100% match (+0 since last run)
 
 3 of 3 Figma components match Storybook.
 

@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-12-21T10:15:38.514Z",
-    "durationMs": 117827,
+    "generatedAt": "2026-12-22T09:04:58.714Z",
+    "durationMs": 194348,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -28,9 +28,9 @@
       "file": {
         "name": "Component Library",
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
-        "lastModified": "2026-12-21T09:28:42Z"
+        "lastModified": "2026-12-21T14:36:14Z"
       },
-      "exportedAt": "2026-12-21T10:14:38.334Z",
+      "exportedAt": "2026-12-22T09:03:58.129Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -2234,7 +2234,7 @@
               "status": "warn",
               "brand": "Mastercard",
               "variant": "State=Default, Checked=True",
-              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/cabin-d3c2eeca.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/poppins-786cb506.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
               "figma": null,
               "code": null,
               "image": null,
@@ -14712,20 +14712,29 @@
     ]
   },
   "delta": {
-    "since": "2026-12-21T09:31:56.162Z",
-    "previousScore": 92,
+    "since": "2026-12-21T10:15:38.514Z",
+    "previousScore": 95,
     "newFails": [],
-    "fixed": [
-      {
-        "status": "fail",
-        "component": "Select",
-        "title": "Semantic values live under \"State\"",
-        "category": "Naming",
-        "now": "ignored"
-      }
-    ]
+    "fixed": []
   },
   "activity": [
+    {
+      "at": "2026-12-21T10:16:59.334Z",
+      "action": "comment",
+      "check": "data-entry",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "text": "Why do we have date selection as well in time picker?",
+      "items": [
+        {
+          "component": "15113:67057",
+          "key": "Documentation|docs-figma",
+          "title": "No description in Figma",
+          "componentName": "Time Picker"
+        }
+      ],
+      "id": "15ixpb29ehd7"
+    },
     {
       "at": "2026-12-21T10:13:21.639Z",
       "action": "ignore",

@@ -1,4 +1,4 @@
-## Atom parity: 100% match (+5 since last run)
+## Atom parity: 100% match (+0 since last run)
 
 5 of 5 Figma components match Storybook.
 
