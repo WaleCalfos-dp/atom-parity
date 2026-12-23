@@ -1,18 +1,14 @@
 {
-  "generatedAt": "2026-12-22T09:18:34.081Z",
+  "generatedAt": "2026-12-23T09:07:34.805Z",
   "entries": [
     {
       "id": "actions",
       "name": "Actions",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=12636-10129",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-12-22T08:54:43.220Z",
+      "ranAt": "2026-12-23T08:47:40.275Z",
       "ok": true,
       "history": [
-        {
-          "at": "2026-11-25T15:12:54.014Z",
-          "score": 42
-        },
         {
           "at": "2026-11-25T15:25:50.142Z",
           "score": 44
@@ -128,6 +124,10 @@
         {
           "at": "2026-12-22T08:54:43.220Z",
           "score": 100
+        },
+        {
+          "at": "2026-12-23T08:47:40.275Z",
+          "score": 100
         }
       ],
       "preview": {
@@ -233,13 +233,9 @@
       "name": "System feedback",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=12636-15503",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-12-22T08:57:21.135Z",
+      "ranAt": "2026-12-23T08:49:30.153Z",
       "ok": true,
       "history": [
-        {
-          "at": "2026-11-24T11:15:50.749Z",
-          "score": 22
-        },
         {
           "at": "2026-11-24T12:32:23.584Z",
           "score": 22
@@ -355,6 +351,10 @@
         {
           "at": "2026-12-22T08:57:21.135Z",
           "score": 100
+        },
+        {
+          "at": "2026-12-23T08:49:30.153Z",
+          "score": 100
         }
       ],
       "preview": null,
@@ -462,13 +462,9 @@
       "name": "Data display",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=12636-15608",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-12-22T09:01:44.320Z",
+      "ranAt": "2026-12-23T08:52:48.655Z",
       "ok": true,
       "history": [
-        {
-          "at": "2026-11-25T11:26:03.848Z",
-          "score": 23
-        },
         {
           "at": "2026-11-25T15:07:17.463Z",
           "score": 43
@@ -583,6 +579,10 @@
         },
         {
           "at": "2026-12-22T09:01:44.320Z",
+          "score": 93
+        },
+        {
+          "at": "2026-12-23T08:52:48.655Z",
           "score": 93
         }
       ],
@@ -713,13 +713,9 @@
       "name": "Data entry",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=12636-16156",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-12-22T09:04:58.714Z",
+      "ranAt": "2026-12-23T08:55:51.022Z",
       "ok": true,
       "history": [
-        {
-          "at": "2026-11-25T07:22:51.515Z",
-          "score": 38
-        },
         {
           "at": "2026-11-25T11:29:33.128Z",
           "score": 38
@@ -834,6 +830,10 @@
         },
         {
           "at": "2026-12-22T09:04:58.714Z",
+          "score": 95
+        },
+        {
+          "at": "2026-12-23T08:55:51.022Z",
           "score": 95
         }
       ],
@@ -950,13 +950,9 @@
       "name": "Layout",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=12636-16264",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-12-22T09:06:43.987Z",
+      "ranAt": "2026-12-23T08:57:19.725Z",
       "ok": true,
       "history": [
-        {
-          "at": "2026-11-20T11:54:20.162Z",
-          "score": 31
-        },
         {
           "at": "2026-11-20T12:26:00.869Z",
           "score": 31
@@ -1072,6 +1068,10 @@
         {
           "at": "2026-12-22T09:06:43.987Z",
           "score": 100
+        },
+        {
+          "at": "2026-12-23T08:57:19.725Z",
+          "score": 100
         }
       ],
       "preview": null,
@@ -1134,13 +1134,9 @@
       "name": "Navigation",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=12636-16455",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-12-22T09:09:12.570Z",
+      "ranAt": "2026-12-23T08:59:24.472Z",
       "ok": true,
       "history": [
-        {
-          "at": "2026-11-24T11:30:50.880Z",
-          "score": 36
-        },
         {
           "at": "2026-11-24T12:44:10.721Z",
           "score": 36
@@ -1256,6 +1252,10 @@
         {
           "at": "2026-12-22T09:09:12.570Z",
           "score": 84
+        },
+        {
+          "at": "2026-12-23T08:59:24.472Z",
+          "score": 84
         }
       ],
       "preview": null,
@@ -1358,13 +1358,9 @@
       "name": "Images",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=15316-29477",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-12-22T09:10:48.428Z",
+      "ranAt": "2026-12-23T09:00:45.602Z",
       "ok": true,
       "history": [
-        {
-          "at": "2026-11-23T11:02:15.819Z",
-          "score": 15
-        },
         {
           "at": "2026-11-24T11:33:11.728Z",
           "score": 15
@@ -1480,6 +1476,10 @@
         {
           "at": "2026-12-22T09:10:48.428Z",
           "score": 100
+        },
+        {
+          "at": "2026-12-23T09:00:45.602Z",
+          "score": 100
         }
       ],
       "preview": null,
@@ -1542,13 +1542,9 @@
       "name": "System and typography",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=12636-16720",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-12-22T09:12:24.875Z",
+      "ranAt": "2026-12-23T09:02:13.666Z",
       "ok": true,
       "history": [
-        {
-          "at": "2026-11-20T14:54:11.034Z",
-          "score": 15
-        },
         {
           "at": "2026-11-23T11:03:45.882Z",
           "score": 15
@@ -1664,6 +1660,10 @@
         {
           "at": "2026-12-22T09:12:24.875Z",
           "score": 95
+        },
+        {
+          "at": "2026-12-23T09:02:13.666Z",
+          "score": 95
         }
       ],
       "preview": null,
@@ -1759,13 +1759,9 @@
       "name": "Patterns",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=12636-9694",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-12-22T09:15:46.803Z",
+      "ranAt": "2026-12-23T09:05:09.147Z",
       "ok": true,
       "history": [
-        {
-          "at": "2026-11-20T12:05:26.122Z",
-          "score": 0
-        },
         {
           "at": "2026-11-20T12:36:34.747Z",
           "score": 0
@@ -1880,6 +1876,10 @@
         },
         {
           "at": "2026-12-22T09:15:46.803Z",
+          "score": 0
+        },
+        {
+          "at": "2026-12-23T09:05:09.147Z",
           "score": 0
         }
       ],
@@ -2076,13 +2076,9 @@
       "name": "Product modules",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=15434-31355",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-12-22T09:18:33.491Z",
+      "ranAt": "2026-12-23T09:07:34.217Z",
       "ok": true,
       "history": [
-        {
-          "at": "2026-11-19T14:18:25.505Z",
-          "score": 6
-        },
         {
           "at": "2026-11-20T10:25:03.857Z",
           "score": 7
@@ -2197,6 +2193,10 @@
         },
         {
           "at": "2026-12-22T09:18:33.491Z",
+          "score": 62
+        },
+        {
+          "at": "2026-12-23T09:07:34.217Z",
           "score": 62
         }
       ],
