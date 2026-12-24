@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-12-24T08:59:17.680Z",
-    "durationMs": 260845,
+    "generatedAt": "2026-12-24T10:22:34.058Z",
+    "durationMs": 154968,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -30,7 +30,7 @@
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
         "lastModified": "2026-12-21T14:36:14Z"
       },
-      "exportedAt": "2026-12-24T08:58:09.019Z",
+      "exportedAt": "2026-12-24T10:21:27.506Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -5720,7 +5720,7 @@
       "key": "15567:40690",
       "name": "Empty State",
       "status": "Broken",
-      "score": 62,
+      "score": 63,
       "match": "exact",
       "figma": {
         "id": "15567:40690",
@@ -6376,7 +6376,7 @@
           "category": "Properties",
           "subject": "code-only",
           "label": "Code-only props",
-          "status": "warn",
+          "status": "ignored",
           "title": "Code has props with no Figma property",
           "owner": "Design",
           "detail": "content",
@@ -6400,7 +6400,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "\"content\" in code is \"Subtitle\" in Figma",
+            "at": "2026-12-24T10:19:18.346Z",
+            "by": "Yana Kolpakova",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Properties|coverage",
@@ -6616,7 +6623,7 @@
               "status": "warn",
               "brand": "Investec",
               "variant": "Status=Muted",
-              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/poppins-786cb506.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
+              "detail": "Access to XMLHttpRequest at 'https://static.dragonpass.com/dp-fe/whitelabel-portal/cabin-d3c2eeca.css' from origin 'https://dp-atom-ui-test.dragonpass.com.cn' has been blocked by CORS policy: No 'Access-Control-Allow-Origin' header is present on the requested resource.",
               "figma": null,
               "code": null,
               "image": null,
@@ -11037,7 +11044,7 @@
     },
     "checks": {
       "pass": 47,
-      "warn": 4,
+      "warn": 3,
       "fail": 7
     },
     "byCategory": {
@@ -11048,7 +11055,7 @@
       },
       "Properties": {
         "pass": 3,
-        "warn": 2,
+        "warn": 1,
         "fail": 5
       },
       "Tokens": {
@@ -11084,7 +11091,7 @@
     },
     "byOwner": {
       "Design": {
-        "warn": 1,
+        "warn": 0,
         "fail": 0
       },
       "Dev": {
@@ -11186,23 +11193,6 @@
             "component": "15567:40690",
             "key": "Properties|prop:Subtitle",
             "title": "Figma property \"Subtitle\" has no equivalent in code",
-            "componentName": "Empty State"
-          }
-        ]
-      },
-      {
-        "category": "Properties",
-        "title": "Code has props with no Figma property",
-        "status": "warn",
-        "owner": "Design",
-        "components": [
-          "Empty State"
-        ],
-        "items": [
-          {
-            "component": "15567:40690",
-            "key": "Properties|code-only",
-            "title": "Code has props with no Figma property",
             "componentName": "Empty State"
           }
         ]
@@ -11915,6 +11905,19 @@
       {
         "component": "Empty State",
         "componentKey": "15567:40690",
+        "key": "Properties|code-only",
+        "category": "Properties",
+        "title": "Code has props with no Figma property",
+        "was": "warn",
+        "owner": "Design",
+        "reason": "\"content\" in code is \"Subtitle\" in Figma",
+        "at": "2026-12-24T10:19:18.346Z",
+        "by": "Yana Kolpakova",
+        "github": null
+      },
+      {
+        "component": "Empty State",
+        "componentKey": "15567:40690",
         "key": "Properties|coverage",
         "category": "Properties",
         "title": "1 of 5 variants can't be shown in code",
@@ -12602,19 +12605,6 @@
       {
         "component": "Empty State",
         "componentKey": "15567:40690",
-        "key": "Properties|code-only",
-        "category": "Properties",
-        "subject": "code-only",
-        "status": "warn",
-        "title": "Code has props with no Figma property",
-        "detail": "content",
-        "owner": "Design",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "Empty State",
-        "componentKey": "15567:40690",
         "key": "Rendering|console",
         "category": "Rendering",
         "subject": "console",
@@ -13047,12 +13037,45 @@
     "issues": []
   },
   "delta": {
-    "since": "2026-12-23T08:52:48.655Z",
+    "since": "2026-12-24T08:59:17.680Z",
     "previousScore": 93,
     "newFails": [],
     "fixed": []
   },
   "activity": [
+    {
+      "at": "2026-12-24T10:19:18.346Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "reason": "\"content\" in code is \"Subtitle\" in Figma",
+      "items": [
+        {
+          "component": "15567:40690",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Empty State"
+        }
+      ]
+    },
+    {
+      "at": "2026-12-24T10:18:04.011Z",
+      "action": "delete-comment",
+      "check": "data-display",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "text": "not sure what this one means",
+      "items": [
+        {
+          "component": "15567:40690",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Empty State"
+        }
+      ],
+      "id": "fe9u3h4o0nyh"
+    },
     {
       "at": "2026-12-21T11:37:02.953Z",
       "action": "comment",

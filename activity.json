@@ -1,6 +1,23 @@
 {
-  "generatedAt": "2026-12-24T10:18:05.876Z",
+  "generatedAt": "2026-12-24T10:22:34.093Z",
   "log": [
+    {
+      "at": "2026-12-24T10:19:18.346Z",
+      "action": "ignore",
+      "check": "data-display",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "reason": "\"content\" in code is \"Subtitle\" in Figma",
+      "items": [
+        {
+          "component": "15567:40690",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Empty State"
+        }
+      ],
+      "checkName": "Data display"
+    },
     {
       "at": "2026-12-24T10:18:04.011Z",
       "action": "delete-comment",

@@ -11,7 +11,7 @@
 - 🔴 Property named differently in Figma and code: 1 component (Both)
 - 🔴 Height differs from design: 1 component (Both)
 - 🟠 State values without a code equivalent: 1 component (Dev)
-- 🟠 Code has props with no Figma property: 1 component (Design)
 - 🟠 Console errors while rendering: 1 component (Dev)
+- 🟠 Width differs from design: 1 component (Both)
 
 [Open the full report](https://walecalfos-dp.github.io/atom-parity/data-display/)
