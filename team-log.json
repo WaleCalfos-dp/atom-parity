@@ -5741,6 +5741,22 @@
           "componentName": "App Header"
         }
       ]
+    },
+    {
+      "at": "2026-12-24T13:27:48.861Z",
+      "action": "ignore",
+      "check": "navigation",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "reason": "that's a decorative border, doesn't need to be accessible",
+      "items": [
+        {
+          "component": "3156:2880",
+          "key": "Accessibility|design:non-text",
+          "title": "Field edge is hard to see in Figma",
+          "componentName": "App Header"
+        }
+      ]
     }
   ]
 }
