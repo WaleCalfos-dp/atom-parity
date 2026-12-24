@@ -1,1 +1,8 @@
 "Summary","Description","Issue Type","Priority","Labels","Component/s"
+"[Atom parity] Button: Size values differ","Named differently: Regular → middle · Only in code: mini
+
+Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=1454-7798
+Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/actions-button--usage
+Report: https://walecalfos-dp.github.io/atom-parity/actions/#c-1454%3A7798
+
+Found by atom-parity on 2026-12-24","Task","Medium","atom-parity parity-properties fix-in-both","Atom Design System"

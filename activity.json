@@ -1,6 +1,23 @@
 {
-  "generatedAt": "2026-12-24T10:22:34.093Z",
+  "generatedAt": "2026-12-24T10:24:53.011Z",
   "log": [
+    {
+      "at": "2026-12-24T10:22:19.749Z",
+      "action": "restore",
+      "check": "actions",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "reason": "we have 3 sizes in figam, code has 4",
+      "items": [
+        {
+          "component": "1454:7798",
+          "key": "Properties|values:Size",
+          "title": "Size values differ",
+          "componentName": "Button"
+        }
+      ],
+      "checkName": "Actions"
+    },
     {
       "at": "2026-12-24T10:19:18.346Z",
       "action": "ignore",

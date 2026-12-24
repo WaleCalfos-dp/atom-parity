@@ -1,18 +1,14 @@
 {
-  "generatedAt": "2026-12-24T10:22:34.482Z",
+  "generatedAt": "2026-12-24T10:24:59.362Z",
   "entries": [
     {
       "id": "actions",
       "name": "Actions",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=12636-10129",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-12-24T08:52:25.026Z",
+      "ranAt": "2026-12-24T10:24:52.980Z",
       "ok": true,
       "history": [
-        {
-          "at": "2026-11-25T15:33:25.312Z",
-          "score": 44
-        },
         {
           "at": "2026-11-26T10:54:17.828Z",
           "score": 44
@@ -128,11 +124,15 @@
         {
           "at": "2026-12-24T08:52:25.026Z",
           "score": 100
+        },
+        {
+          "at": "2026-12-24T10:24:52.980Z",
+          "score": 99
         }
       ],
       "preview": {
         "component": "Button",
-        "status": "Aligned",
+        "status": "Drifted",
         "variant": "Type=Primary, Size=Small, State=Loading",
         "brand": "Dragonpass",
         "mismatch": 0.6978794642857142,
@@ -142,8 +142,8 @@
       "components": [
         {
           "name": "Button",
-          "status": "Aligned",
-          "score": 100
+          "status": "Drifted",
+          "score": 98
         },
         {
           "name": "Button Group",
@@ -186,14 +186,14 @@
           "score": 100
         }
       ],
-      "score": 100,
-      "headline": "3 of 3 Figma components match Storybook.",
+      "score": 99,
+      "headline": "2 of 3 Figma components match Storybook. 1 has drifted.",
       "counts": {
         "total": 9,
         "figma": 3,
         "paired": 3,
-        "aligned": 3,
-        "drifted": 0,
+        "aligned": 2,
+        "drifted": 1,
         "broken": 0,
         "missingInCode": 0,
         "missingInDesign": 0,
@@ -206,8 +206,10 @@
         "exportedAt": "2026-11-16T12:49:41.258Z",
         "stale": true
       },
-      "themes": [],
-      "ignored": 51,
+      "themes": [
+        "Property values differ"
+      ],
+      "ignored": 50,
       "place": {
         "group": "CORE COMPONENTS",
         "section": "ACTIONS",
