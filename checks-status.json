@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T13:30:21.936Z",
+  "generatedAt": "2026-12-24T13:30:30.357Z",
   "entries": [
     {
       "id": "actions",
@@ -1136,7 +1136,7 @@
       "name": "Navigation",
       "figmaUrl": "https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/Component-Library?node-id=12636-16455",
       "storybookUrl": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
-      "ranAt": "2026-12-24T13:30:21.307Z",
+      "ranAt": "2026-12-24T13:30:23.663Z",
       "ok": true,
       "history": [
         {
@@ -1256,16 +1256,16 @@
           "score": 84
         },
         {
-          "at": "2026-12-24T13:30:21.307Z",
-          "score": 84
+          "at": "2026-12-24T13:30:23.663Z",
+          "score": 85
         }
       ],
       "preview": null,
       "components": [
         {
           "name": "App Header",
-          "status": "Broken",
-          "score": 28
+          "status": "Drifted",
+          "score": 29
         },
         {
           "name": "Bottom Navigation",
@@ -1298,32 +1298,32 @@
           "score": null
         }
       ],
-      "score": 84,
-      "headline": "3 of 5 Figma components match Storybook. 1 has drifted and 1 is broken.",
+      "score": 85,
+      "headline": "3 of 5 Figma components match Storybook. 2 have drifted.",
       "counts": {
         "total": 7,
         "figma": 5,
         "paired": 5,
         "aligned": 3,
-        "drifted": 1,
-        "broken": 1,
+        "drifted": 2,
+        "broken": 0,
         "missingInCode": 0,
         "missingInDesign": 0,
         "ignored": 2
       },
       "previousScore": 84,
       "newFails": 0,
-      "fixed": 1,
+      "fixed": 2,
       "tokenSource": {
         "exportedAt": "2026-11-16T12:49:41.258Z",
         "stale": true
       },
       "themes": [
         "Figma property missing in code",
-        "Field edge is hard to see in Figma",
-        "State values without a code equivalent"
+        "State values without a code equivalent",
+        "Code has props with no Figma property"
       ],
-      "ignored": 29,
+      "ignored": 30,
       "place": {
         "group": "CORE COMPONENTS",
         "section": "NAVIGATION",
@@ -1331,23 +1331,17 @@
       },
       "a11y": {
         "ran": true,
-        "total": 1,
+        "total": 0,
         "counts": {
           "critical": 0,
-          "serious": 1,
+          "serious": 0,
           "moderate": 0,
           "minor": 0
         },
-        "components": 1,
+        "components": 0,
         "scans": 0,
         "designChecks": 23,
-        "top": [
-          {
-            "title": "Field edge or icon is hard to see in Figma",
-            "impact": "serious",
-            "owner": "Design"
-          }
-        ]
+        "top": []
       }
     },
     {

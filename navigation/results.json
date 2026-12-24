@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-12-24T13:30:21.307Z",
-    "durationMs": 154725,
+    "generatedAt": "2026-12-24T13:30:23.663Z",
+    "durationMs": 138120,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -30,7 +30,7 @@
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
         "lastModified": "2026-12-24T13:27:50Z"
       },
-      "exportedAt": "2026-12-24T13:29:26.442Z",
+      "exportedAt": "2026-12-24T13:29:25.238Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -1370,8 +1370,8 @@
     {
       "key": "3156:2880",
       "name": "App Header",
-      "status": "Broken",
-      "score": 28,
+      "status": "Drifted",
+      "score": 29,
       "match": "alias",
       "figma": {
         "id": "3156:2880",
@@ -2618,7 +2618,7 @@
           "category": "Accessibility",
           "subject": "design:non-text",
           "label": "Non-text contrast in Figma",
-          "status": "fail",
+          "status": "ignored",
           "title": "Field edge is hard to see in Figma",
           "owner": "Design",
           "detail": "input-top: border 1.6:1, needs 3:1 · #CECCCC on #FFFFFF",
@@ -2660,7 +2660,14 @@
           ],
           "variants": [
             "Type=Transport"
-          ]
+          ],
+          "ignored": {
+            "reason": "that's a decorative border, doesn't need to be accessible",
+            "at": "2026-12-24T13:27:48.861Z",
+            "by": "Yana Kolpakova",
+            "github": null
+          },
+          "was": "fail"
         }
       ],
       "gallery": [],
@@ -5127,15 +5134,15 @@
     }
   ],
   "summary": {
-    "score": 84,
-    "headline": "3 of 5 Figma components match Storybook. 1 has drifted and 1 is broken.",
+    "score": 85,
+    "headline": "3 of 5 Figma components match Storybook. 2 have drifted.",
     "components": {
       "total": 7,
       "figma": 5,
       "paired": 5,
       "aligned": 3,
-      "drifted": 1,
-      "broken": 1,
+      "drifted": 2,
+      "broken": 0,
       "missingInCode": 0,
       "missingInDesign": 0,
       "ignored": 2
@@ -5143,7 +5150,7 @@
     "checks": {
       "pass": 22,
       "warn": 9,
-      "fail": 14
+      "fail": 13
     },
     "byCategory": {
       "Naming": {
@@ -5169,7 +5176,7 @@
       "Accessibility": {
         "pass": 2,
         "warn": 0,
-        "fail": 1
+        "fail": 0
       },
       "Interaction": {
         "pass": 0,
@@ -5190,7 +5197,7 @@
     "byOwner": {
       "Design": {
         "warn": 2,
-        "fail": 1
+        "fail": 0
       },
       "Dev": {
         "warn": 6,
@@ -5287,23 +5294,6 @@
             "component": "3156:2880",
             "key": "Properties|prop:Type",
             "title": "Figma property \"Type\" has no equivalent in code",
-            "componentName": "App Header"
-          }
-        ]
-      },
-      {
-        "category": "Accessibility",
-        "title": "Field edge is hard to see in Figma",
-        "status": "fail",
-        "owner": "Design",
-        "components": [
-          "App Header"
-        ],
-        "items": [
-          {
-            "component": "3156:2880",
-            "key": "Accessibility|design:non-text",
-            "title": "Field edge is hard to see in Figma",
             "componentName": "App Header"
           }
         ]
@@ -5410,7 +5400,7 @@
     "works": [
       "3 components fully aligned: Bottom Navigation, Breadcrumbs, Tabs",
       "37 of 45 design tokens have the same value in code across every brand",
-      "No failures in: Naming, Documentation"
+      "No failures in: Naming, Accessibility, Documentation"
     ],
     "ignored": [
       {
@@ -5436,6 +5426,19 @@
         "owner": "Design",
         "reason": "that's a placeholder, doesn't need to be accessible",
         "at": "2026-12-24T13:27:26.717Z",
+        "by": "Yana Kolpakova",
+        "github": null
+      },
+      {
+        "component": "App Header",
+        "componentKey": "3156:2880",
+        "key": "Accessibility|design:non-text",
+        "category": "Accessibility",
+        "title": "Field edge is hard to see in Figma",
+        "was": "fail",
+        "owner": "Design",
+        "reason": "that's a decorative border, doesn't need to be accessible",
+        "at": "2026-12-24T13:27:48.861Z",
         "by": "Yana Kolpakova",
         "github": null
       },
@@ -5791,15 +5794,7 @@
         "github": null
       }
     ],
-    "brokenComponents": [
-      {
-        "name": "App Header",
-        "key": "3156:2880",
-        "reasons": [
-          "Field edge is hard to see in Figma"
-        ]
-      }
-    ],
+    "brokenComponents": [],
     "issues": [
       {
         "component": "App Header",
@@ -6075,21 +6070,6 @@
         "variants": 0
       },
       {
-        "component": "App Header",
-        "componentKey": "3156:2880",
-        "key": "Accessibility|design:non-text",
-        "category": "Accessibility",
-        "subject": "design:non-text",
-        "status": "fail",
-        "title": "Field edge is hard to see in Figma",
-        "detail": "input-top: border 1.6:1, needs 3:1 · #CECCCC on #FFFFFF",
-        "owner": "Design",
-        "brands": [
-          "Dragonpass"
-        ],
-        "variants": 1
-      },
-      {
         "component": "Footer",
         "componentKey": "15169:84760",
         "key": "Documentation|docs-figma",
@@ -6111,15 +6091,13 @@
     "brands": [],
     "counts": {
       "critical": 0,
-      "serious": 1,
+      "serious": 0,
       "moderate": 0,
       "minor": 0
     },
-    "total": 1,
-    "components": 1,
-    "byBrand": {
-      "Dragonpass": 1
-    },
+    "total": 0,
+    "components": 0,
+    "byBrand": {},
     "criteria": [
       {
         "sc": "1.4.3",
@@ -6136,8 +6114,8 @@
         "level": "AA",
         "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast",
         "auto": true,
-        "status": "fail",
-        "issues": 1
+        "status": "pass",
+        "issues": 0
       }
     ],
     "manual": [
@@ -6464,68 +6442,7 @@
       "tested": 2,
       "total": 55
     },
-    "issues": [
-      {
-        "items": [
-          {
-            "component": "3156:2880",
-            "key": "Accessibility|design:non-text",
-            "title": "Field edge is hard to see in Figma",
-            "componentName": "App Header"
-          }
-        ],
-        "rule": "design-non-text",
-        "criterion": {
-          "sc": "1.4.11",
-          "name": "Non-text contrast",
-          "level": "AA",
-          "url": "https://www.w3.org/WAI/WCAG22/Understanding/non-text-contrast",
-          "auto": true
-        },
-        "title": "Field edge or icon is hard to see in Figma",
-        "why": "The design itself doesn't reach 3:1, so code built to spec will fail too.",
-        "fix": "Use border, fill or icon tokens that reach 3:1 against the background in every brand.",
-        "impact": "serious",
-        "status": "fail",
-        "owner": "Design",
-        "source": "design",
-        "help": null,
-        "components": [
-          {
-            "name": "App Header",
-            "key": "3156:2880"
-          }
-        ],
-        "where": [
-          {
-            "checkKey": "Accessibility|design:non-text",
-            "title": "Field edge is hard to see in Figma",
-            "component": "App Header",
-            "componentKey": "3156:2880",
-            "brand": "Dragonpass",
-            "variants": [
-              "Type=Transport"
-            ],
-            "status": "fail",
-            "detail": "input-top: border 1.6:1, needs 3:1 · #CECCCC on #FFFFFF",
-            "contrast": {
-              "ratio": 1.6,
-              "required": 3,
-              "fg": "#CECCCC",
-              "bg": "#FFFFFF",
-              "fgToken": null,
-              "bgToken": null,
-              "assumed": false,
-              "variant": "Type=Transport"
-            },
-            "design": null,
-            "target": null,
-            "size": null
-          }
-        ],
-        "occurrences": 1
-      }
-    ]
+    "issues": []
   },
   "delta": {
     "since": "2026-12-24T09:07:40.373Z",
@@ -6538,10 +6455,33 @@
         "title": "Text contrast is too low in Figma",
         "category": "Accessibility",
         "now": "ignored"
+      },
+      {
+        "status": "fail",
+        "component": "App Header",
+        "title": "Field edge is hard to see in Figma",
+        "category": "Accessibility",
+        "now": "ignored"
       }
     ]
   },
   "activity": [
+    {
+      "at": "2026-12-24T13:27:48.861Z",
+      "action": "ignore",
+      "check": "navigation",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "reason": "that's a decorative border, doesn't need to be accessible",
+      "items": [
+        {
+          "component": "3156:2880",
+          "key": "Accessibility|design:non-text",
+          "title": "Field edge is hard to see in Figma",
+          "componentName": "App Header"
+        }
+      ]
+    },
     {
       "at": "2026-12-24T13:27:26.717Z",
       "action": "ignore",
