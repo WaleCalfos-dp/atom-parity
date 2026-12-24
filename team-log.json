@@ -5709,6 +5709,22 @@
           "componentName": "Empty State"
         }
       ]
+    },
+    {
+      "at": "2026-12-24T10:22:19.749Z",
+      "action": "restore",
+      "check": "actions",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "reason": "we have 3 sizes in figam, code has 4",
+      "items": [
+        {
+          "component": "1454:7798",
+          "key": "Properties|values:Size",
+          "title": "Size values differ",
+          "componentName": "Button"
+        }
+      ]
     }
   ]
 }
