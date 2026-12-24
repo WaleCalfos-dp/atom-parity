@@ -5757,6 +5757,22 @@
           "componentName": "App Header"
         }
       ]
+    },
+    {
+      "at": "2026-12-24T13:28:24.745Z",
+      "action": "ignore",
+      "check": "navigation",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "reason": "code props may differ",
+      "items": [
+        {
+          "component": "3156:2880",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "App Header"
+        }
+      ]
     }
   ]
 }

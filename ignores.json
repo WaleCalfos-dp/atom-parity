@@ -4300,6 +4300,17 @@
       "by": "Yana Kolpakova",
       "github": null,
       "at": "2026-12-24T13:27:48.861Z"
+    },
+    {
+      "check": "navigation",
+      "component": "3156:2880",
+      "key": "Properties|code-only",
+      "title": "Code has props with no Figma property",
+      "componentName": "App Header",
+      "reason": "code props may differ",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "at": "2026-12-24T13:28:24.745Z"
     }
   ]
 }
