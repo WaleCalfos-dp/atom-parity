@@ -5,14 +5,14 @@ Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=15567-40690
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-display-emptystate--usage
 Report: https://walecalfos-dp.github.io/atom-parity/data-display/#c-15567%3A40690
 
-Found by atom-parity on 2026-12-23","Task","High","atom-parity parity-naming fix-in-both","Atom Design System"
+Found by atom-parity on 2026-12-24","Task","High","atom-parity parity-naming fix-in-both","Atom Design System"
 "[Atom parity] Empty State: Code has props with no Figma property","content
 
 Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=15567-40690
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-display-emptystate--usage
 Report: https://walecalfos-dp.github.io/atom-parity/data-display/#c-15567%3A40690
 
-Found by atom-parity on 2026-12-23","Task","Medium","atom-parity parity-properties fix-in-figma","Atom Design System"
+Found by atom-parity on 2026-12-24","Task","Medium","atom-parity parity-properties fix-in-figma","Atom Design System"
 "[Atom parity] Empty State: Height differs from design","Design 106px · Code 40px
 
 Brands: Dragonpass
@@ -22,7 +22,7 @@ Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=15567-40690
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-display-emptystate--usage
 Report: https://walecalfos-dp.github.io/atom-parity/data-display/#c-15567%3A40690
 
-Found by atom-parity on 2026-12-23","Task","High","atom-parity parity-visual fix-in-both","Atom Design System"
+Found by atom-parity on 2026-12-24","Task","High","atom-parity parity-visual fix-in-both","Atom Design System"
 "[Atom parity] Empty State: Width differs from design","Design 342px · Code 40px (label text may differ)
 
 Brands: Dragonpass
@@ -32,4 +32,4 @@ Figma: https://www.figma.com/design/nKc4ep7mNdD5IqFRhNRNlW/?node-id=15567-40690
 Storybook: https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/?path=/story/data-display-emptystate--usage
 Report: https://walecalfos-dp.github.io/atom-parity/data-display/#c-15567%3A40690
 
-Found by atom-parity on 2026-12-23","Task","Medium","atom-parity parity-visual fix-in-both","Atom Design System"
+Found by atom-parity on 2026-12-24","Task","Medium","atom-parity parity-visual fix-in-both","Atom Design System"
