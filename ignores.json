@@ -4278,6 +4278,17 @@
       "by": "Yana Kolpakova",
       "github": null,
       "at": "2026-12-21T11:34:51.451Z"
+    },
+    {
+      "check": "data-display",
+      "component": "15567:40690",
+      "key": "Properties|code-only",
+      "title": "Code has props with no Figma property",
+      "componentName": "Empty State",
+      "reason": "\"content\" in code is \"Subtitle\" in Figma",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "at": "2026-12-24T10:19:18.346Z"
     }
   ]
 }
