@@ -1,6 +1,23 @@
 {
-  "generatedAt": "2026-12-24T10:24:53.011Z",
+  "generatedAt": "2026-12-24T13:30:21.347Z",
   "log": [
+    {
+      "at": "2026-12-24T13:27:26.717Z",
+      "action": "ignore",
+      "check": "navigation",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "reason": "that's a placeholder, doesn't need to be accessible",
+      "items": [
+        {
+          "component": "3156:2880",
+          "key": "Accessibility|design:contrast",
+          "title": "Text contrast is too low in Figma",
+          "componentName": "App Header"
+        }
+      ],
+      "checkName": "Navigation"
+    },
     {
       "at": "2026-12-24T10:22:19.749Z",
       "action": "restore",
