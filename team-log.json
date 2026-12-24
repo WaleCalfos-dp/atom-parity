@@ -5676,6 +5676,23 @@
         }
       ],
       "id": "y89697zg9c1l"
+    },
+    {
+      "at": "2026-12-24T10:18:04.011Z",
+      "action": "delete-comment",
+      "check": "data-display",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "text": "not sure what this one means",
+      "items": [
+        {
+          "component": "15567:40690",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "Empty State"
+        }
+      ],
+      "id": "fe9u3h4o0nyh"
     }
   ]
 }
