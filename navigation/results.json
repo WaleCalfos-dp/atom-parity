@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-12-24T13:30:23.663Z",
-    "durationMs": 138120,
+    "generatedAt": "2026-12-24T13:30:36.355Z",
+    "durationMs": 113859,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -30,7 +30,7 @@
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
         "lastModified": "2026-12-24T13:27:50Z"
       },
-      "exportedAt": "2026-12-24T13:29:25.238Z",
+      "exportedAt": "2026-12-24T13:29:33.916Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -1371,7 +1371,7 @@
       "key": "3156:2880",
       "name": "App Header",
       "status": "Drifted",
-      "score": 29,
+      "score": 28,
       "match": "alias",
       "figma": {
         "id": "3156:2880",
@@ -2373,7 +2373,7 @@
           "category": "Properties",
           "subject": "code-only",
           "label": "Code-only props",
-          "status": "warn",
+          "status": "ignored",
           "title": "Code has props with no Figma property",
           "owner": "Design",
           "detail": "title, theme, safeAreaTop, actions, liked, container, mode, showForce, rightContent, leftContent, backIconColor",
@@ -2397,7 +2397,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "code props may differ",
+            "at": "2026-12-24T13:28:24.745Z",
+            "by": "Yana Kolpakova",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Properties|coverage",
@@ -5134,7 +5141,7 @@
     }
   ],
   "summary": {
-    "score": 85,
+    "score": 84,
     "headline": "3 of 5 Figma components match Storybook. 2 have drifted.",
     "components": {
       "total": 7,
@@ -5149,7 +5156,7 @@
     },
     "checks": {
       "pass": 22,
-      "warn": 9,
+      "warn": 8,
       "fail": 13
     },
     "byCategory": {
@@ -5160,7 +5167,7 @@
       },
       "Properties": {
         "pass": 2,
-        "warn": 8,
+        "warn": 7,
         "fail": 13
       },
       "Tokens": {
@@ -5196,7 +5203,7 @@
     },
     "byOwner": {
       "Design": {
-        "warn": 2,
+        "warn": 1,
         "fail": 0
       },
       "Dev": {
@@ -5347,23 +5354,6 @@
       },
       {
         "category": "Properties",
-        "title": "Code has props with no Figma property",
-        "status": "warn",
-        "owner": "Design",
-        "components": [
-          "App Header"
-        ],
-        "items": [
-          {
-            "component": "3156:2880",
-            "key": "Properties|code-only",
-            "title": "Code has props with no Figma property",
-            "componentName": "App Header"
-          }
-        ]
-      },
-      {
-        "category": "Properties",
         "title": "16 of 16 variants can't be shown in code",
         "status": "warn",
         "owner": "Both",
@@ -5414,6 +5404,19 @@
         "reason": "Same component, different naming: Figma \"App Header\" vs Storybook \"NavHeader\". Not a defect.",
         "at": "2026-11-25T07:21:28.115Z",
         "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "App Header",
+        "componentKey": "3156:2880",
+        "key": "Properties|code-only",
+        "category": "Properties",
+        "title": "Code has props with no Figma property",
+        "was": "warn",
+        "owner": "Design",
+        "reason": "code props may differ",
+        "at": "2026-12-24T13:28:24.745Z",
+        "by": "Yana Kolpakova",
         "github": null
       },
       {
@@ -6046,19 +6049,6 @@
       {
         "component": "App Header",
         "componentKey": "3156:2880",
-        "key": "Properties|code-only",
-        "category": "Properties",
-        "subject": "code-only",
-        "status": "warn",
-        "title": "Code has props with no Figma property",
-        "detail": "title, theme, safeAreaTop, actions, liked, container, mode, showForce, rightContent, leftContent, backIconColor",
-        "owner": "Design",
-        "brands": [],
-        "variants": 0
-      },
-      {
-        "component": "App Header",
-        "componentKey": "3156:2880",
         "key": "Properties|coverage",
         "category": "Properties",
         "subject": "coverage",
@@ -6466,6 +6456,22 @@
     ]
   },
   "activity": [
+    {
+      "at": "2026-12-24T13:28:24.745Z",
+      "action": "ignore",
+      "check": "navigation",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "reason": "code props may differ",
+      "items": [
+        {
+          "component": "3156:2880",
+          "key": "Properties|code-only",
+          "title": "Code has props with no Figma property",
+          "componentName": "App Header"
+        }
+      ]
+    },
     {
       "at": "2026-12-24T13:27:48.861Z",
       "action": "ignore",
