@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-12-24T13:30:36.355Z",
-    "durationMs": 113859,
+    "generatedAt": "2026-12-24T13:30:48.184Z",
+    "durationMs": 112971,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -30,7 +30,7 @@
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
         "lastModified": "2026-12-24T13:27:50Z"
       },
-      "exportedAt": "2026-12-24T13:29:33.916Z",
+      "exportedAt": "2026-12-24T13:29:33.626Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -3507,8 +3507,8 @@
     {
       "key": "15169:84760",
       "name": "Footer",
-      "status": "Drifted",
-      "score": 94,
+      "status": "Aligned",
+      "score": 100,
       "match": "exact",
       "figma": {
         "id": "15169:84760",
@@ -3804,7 +3804,7 @@
           "category": "Documentation",
           "subject": "docs-figma",
           "label": "Figma description",
-          "status": "warn",
+          "status": "ignored",
           "title": "No description in Figma",
           "owner": "Design",
           "detail": null,
@@ -3828,7 +3828,14 @@
             "info": 0
           },
           "brands": [],
-          "variants": []
+          "variants": [],
+          "ignored": {
+            "reason": "will be added later",
+            "at": "2026-12-24T13:28:40.559Z",
+            "by": "Yana Kolpakova",
+            "github": null
+          },
+          "was": "warn"
         },
         {
           "key": "Properties|prop:Show Social Icons",
@@ -5141,14 +5148,14 @@
     }
   ],
   "summary": {
-    "score": 84,
-    "headline": "3 of 5 Figma components match Storybook. 2 have drifted.",
+    "score": 86,
+    "headline": "4 of 5 Figma components match Storybook. 1 has drifted.",
     "components": {
       "total": 7,
       "figma": 5,
       "paired": 5,
-      "aligned": 3,
-      "drifted": 2,
+      "aligned": 4,
+      "drifted": 1,
       "broken": 0,
       "missingInCode": 0,
       "missingInDesign": 0,
@@ -5156,7 +5163,7 @@
     },
     "checks": {
       "pass": 22,
-      "warn": 8,
+      "warn": 7,
       "fail": 13
     },
     "byCategory": {
@@ -5197,13 +5204,13 @@
       },
       "Documentation": {
         "pass": 9,
-        "warn": 1,
+        "warn": 0,
         "fail": 0
       }
     },
     "byOwner": {
       "Design": {
-        "warn": 1,
+        "warn": 0,
         "fail": 0
       },
       "Dev": {
@@ -5368,27 +5375,10 @@
             "componentName": "App Header"
           }
         ]
-      },
-      {
-        "category": "Documentation",
-        "title": "No description in Figma",
-        "status": "warn",
-        "owner": "Design",
-        "components": [
-          "Footer"
-        ],
-        "items": [
-          {
-            "component": "15169:84760",
-            "key": "Documentation|docs-figma",
-            "title": "No description in Figma",
-            "componentName": "Footer"
-          }
-        ]
       }
     ],
     "works": [
-      "3 components fully aligned: Bottom Navigation, Breadcrumbs, Tabs",
+      "4 components fully aligned: Bottom Navigation, Breadcrumbs, Footer, Tabs",
       "37 of 45 design tokens have the same value in code across every brand",
       "No failures in: Naming, Accessibility, Documentation"
     ],
@@ -5560,6 +5550,19 @@
         "reason": "Device chrome or Figma-only helper, not a library component.",
         "at": "2026-11-25T14:48:39.803Z",
         "by": "frontenddev.ai",
+        "github": null
+      },
+      {
+        "component": "Footer",
+        "componentKey": "15169:84760",
+        "key": "Documentation|docs-figma",
+        "category": "Documentation",
+        "title": "No description in Figma",
+        "was": "warn",
+        "owner": "Design",
+        "reason": "will be added later",
+        "at": "2026-12-24T13:28:40.559Z",
+        "by": "Yana Kolpakova",
         "github": null
       },
       {
@@ -6058,19 +6061,6 @@
         "owner": "Both",
         "brands": [],
         "variants": 0
-      },
-      {
-        "component": "Footer",
-        "componentKey": "15169:84760",
-        "key": "Documentation|docs-figma",
-        "category": "Documentation",
-        "subject": "docs-figma",
-        "status": "warn",
-        "title": "No description in Figma",
-        "detail": null,
-        "owner": "Design",
-        "brands": [],
-        "variants": 0
       }
     ]
   },
@@ -6456,6 +6446,22 @@
     ]
   },
   "activity": [
+    {
+      "at": "2026-12-24T13:28:40.559Z",
+      "action": "ignore",
+      "check": "navigation",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "reason": "will be added later",
+      "items": [
+        {
+          "component": "15169:84760",
+          "key": "Documentation|docs-figma",
+          "title": "No description in Figma",
+          "componentName": "Footer"
+        }
+      ]
+    },
     {
       "at": "2026-12-24T13:28:24.745Z",
       "action": "ignore",

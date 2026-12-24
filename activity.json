@@ -1,6 +1,23 @@
 {
-  "generatedAt": "2026-12-24T13:30:36.390Z",
+  "generatedAt": "2026-12-24T13:30:48.220Z",
   "log": [
+    {
+      "at": "2026-12-24T13:28:40.559Z",
+      "action": "ignore",
+      "check": "navigation",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "reason": "will be added later",
+      "items": [
+        {
+          "component": "15169:84760",
+          "key": "Documentation|docs-figma",
+          "title": "No description in Figma",
+          "componentName": "Footer"
+        }
+      ],
+      "checkName": "Navigation"
+    },
     {
       "at": "2026-12-24T13:28:24.745Z",
       "action": "ignore",
