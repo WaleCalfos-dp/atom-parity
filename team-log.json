@@ -5725,6 +5725,22 @@
           "componentName": "Button"
         }
       ]
+    },
+    {
+      "at": "2026-12-24T13:27:26.717Z",
+      "action": "ignore",
+      "check": "navigation",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "reason": "that's a placeholder, doesn't need to be accessible",
+      "items": [
+        {
+          "component": "3156:2880",
+          "key": "Accessibility|design:contrast",
+          "title": "Text contrast is too low in Figma",
+          "componentName": "App Header"
+        }
+      ]
     }
   ]
 }

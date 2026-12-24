@@ -4278,6 +4278,17 @@
       "by": "Yana Kolpakova",
       "github": null,
       "at": "2026-12-24T10:19:18.346Z"
+    },
+    {
+      "check": "navigation",
+      "component": "3156:2880",
+      "key": "Accessibility|design:contrast",
+      "title": "Text contrast is too low in Figma",
+      "componentName": "App Header",
+      "reason": "that's a placeholder, doesn't need to be accessible",
+      "by": "Yana Kolpakova",
+      "github": null,
+      "at": "2026-12-24T13:27:26.717Z"
     }
   ]
 }
