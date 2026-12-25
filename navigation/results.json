@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-12-24T13:30:48.184Z",
-    "durationMs": 112971,
+    "generatedAt": "2026-12-25T09:16:02.432Z",
+    "durationMs": 126644,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -30,7 +30,7 @@
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
         "lastModified": "2026-12-24T13:27:50Z"
       },
-      "exportedAt": "2026-12-24T13:29:33.626Z",
+      "exportedAt": "2026-12-25T09:15:04.431Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -6425,25 +6425,10 @@
     "issues": []
   },
   "delta": {
-    "since": "2026-12-24T09:07:40.373Z",
-    "previousScore": 84,
+    "since": "2026-12-24T13:30:48.184Z",
+    "previousScore": 86,
     "newFails": [],
-    "fixed": [
-      {
-        "status": "fail",
-        "component": "App Header",
-        "title": "Text contrast is too low in Figma",
-        "category": "Accessibility",
-        "now": "ignored"
-      },
-      {
-        "status": "fail",
-        "component": "App Header",
-        "title": "Field edge is hard to see in Figma",
-        "category": "Accessibility",
-        "now": "ignored"
-      }
-    ]
+    "fixed": []
   },
   "activity": [
     {
