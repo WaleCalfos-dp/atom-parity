@@ -1,8 +1,8 @@
 {
   "schema": "atom-parity/results@1",
   "meta": {
-    "generatedAt": "2026-12-25T09:26:07.056Z",
-    "durationMs": 171778,
+    "generatedAt": "2026-12-28T10:12:11.379Z",
+    "durationMs": 161394,
     "storybook": {
       "url": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/component?path=/",
       "base": "https://dp-atom-ui-test.dragonpass.com.cn/atom-ui-mobile/",
@@ -28,9 +28,9 @@
       "file": {
         "name": "Component Library",
         "key": "nKc4ep7mNdD5IqFRhNRNlW",
-        "lastModified": "2026-12-24T13:27:50Z"
+        "lastModified": "2026-12-28T06:39:08Z"
       },
-      "exportedAt": "2026-12-25T09:24:57.113Z",
+      "exportedAt": "2026-12-28T10:11:06.927Z",
       "exportedBy": null,
       "brands": [
         "Dragonpass",
@@ -6771,7 +6771,7 @@
     ]
   },
   "delta": {
-    "since": "2026-12-24T09:18:00.117Z",
+    "since": "2026-12-25T09:26:07.056Z",
     "previousScore": 62,
     "newFails": [],
     "fixed": []
